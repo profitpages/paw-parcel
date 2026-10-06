@@ -1,0 +1,115 @@
+{%- comment -%}
+  Guide tabs — Canva home "A little size guidance." (side layout: copy + size pills, photo card on the right)
+  and product page "The right fit for every kind of curl" (stacked: pills, big measurement, text and a tip box).
+  One block per size. Keyboard: arrow keys move between tabs.
+{%- endcomment -%}
+{{ 'section-paw.css' | asset_url | stylesheet_tag }}
+{%- liquid
+  assign s = section.settings
+  assign uid = 'Guide-' | append: section.id
+-%}
+<section class="section{% if s.compact %} section--compact{% endif %} color-{{ s.section_scheme }}"{% if s.anchor != blank %} id="{{ s.anchor | handle }}"{% endif %}>
+  <div class="page-width{% if s.layout == 'stacked' %} page-width--narrow{% endif %}">
+    <tab-set class="gtabs gtabs--{{ s.layout }}{% if s.layout == 'side' %} panel color-{{ s.color_scheme }}{% endif %}">
+      <div class="gtabs__intro">
+        {%- if s.kicker != blank -%}<p class="kicker">{{ s.kicker | escape }}</p>{%- endif -%}
+        {%- if s.heading != blank -%}<h2 class="h2">{{ s.heading | escape }}</h2>{%- endif -%}
+        {%- if s.text != blank -%}<div class="gtabs__text rte">{{ s.text }}</div>{%- endif -%}
+        {%- if s.layout == 'side' -%}
+          <div class="gtabs__list" role="tablist" aria-label="{{ s.heading | escape }}">
+            {%- for block in section.blocks -%}
+              <button class="gtabs__tab" type="button" role="tab" id="{{ uid }}-t{{ forloop.index0 }}" aria-controls="{{ uid }}-p{{ forloop.index0 }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" tabindex="{% if forloop.first %}0{% else %}-1{% endif %}" data-tab="{{ forloop.index0 }}" {{ block.shopify_attributes }}>{{ block.settings.label | escape }}</button>
+            {%- endfor -%}
+          </div>
+        {%- endif -%}
+      </div>
+      <div class="gtabs__body{% if s.layout == 'stacked' %} gtabs__card color-{{ s.color_scheme }}{% endif %}">
+        {%- if s.layout == 'stacked' -%}
+          <div class="gtabs__list" role="tablist" aria-label="{{ s.heading | escape }}">
+            {%- for block in section.blocks -%}
+              <button class="gtabs__tab" type="button" role="tab" id="{{ uid }}-t{{ forloop.index0 }}" aria-controls="{{ uid }}-p{{ forloop.index0 }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" tabindex="{% if forloop.first %}0{% else %}-1{% endif %}" data-tab="{{ forloop.index0 }}" {{ block.shopify_attributes }}>{{ block.settings.label | escape }}</button>
+            {%- endfor -%}
+          </div>
+        {%- endif -%}
+        {%- for block in section.blocks -%}
+          {%- assign b = block.settings -%}
+          <div class="gtabs__panel tabs__panel" role="tabpanel" id="{{ uid }}-p{{ forloop.index0 }}" aria-labelledby="{{ uid }}-t{{ forloop.index0 }}" data-tab-pane="{{ forloop.index0 }}"{% unless forloop.first %} hidden{% endunless %}>
+            {%- if s.layout == 'side' -%}
+              <div class="gtabs__media">{%- render 'responsive-image', image: b.image, max: 900, sizes: '(min-width: 990px) 560px, 90vw', class: 'gtabs__img', art: 'dog' -%}</div>
+              {%- if b.title != blank -%}<h3 class="gtabs__title">{{ b.title | escape }}</h3>{%- endif -%}
+              {%- if b.text != blank -%}<p class="gtabs__copy">{{ b.text | escape }}</p>{%- endif -%}
+              {%- if b.tip != blank -%}<p class="gtabs__tip"><strong>{{ s.tip_label | escape }}</strong> {{ b.tip | escape }}</p>{%- endif -%}
+            {%- else -%}
+              <div class="gtabs__split">
+                <div>
+                  {%- if b.title != blank -%}<p class="gtabs__measure">{{ b.title | escape }}</p>{%- endif -%}
+                  {%- if b.text != blank -%}<p class="gtabs__copy">{{ b.text | escape }}</p>{%- endif -%}
+                </div>
+                {%- if b.tip != blank -%}
+                  <div class="gtabs__tipbox">
+                    <strong>{{ s.tip_label | escape }}</strong>
+                    <p>{{ b.tip | escape }}</p>
+                  </div>
+                {%- endif -%}
+              </div>
+            {%- endif -%}
+          </div>
+        {%- endfor -%}
+      </div>
+    </tab-set>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Size & fit guide",
+  "class": "section-guide-tabs",
+  "max_blocks": 6,
+  "settings": [
+    {
+      "type": "select", "id": "layout", "label": "Layout",
+      "options": [{ "value": "side", "label": "Copy beside a photo card (home)" }, { "value": "stacked", "label": "Stacked card with a tip (product page)" }],
+      "default": "side"
+    },
+    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Find the fit" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "A little size guidance." },
+    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Use their usual weight and chest measurement for an easy starting point.</p>" },
+    { "type": "text", "id": "tip_label", "label": "Tip label", "default": "Fit tip" },
+    { "type": "text", "id": "anchor", "label": "Anchor name", "default": "size-guide", "info": "Lets links like #size-guide jump to this section." },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Panel / card", "default": "scheme-3" },
+    { "type": "color_scheme", "id": "section_scheme", "label": "Section background", "default": "scheme-1" },
+    { "type": "checkbox", "id": "compact", "label": "Less vertical space", "default": false }
+  ],
+  "blocks": [
+    {
+      "type": "size", "name": "Size",
+      "settings": [
+        { "type": "text", "id": "label", "label": "Tab label", "default": "Small" },
+        { "type": "text", "id": "title", "label": "Title / measurement", "default": "Small · under 10 kg" },
+        { "type": "textarea", "id": "text", "label": "Text", "default": "Ideal for Chihuahuas, toy breeds, puppies, and petite companions." },
+        { "type": "textarea", "id": "tip", "label": "Tip" },
+        { "type": "image_picker", "id": "image", "label": "Photo (side layout)" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Size & fit guide",
+      "blocks": [
+        { "type": "size", "settings": { "label": "Small", "title": "Small · under 10 kg", "text": "Ideal for Chihuahuas, toy breeds, puppies, and petite companions." } },
+        { "type": "size", "settings": { "label": "Medium", "title": "Medium · 10–25 kg", "text": "A comfortable fit for Beagles, Spaniels, Corgis, and similar builds." } },
+        { "type": "size", "settings": { "label": "Large", "title": "Large · 25 kg +", "text": "Designed for Labs, Shepherds, larger mixed breeds, and gentle giants." } }
+      ]
+    },
+    {
+      "name": "Fit guide — product",
+      "settings": { "layout": "stacked", "kicker": "Find their curl-up size", "heading": "The right fit for every kind of curl", "text": "", "anchor": "fit-guide", "color_scheme": "scheme-1", "section_scheme": "scheme-1" },
+      "blocks": [
+        { "type": "size", "settings": { "label": "Small", "title": "Up to 45 cm", "text": "Best for Chihuahuas, toy poodles, and curled-up cats.", "tip": "Measure from nose to tail while your pet is resting, then allow a little room for their favourite blanket." } },
+        { "type": "size", "settings": { "label": "Medium", "title": "Up to 65 cm", "text": "Best for Beagles, Spaniels, Corgis and cats who like to stretch.", "tip": "If your pet sleeps stretched out, size up for extra room." } },
+        { "type": "size", "settings": { "label": "Large", "title": "Up to 90 cm", "text": "Best for Labradors, Shepherds and larger mixed breeds.", "tip": "For senior pets, a raised rim makes getting in and out easier." } }
+      ]
+    }
+  ]
+}
+{% endschema %}

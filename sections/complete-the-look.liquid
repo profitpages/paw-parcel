@@ -2,7 +2,7 @@
   Complete the look — curated companion products with checkboxes and one "Add selected to cart" button
   (one cart request). Products come from the product metafield custom.complete_the_look (list of products),
   otherwise from the product list chosen here. Optionally includes the current product.
-  Hidden on the storefront when no products are set (placeholders show only in the theme editor).
+  With "Show store products" on, store products fill in until real companions are set.
 {%- endcomment -%}
 {{ 'section-guides.css' | asset_url | stylesheet_tag }}
 {%- liquid
@@ -10,6 +10,9 @@
   assign items = product.metafields.custom.complete_the_look.value
   if items == blank
     assign items = s.products
+  endif
+  if items == blank and s.fallback
+    assign items = collections.all.products
   endif
   assign bundle = s.show_bundle
 -%}
@@ -104,6 +107,13 @@
       "info": "Used when the product has no custom.complete_the_look metafield (a list of products)."
     },
     {
+      "type": "checkbox",
+      "id": "fallback",
+      "label": "Show store products until products are picked",
+      "default": true,
+      "info": "Products from the custom.complete_the_look metafield or the list above always take priority."
+    },
+    {
       "type": "range",
       "id": "limit",
       "label": "Maximum products",
@@ -127,6 +137,10 @@
       "label": "Image ratio",
       "options": [
         {
+          "value": "wide",
+          "label": "Wide 6:5"
+        },
+        {
           "value": "portrait",
           "label": "Portrait 4:5"
         },
@@ -139,7 +153,7 @@
           "label": "Square"
         }
       ],
-      "default": "portrait"
+      "default": "wide"
     },
     {
       "type": "header",

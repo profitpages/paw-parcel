@@ -1,0 +1,260 @@
+{%- comment -%}
+  Benefit cards — Canva home "Made with heart / Better ingredients / Parcel-perfect delivery":
+  tinted rounded cards, each with an icon, a serif title and one line. Also works as a product-page promise row.
+{%- endcomment -%}
+{{ 'section-paw.css' | asset_url | stylesheet_tag }}
+{%- assign s = section.settings -%}
+<section class="section{% if s.compact %} section--compact{% endif %} color-{{ s.color_scheme }}">
+  <div class="page-width">
+    {%- render 'section-heading', kicker: s.kicker, title: s.heading, align: s.heading_align -%}
+    <ul class="bcards bcards--{{ s.style }}" role="list" style="--cols: {{ section.blocks.size | at_least: 1 | at_most: 4 }};">
+      {%- for block in section.blocks -%}
+        {%- assign b = block.settings -%}
+        <li class="bcard" style="--tint: {{ b.tint }}; --i: {{ forloop.index0 }};" data-reveal {{ block.shopify_attributes }}>
+          <span class="bcard__icon">{%- render 'icon', name: b.icon, size: 26 -%}</span>
+          <div class="bcard__body">
+            {%- if b.title != blank -%}<h3 class="bcard__title">{{ b.title | escape }}</h3>{%- endif -%}
+            {%- if b.text != blank -%}<p class="bcard__text">{{ b.text | escape }}</p>{%- endif -%}
+          </div>
+        </li>
+      {%- endfor -%}
+    </ul>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Benefit cards",
+  "class": "section-benefit-cards",
+  "max_blocks": 4,
+  "settings": [
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "Eyebrow"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading"
+    },
+    {
+      "type": "select",
+      "id": "heading_align",
+      "label": "Heading alignment",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "center",
+          "label": "Center"
+        }
+      ],
+      "default": "left"
+    },
+    {
+      "type": "select",
+      "id": "style",
+      "label": "Style",
+      "options": [
+        {
+          "value": "cards",
+          "label": "Tinted cards"
+        },
+        {
+          "value": "band",
+          "label": "Centred icons (product page band)"
+        }
+      ],
+      "default": "cards"
+    },
+    {
+      "type": "checkbox",
+      "id": "compact",
+      "label": "Less vertical space",
+      "default": true
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "default": "scheme-1"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "benefit",
+      "name": "Benefit",
+      "settings": [
+        {
+          "type": "select",
+          "id": "icon",
+          "label": "Icon",
+          "options": [
+            {
+              "value": "heart-handshake",
+              "label": "Heart in hand"
+            },
+            {
+              "value": "leaf",
+              "label": "Leaf"
+            },
+            {
+              "value": "package-check",
+              "label": "Parcel"
+            },
+            {
+              "value": "badge-check",
+              "label": "Quality badge"
+            },
+            {
+              "value": "truck",
+              "label": "Delivery"
+            },
+            {
+              "value": "return",
+              "label": "Returns"
+            },
+            {
+              "value": "chat-heart",
+              "label": "Chat"
+            },
+            {
+              "value": "paw",
+              "label": "Paw"
+            },
+            {
+              "value": "bone",
+              "label": "Bone"
+            },
+            {
+              "value": "bowl",
+              "label": "Food bowl"
+            },
+            {
+              "value": "repeat",
+              "label": "Subscription"
+            },
+            {
+              "value": "shield-check",
+              "label": "Shield"
+            },
+            {
+              "value": "gift",
+              "label": "Gift"
+            },
+            {
+              "value": "star",
+              "label": "Star"
+            },
+            {
+              "value": "scissors",
+              "label": "Grooming"
+            },
+            {
+              "value": "home-heart",
+              "label": "Home"
+            }
+          ],
+          "default": "heart-handshake"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Made with heart"
+        },
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Text",
+          "default": "Considered finds from pet-first makers."
+        },
+        {
+          "type": "color",
+          "id": "tint",
+          "label": "Card tint",
+          "default": "#f7e6b5"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Benefit cards",
+      "blocks": [
+        {
+          "type": "benefit",
+          "settings": {
+            "icon": "heart-handshake",
+            "title": "Made with heart",
+            "text": "Considered finds from pet-first makers.",
+            "tint": "#f7e6b5"
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "icon": "leaf",
+            "title": "Better ingredients",
+            "text": "Wholesome picks for everyday wellbeing.",
+            "tint": "#d7e9ec"
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "icon": "package-check",
+            "title": "Parcel-perfect delivery",
+            "text": "Fast dispatch, thoughtfully packed.",
+            "tint": "#f6d4bf"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Benefit band",
+      "settings": {
+        "style": "band",
+        "color_scheme": "scheme-8"
+      },
+      "blocks": [
+        {
+          "type": "benefit",
+          "settings": {
+            "icon": "badge-check",
+            "title": "Thoughtful quality",
+            "text": "Pet-safe, tested materials"
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "icon": "truck",
+            "title": "Swift delivery",
+            "text": "Free over $49"
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "icon": "return",
+            "title": "Easy returns",
+            "text": "30-day comfort promise"
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "icon": "chat-heart",
+            "title": "Real pet people",
+            "text": "Here when you need us"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

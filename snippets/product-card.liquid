@@ -12,6 +12,8 @@
   assign card_style = style | default: settings.card_style
   assign card_ratio = ratio | default: settings.card_ratio
   case card_ratio
+    when 'wide'
+      assign ratio_value = 1.2
     when 'square'
       assign ratio_value = 1
     when 'portrait'

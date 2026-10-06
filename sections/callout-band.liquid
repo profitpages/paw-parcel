@@ -1,0 +1,179 @@
+{%- comment -%}
+  Callout band — a short rounded band with copy on one side and a button on the other.
+  Canva: home "Every parcel earns a little extra." (coral, Paw points) and collection
+  "Never run low on their favourites." (peach subscription callout).
+{%- endcomment -%}
+{{ 'section-paw.css' | asset_url | stylesheet_tag }}
+{%- assign s = section.settings -%}
+<section class="section section--compact color-{{ s.section_scheme }}">
+  <div class="page-width">
+    <div class="callout panel color-{{ s.color_scheme }}{% if s.depth %} depth{% endif %}" data-reveal>
+      {%- if s.icon != 'none' -%}<span class="callout__icon" aria-hidden="true">{%- render 'icon', name: s.icon, size: 28 -%}</span>{%- endif -%}
+      <div class="callout__copy">
+        {%- if s.kicker != blank -%}<p class="kicker">{{ s.kicker | escape }}</p>{%- endif -%}
+        {%- if s.heading != blank -%}<h2 class="callout__title">{{ s.heading | escape }}</h2>{%- endif -%}
+        {%- if s.text != blank -%}<div class="callout__text rte">{{ s.text }}</div>{%- endif -%}
+      </div>
+      {%- if s.button_label != blank -%}
+        <a class="btn btn--{{ s.button_style }} callout__btn" href="{{ s.button_link | default: routes.root_url }}">{{ s.button_label | escape }}</a>
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Callout band",
+  "class": "section-callout-band",
+  "settings": [
+    {
+      "type": "select",
+      "id": "icon",
+      "label": "Icon",
+      "options": [
+        {
+          "value": "none",
+          "label": "None"
+        },
+        {
+          "value": "paw",
+          "label": "Paw"
+        },
+        {
+          "value": "gift",
+          "label": "Gift"
+        },
+        {
+          "value": "repeat",
+          "label": "Subscription"
+        },
+        {
+          "value": "star",
+          "label": "Star"
+        },
+        {
+          "value": "truck",
+          "label": "Delivery"
+        },
+        {
+          "value": "bone",
+          "label": "Bone"
+        },
+        {
+          "value": "bowl",
+          "label": "Food bowl"
+        },
+        {
+          "value": "heart-handshake",
+          "label": "Heart in hand"
+        },
+        {
+          "value": "package-check",
+          "label": "Parcel"
+        },
+        {
+          "value": "badge-check",
+          "label": "Quality badge"
+        },
+        {
+          "value": "chat-heart",
+          "label": "Chat"
+        },
+        {
+          "value": "scissors",
+          "label": "Grooming"
+        },
+        {
+          "value": "home-heart",
+          "label": "Home"
+        }
+      ],
+      "default": "none"
+    },
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "Eyebrow",
+      "default": "Paw points"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Every parcel earns a little extra."
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "<p>Collect 1 point for every $1 spent and trade them for future treats.</p>"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button label",
+      "default": "Join the club"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button link",
+      "info": "Your loyalty app's page, or a page explaining the programme."
+    },
+    {
+      "type": "select",
+      "id": "button_style",
+      "label": "Button style",
+      "options": [
+        {
+          "value": "solid",
+          "label": "Solid"
+        },
+        {
+          "value": "accent",
+          "label": "Coral"
+        },
+        {
+          "value": "outline",
+          "label": "Outline"
+        }
+      ],
+      "default": "solid"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Band",
+      "default": "scheme-5"
+    },
+    {
+      "type": "color_scheme",
+      "id": "section_scheme",
+      "label": "Section background",
+      "default": "scheme-1"
+    },
+    {
+      "type": "checkbox",
+      "id": "depth",
+      "label": "2.5D slab under the band",
+      "default": false
+    }
+  ],
+  "presets": [
+    {
+      "name": "Callout band"
+    },
+    {
+      "name": "Callout band — subscription",
+      "settings": {
+        "icon": "repeat",
+        "kicker": "",
+        "heading": "Never run low on their favourites.",
+        "text": "<p>Choose your delivery rhythm, save 10% every time, and pause or skip whenever life gets busy.</p>",
+        "button_label": "Explore subscriptions",
+        "color_scheme": "scheme-7"
+      }
+    }
+  ]
+}
+{% endschema %}

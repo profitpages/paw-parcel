@@ -7,9 +7,10 @@
     "journal": {
       "type": "blog-posts",
       "settings": {
-        "heading": "More style guides",
+        "heading": "More from the paw print",
         "kicker": "Keep reading",
-        "link_label": ""
+        "link_label": "",
+        "text": ""
       }
     }
   },

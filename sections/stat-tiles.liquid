@@ -1,0 +1,52 @@
+{%- comment -%}
+  Stat tiles — Canva collection "98% · 48hr · 4.9/5 · Free": small rounded tiles with a big value and a label.
+  These are claims about your store, so only publish figures you can stand behind.
+{%- endcomment -%}
+{{ 'section-paw.css' | asset_url | stylesheet_tag }}
+{%- assign s = section.settings -%}
+<section class="section section--compact color-{{ s.color_scheme }}">
+  <div class="page-width">
+    <ul class="stiles" role="list" style="--cols: {{ section.blocks.size | at_least: 1 | at_most: 4 }};">
+      {%- for block in section.blocks -%}
+        {%- assign b = block.settings -%}
+        <li class="stile{% if b.tint == blank %} stile--plain{% endif %}" style="--tint: {{ b.tint | default: '#ffffff' }}; --i: {{ forloop.index0 }};" data-reveal {{ block.shopify_attributes }}>
+          <strong class="stile__value">{{ b.value | escape }}</strong>
+          <span class="stile__label">{{ b.label | escape }}</span>
+        </li>
+      {%- endfor -%}
+    </ul>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Stat tiles",
+  "class": "section-stat-tiles",
+  "max_blocks": 4,
+  "settings": [
+    { "type": "paragraph", "content": "Only publish figures that are true for your store." },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+  ],
+  "blocks": [
+    {
+      "type": "stat", "name": "Stat",
+      "settings": [
+        { "type": "text", "id": "value", "label": "Value", "default": "48hr" },
+        { "type": "text", "id": "label", "label": "Label", "default": "dispatch promise" },
+        { "type": "color", "id": "tint", "label": "Tile colour", "default": "#ffffff" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Stat tiles",
+      "blocks": [
+        { "type": "stat", "settings": { "value": "98%", "label": "happy customer rating", "tint": "#ffffff" } },
+        { "type": "stat", "settings": { "value": "48hr", "label": "dispatch promise", "tint": "#dce9ca" } },
+        { "type": "stat", "settings": { "value": "4.9/5", "label": "average product review", "tint": "#ffffff" } },
+        { "type": "stat", "settings": { "value": "Free", "label": "shipping over $49", "tint": "#f6d4bf" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

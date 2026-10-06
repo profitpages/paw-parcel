@@ -8,12 +8,15 @@
       "type": "featured-products",
       "settings": {
         "kicker": "",
-        "heading": "You might also like",
+        "heading": "Little extras they'll love",
+        "heading_align": "left",
         "link_label": "",
         "limit": 4,
         "columns": 4,
-        "card_style": "plain",
-        "image_ratio": "portrait"
+        "card_style": "boxed",
+        "image_ratio": "wide",
+        "card_button": "solid",
+        "color_scheme": "scheme-2"
       }
     }
   },

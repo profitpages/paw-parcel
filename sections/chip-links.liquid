@@ -1,0 +1,89 @@
+{%- comment -%}
+  Chip links — Canva collection "Browse by what they love": a scrollable row of pill links.
+  Block "Collection link" goes to another collection; block "Tag in this collection" filters the current
+  collection by a product tag (e.g. dog, cat, small-pet). The chip for the page you are on is highlighted.
+{%- endcomment -%}
+{{ 'section-paw.css' | asset_url | stylesheet_tag }}
+{%- liquid
+  assign s = section.settings
+  assign base = collection.url | default: routes.all_products_collection_url
+-%}
+<section class="section section--compact color-{{ s.color_scheme }}">
+  <div class="page-width">
+    {%- if s.heading != blank -%}<h2 class="chips__title">{{ s.heading | escape }}</h2>{%- endif -%}
+    {%- assign nav_label = s.heading -%}{%- if nav_label == blank -%}{%- assign nav_label = 'sections.browse' | t -%}{%- endif -%}
+    <nav class="chips__row" aria-label="{{ nav_label | escape }}">
+      {%- if s.show_all -%}
+        <a class="chip{% if current_tags == blank %} is-active{% endif %}" href="{{ base }}"{% if current_tags == blank %} aria-current="page"{% endif %}>{{ s.all_label | escape }}</a>
+      {%- endif -%}
+      {%- for block in section.blocks -%}
+        {%- liquid
+          assign b = block.settings
+          assign active = false
+          if block.type == 'tag'
+            assign tag_handle = b.tag | handle
+            assign url = base | append: '/' | append: tag_handle
+            for t in current_tags
+              assign th = t | handle
+              if th == tag_handle
+                assign active = true
+              endif
+            endfor
+            assign label = b.label | default: b.tag
+          else
+            assign url = b.link | default: b.collection.url | default: routes.all_products_collection_url
+            if b.collection != blank and collection.handle == b.collection.handle
+              assign active = true
+            endif
+            assign label = b.label | default: b.collection.title
+          endif
+        -%}
+        <a class="chip{% if active %} is-active{% endif %}" href="{{ url }}"{% if active %} aria-current="page"{% endif %} {{ block.shopify_attributes }}>{{ label | escape }}</a>
+      {%- endfor -%}
+    </nav>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Chip links",
+  "class": "section-chip-links",
+  "max_blocks": 16,
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Browse by what they love" },
+    { "type": "checkbox", "id": "show_all", "label": "Show an \"All\" chip", "default": true, "info": "Links to the current collection without filters." },
+    { "type": "text", "id": "all_label", "label": "\"All\" label", "default": "All essentials" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+  ],
+  "blocks": [
+    {
+      "type": "tag", "name": "Tag in this collection",
+      "settings": [
+        { "type": "text", "id": "tag", "label": "Product tag", "default": "dog" },
+        { "type": "text", "id": "label", "label": "Label", "default": "Dogs" }
+      ]
+    },
+    {
+      "type": "link", "name": "Collection link",
+      "settings": [
+        { "type": "collection", "id": "collection", "label": "Collection" },
+        { "type": "url", "id": "link", "label": "Or a custom link" },
+        { "type": "text", "id": "label", "label": "Label", "info": "Defaults to the collection title." }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Chip links",
+      "blocks": [
+        { "type": "tag", "settings": { "tag": "dog", "label": "Dogs" } },
+        { "type": "tag", "settings": { "tag": "cat", "label": "Cats" } },
+        { "type": "tag", "settings": { "tag": "small-pet", "label": "Small pets" } },
+        { "type": "tag", "settings": { "tag": "wellness", "label": "Wellness" } },
+        { "type": "tag", "settings": { "tag": "new", "label": "New arrivals" } },
+        { "type": "tag", "settings": { "tag": "best-seller", "label": "Best sellers" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

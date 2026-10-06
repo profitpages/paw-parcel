@@ -15,7 +15,7 @@
 .spot__kicker { color: #e7cf9b; }
 .spot__title { font: 400 calc(clamp(1.9rem, 2.8vw, 2.5rem) * var(--heading-scale))/1.05 var(--font-heading); text-transform: var(--title-case); letter-spacing: var(--title-track); }
 .spot__text { max-width: 30ch; font-size: .875rem; line-height: 1.6; color: rgba(255, 255, 255, .88); }
-.spot__go { margin-top: 8px; font-size: .64rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+.spot__go { margin-top: 8px; font-size: .82rem; font-weight: 600; letter-spacing: 0; text-transform: none; }
 .spot__rail { display: flex; flex-direction: column; gap: 20px; min-width: 0; }
 .spot__head { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
 .spot__rail-title { margin: 0; text-transform: none; letter-spacing: 0; }
@@ -81,7 +81,7 @@
 .store__body { display: grid; justify-items: start; gap: 10px; padding: 24px; }
 .store__city { margin: 0; font: 400 1.5rem/1.1 var(--font-heading); text-transform: var(--title-case); letter-spacing: var(--title-track); }
 .store__address, .store__hours p { margin: 0; font-size: .875rem; line-height: 1.65; color: var(--muted); }
-.store__label { display: flex; align-items: center; gap: 6px; color: var(--text) !important; font-size: .64rem !important; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+.store__label { display: flex; align-items: center; gap: 6px; color: var(--text) !important; font-size: .82rem !important; font-weight: 600; letter-spacing: 0; text-transform: none; }
 .store__phone { display: inline-block; padding-block: 4px; font-size: .875rem; }
 .store__go { margin-top: 6px; }
 
@@ -153,3 +153,12 @@ look-bundle { display: block; }
   .bundle__bar { justify-content: flex-start; }
   .bundle__bar .btn { width: 100%; }
 }
+
+/* Paw & Parcel: "Make it a ritual" add-on cards */
+.bundle__item { padding: 14px; border-radius: 22px; background: var(--card); box-shadow: var(--depth-shadow-sm); }
+.bundle__item .card__media { border-radius: 16px; }
+.bundle__check { border: 0; border-radius: 999px; background: var(--sage); color: #29231f; font-size: .9rem; font-weight: 700; }
+.bundle__item.is-off { box-shadow: none; }
+.bundle__bar { border-top: 0; padding: 18px 22px; border-radius: 22px; background: var(--card); box-shadow: var(--depth-shadow-sm); }
+.bundle__total { font-size: 1rem; font-weight: 700; }
+.bundle__total strong { font-size: 1.3rem; color: var(--accent); }

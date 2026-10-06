@@ -58,55 +58,270 @@
   "class": "section-multicolumn",
   "max_blocks": 8,
   "settings": [
-    { "type": "text", "id": "kicker", "label": "Eyebrow" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "Pieces for every room" },
-    { "type": "richtext", "id": "text", "label": "Text" },
     {
-      "type": "select", "id": "heading_align", "label": "Heading alignment",
-      "options": [{ "value": "center", "label": "Center" }, { "value": "left", "label": "Left" }],
+      "type": "text",
+      "id": "kicker",
+      "label": "Eyebrow"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Essentials for every pet"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Text"
+    },
+    {
+      "type": "select",
+      "id": "heading_align",
+      "label": "Heading alignment",
+      "options": [
+        {
+          "value": "center",
+          "label": "Center"
+        },
+        {
+          "value": "left",
+          "label": "Left"
+        }
+      ],
       "default": "center"
     },
-    { "type": "text", "id": "link_label", "label": "Heading link label" },
-    { "type": "url", "id": "link", "label": "Heading link" },
     {
-      "type": "select", "id": "style", "label": "Column style",
-      "options": [{ "value": "image", "label": "Image cards" }, { "value": "icon", "label": "Line icons" }, { "value": "numbered", "label": "Numbered steps" }, { "value": "text", "label": "Text only" }],
+      "type": "text",
+      "id": "link_label",
+      "label": "Heading link label"
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Heading link"
+    },
+    {
+      "type": "select",
+      "id": "style",
+      "label": "Column style",
+      "options": [
+        {
+          "value": "image",
+          "label": "Image cards"
+        },
+        {
+          "value": "icon",
+          "label": "Line icons"
+        },
+        {
+          "value": "numbered",
+          "label": "Numbered steps"
+        },
+        {
+          "value": "text",
+          "label": "Text only"
+        }
+      ],
       "default": "image"
     },
     {
-      "type": "select", "id": "image_ratio", "label": "Image shape",
-      "options": [{ "value": "portrait", "label": "Portrait 4:5" }, { "value": "landscape", "label": "Landscape 4:3" }, { "value": "square", "label": "Square" }],
+      "type": "select",
+      "id": "image_ratio",
+      "label": "Image shape",
+      "options": [
+        {
+          "value": "portrait",
+          "label": "Portrait 4:5"
+        },
+        {
+          "value": "landscape",
+          "label": "Landscape 4:3"
+        },
+        {
+          "value": "square",
+          "label": "Square"
+        }
+      ],
       "default": "portrait"
     },
-    { "type": "range", "id": "columns", "label": "Columns (desktop)", "min": 2, "max": 5, "step": 1, "default": 3 },
     {
-      "type": "select", "id": "align", "label": "Text alignment",
-      "options": [{ "value": "left", "label": "Left" }, { "value": "center", "label": "Center" }],
+      "type": "range",
+      "id": "columns",
+      "label": "Columns (desktop)",
+      "min": 2,
+      "max": 5,
+      "step": 1,
+      "default": 3
+    },
+    {
+      "type": "select",
+      "id": "align",
+      "label": "Text alignment",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "center",
+          "label": "Center"
+        }
+      ],
       "default": "left"
     },
-    { "type": "checkbox", "id": "mobile_swipe", "label": "Swipe on mobile", "default": true },
-    { "type": "text", "id": "button_label", "label": "Button under the columns" },
-    { "type": "url", "id": "button_link", "label": "Button link" },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+    {
+      "type": "checkbox",
+      "id": "mobile_swipe",
+      "label": "Swipe on mobile",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button under the columns"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button link"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "default": "scheme-1"
+    }
   ],
   "blocks": [
     {
-      "type": "column", "name": "Column",
+      "type": "column",
+      "name": "Column",
       "settings": [
-        { "type": "image_picker", "id": "image", "label": "Image", "info": "Image cards, or a custom icon for the icon style." },
         {
-          "type": "select", "id": "icon", "label": "Icon (line icon style)",
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image",
+          "info": "Image cards, or a custom icon for the icon style."
+        },
+        {
+          "type": "select",
+          "id": "icon",
+          "label": "Icon (line icon style)",
           "options": [
-            { "value": "truck", "label": "Delivery" }, { "value": "return", "label": "Returns" }, { "value": "shield-check", "label": "Secure" }, { "value": "armchair", "label": "Armchair" },
-            { "value": "tree", "label": "Wood" }, { "value": "swatch", "label": "Fabric swatch" }, { "value": "ruler", "label": "Measure" }, { "value": "hammer", "label": "Craft" },
-            { "value": "leaf", "label": "Sustainable" }, { "value": "handshake", "label": "Care" }, { "value": "lamp", "label": "Lighting" }, { "value": "gift", "label": "Gift" }
+            {
+              "value": "truck",
+              "label": "Delivery"
+            },
+            {
+              "value": "return",
+              "label": "Returns"
+            },
+            {
+              "value": "shield-check",
+              "label": "Secure"
+            },
+            {
+              "value": "armchair",
+              "label": "Armchair"
+            },
+            {
+              "value": "tree",
+              "label": "Wood"
+            },
+            {
+              "value": "swatch",
+              "label": "Fabric swatch"
+            },
+            {
+              "value": "ruler",
+              "label": "Measure"
+            },
+            {
+              "value": "hammer",
+              "label": "Craft"
+            },
+            {
+              "value": "leaf",
+              "label": "Sustainable"
+            },
+            {
+              "value": "handshake",
+              "label": "Care"
+            },
+            {
+              "value": "lamp",
+              "label": "Lighting"
+            },
+            {
+              "value": "gift",
+              "label": "Gift"
+            },
+            {
+              "value": "paw",
+              "label": "Paw"
+            },
+            {
+              "value": "bone",
+              "label": "Bone"
+            },
+            {
+              "value": "bowl",
+              "label": "Food bowl"
+            },
+            {
+              "value": "heart-handshake",
+              "label": "Heart in hand"
+            },
+            {
+              "value": "package-check",
+              "label": "Parcel"
+            },
+            {
+              "value": "badge-check",
+              "label": "Quality badge"
+            },
+            {
+              "value": "chat-heart",
+              "label": "Chat"
+            },
+            {
+              "value": "repeat",
+              "label": "Subscription"
+            },
+            {
+              "value": "scissors",
+              "label": "Grooming"
+            },
+            {
+              "value": "home-heart",
+              "label": "Home"
+            }
           ],
           "default": "armchair"
         },
-        { "type": "text", "id": "title", "label": "Title", "default": "Living room" },
-        { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Sofas, armchairs and coffee tables made for long evenings.</p>" },
-        { "type": "text", "id": "link_label", "label": "Link label", "default": "Explore" },
-        { "type": "url", "id": "link", "label": "Link" }
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "For dogs"
+        },
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Text",
+          "default": "<p>Walks, wagging and wholesome bowls.</p>"
+        },
+        {
+          "type": "text",
+          "id": "link_label",
+          "label": "Link label",
+          "default": "Explore"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link"
+        }
       ]
     }
   ],
@@ -114,28 +329,108 @@
     {
       "name": "Multicolumn",
       "blocks": [
-        { "type": "column" },
-        { "type": "column", "settings": { "title": "Bedroom", "text": "<p>Beds, bedside tables and soft textiles for slower mornings.</p>" } },
-        { "type": "column", "settings": { "title": "Dining", "text": "<p>Tables and chairs made for gathering, every day.</p>" } }
+        {
+          "type": "column"
+        },
+        {
+          "type": "column",
+          "settings": {
+            "title": "For cats",
+            "text": "<p>Scratchers, nests and curious toys.</p>"
+          }
+        },
+        {
+          "type": "column",
+          "settings": {
+            "title": "Small pets",
+            "text": "<p>Hay, hideouts and tiny treats.</p>"
+          }
+        }
       ]
     },
     {
       "name": "Multicolumn — icons",
-      "settings": { "style": "icon", "columns": 4, "heading": "Why Paw & Parcel", "align": "center", "color_scheme": "scheme-2" },
+      "settings": {
+        "style": "icon",
+        "columns": 4,
+        "heading": "Why Paw & Parcel",
+        "align": "center",
+        "color_scheme": "scheme-2"
+      },
       "blocks": [
-        { "type": "column", "settings": { "icon": "truck", "title": "White-glove delivery", "text": "<p>Room of choice, set up and packaging removed.</p>", "link_label": "" } },
-        { "type": "column", "settings": { "icon": "swatch", "title": "Free fabric samples", "text": "<p>Up to five swatches, delivered free.</p>", "link_label": "" } },
-        { "type": "column", "settings": { "icon": "return", "title": "30-day returns", "text": "<p>Easy returns on unused pieces.</p>", "link_label": "" } },
-        { "type": "column", "settings": { "icon": "hammer", "title": "Built to last", "text": "<p>Solid wood frames and a one-year warranty.</p>", "link_label": "" } }
+        {
+          "type": "column",
+          "settings": {
+            "icon": "truck",
+            "title": "White-glove delivery",
+            "text": "<p>Fast dispatch, thoughtfully packed.</p>",
+            "link_label": ""
+          }
+        },
+        {
+          "type": "column",
+          "settings": {
+            "icon": "swatch",
+            "title": "Free treat samples",
+            "text": "<p>Up to five swatches, delivered free.</p>",
+            "link_label": ""
+          }
+        },
+        {
+          "type": "column",
+          "settings": {
+            "icon": "return",
+            "title": "30-day returns",
+            "text": "<p>Easy returns on unused pieces.</p>",
+            "link_label": ""
+          }
+        },
+        {
+          "type": "column",
+          "settings": {
+            "icon": "hammer",
+            "title": "Built to last",
+            "text": "<p>Tough materials and a 30-day comfort promise.</p>",
+            "link_label": ""
+          }
+        }
       ]
     },
     {
       "name": "Multicolumn — numbered",
-      "settings": { "style": "numbered", "columns": 3, "kicker": "How it works", "heading": "Your room, in three steps", "align": "left", "color_scheme": "scheme-3" },
+      "settings": {
+        "style": "numbered",
+        "columns": 3,
+        "kicker": "How it works",
+        "heading": "Their parcel, in three steps",
+        "align": "left",
+        "color_scheme": "scheme-3"
+      },
       "blocks": [
-        { "type": "column", "settings": { "title": "Measure your space", "text": "<p>Use our size guide and the dimensions on every product page.</p>", "link_label": "" } },
-        { "type": "column", "settings": { "title": "Order free samples", "text": "<p>Feel the fabrics and finishes at home before you decide.</p>", "link_label": "" } },
-        { "type": "column", "settings": { "title": "We deliver & set up", "text": "<p>White-glove delivery to the room of your choice.</p>", "link_label": "" } }
+        {
+          "type": "column",
+          "settings": {
+            "title": "Measure your space",
+            "text": "<p>Use our size guide and the dimensions on every product page.</p>",
+            "link_label": ""
+          }
+        },
+        {
+          "type": "column",
+          "settings": {
+            "title": "Order free samples",
+            "text": "<p>Pick a pet, tick their favourites and choose a delivery rhythm.</p>",
+            "link_label": ""
+          }
+        },
+        {
+          "type": "column",
+          "settings": {
+            "title": "We deliver & set up",
+            "text": "<p>Delivered to your door, with a treat on top.</p>",
+            "link_label": ""
+          }
+        }
       ]
     }
   ]

@@ -53,7 +53,7 @@
                 </li>
               {%- endfor -%}
             {%- else -%}
-              <li class="gallery__slide gallery__slide--art">{%- render 'cosmetic-art', name: 'chair' -%}</li>
+              <li class="gallery__slide gallery__slide--art">{%- render 'cosmetic-art', name: 'bed' -%}</li>
             {%- endif -%}
           </ul>
 
@@ -277,7 +277,7 @@
               {%- if sample != blank and sample.available -%}
                 {%- assign sample_form = 'sample-' | append: section.id -%}
                 <div class="pdp-sample" {{ block.shopify_attributes }}>
-                  {%- render 'icon', name: 'sofa', size: 18 -%}
+                  {%- render 'icon', name: 'gift', size: 18 -%}
                   <div class="pdp-sample__copy">
                     <strong>{{ block.settings.heading | escape }}</strong>
                     {%- if block.settings.text != blank -%}<span>{{ block.settings.text | escape }}</span>{%- endif -%}
@@ -321,6 +321,56 @@
               <div class="pdp__bundle" {{ block.shopify_attributes }}>
                 {%- render 'pp-bundle', product: product, variant: current_variant, heading: block.settings.heading -%}
               </div>
+
+            {%- when 'subscription' -%}
+              {%- if product.selling_plan_groups.size > 0 -%}
+                {%- liquid
+                  assign bs = block.settings
+                  assign first_alloc = current_variant.selling_plan_allocations.first
+                  assign sub_id = 'Subs-' | append: section.id
+                -%}
+                <subscribe-save class="subs color-{{ bs.color_scheme }}" data-form="{{ form_id }}" data-requires="{{ product.requires_selling_plan }}" {{ block.shopify_attributes }}>
+                  <div class="subs__head">
+                    <div>
+                      {%- if bs.kicker != blank -%}<p class="kicker">{{ bs.kicker | escape }}</p>{%- endif -%}
+                      {%- if bs.heading != blank -%}<h2 class="subs__title">{{ bs.heading | escape }}</h2>{%- endif -%}
+                    </div>
+                    {%- if bs.badge != blank -%}<span class="badge badge--new subs__badge">{{ bs.badge | escape }}</span>{%- endif -%}
+                  </div>
+                  <fieldset class="subs__choices">
+                    <legend class="visually-hidden">{{ 'products.purchase_options' | t }}</legend>
+                    {%- unless product.requires_selling_plan -%}
+                      <label class="subs__choice">
+                        <input type="radio" name="{{ sub_id }}-mode" value="once" checked data-subs-mode>
+                        <span><strong>{{ bs.once_label | escape }}</strong>{%- if bs.once_text != blank -%}<span>{{ bs.once_text | escape }}</span>{%- endif -%}</span>
+                      </label>
+                    {%- endunless -%}
+                    <label class="subs__choice">
+                      <input type="radio" name="{{ sub_id }}-mode" value="subscribe"{% if product.requires_selling_plan %} checked{% endif %} data-subs-mode>
+                      <span><strong>{{ bs.subscribe_label | escape }}</strong>{%- if bs.subscribe_text != blank -%}<span>{{ bs.subscribe_text | escape }}</span>{%- endif -%}</span>
+                    </label>
+                  </fieldset>
+                  <div class="subs__freq" data-subs-freq{% unless product.requires_selling_plan %} hidden{% endunless %}>
+                    <label class="label" for="{{ sub_id }}-plan">{{ bs.frequency_label | escape }}</label>
+                    <select class="select" id="{{ sub_id }}-plan" name="selling_plan" form="{{ form_id }}" data-subs-plan{% unless product.requires_selling_plan %} disabled{% endunless %}>
+                      {%- for group in product.selling_plan_groups -%}
+                        {%- if product.selling_plan_groups.size > 1 -%}<optgroup label="{{ group.name | escape }}">{%- endif -%}
+                        {%- for plan in group.selling_plans -%}
+                          <option value="{{ plan.id }}">{{ plan.name | escape }}</option>
+                        {%- endfor -%}
+                        {%- if product.selling_plan_groups.size > 1 -%}</optgroup>{%- endif -%}
+                      {%- endfor -%}
+                    </select>
+                    {%- if first_alloc.selling_plan.description != blank -%}<p class="subs__desc">{{ first_alloc.selling_plan.description | escape }}</p>{%- endif -%}
+                  </div>
+                  <p class="subs__today">{{ bs.today_label | escape }} <strong data-subs-price>{{ current_variant.price | money }}</strong></p>
+                  <script type="application/json" data-subs-json>
+                    { {%- for v in product.variants -%}"{{ v.id }}": { "price": {{ v.price }}, "plans": { {%- for a in v.selling_plan_allocations -%}"{{ a.selling_plan.id }}": {{ a.price }}{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%} } }{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%} }
+                  </script>
+                </subscribe-save>
+              {%- elsif request.design_mode -%}
+                <p class="setup-hint" {{ block.shopify_attributes }}>{{ 'products.subscription_hint' | t }}</p>
+              {%- endif -%}
 
             {%- when 'buy_buttons' -%}
               <div class="pdp__buy" {{ block.shopify_attributes }}>
@@ -573,7 +623,7 @@
           "type": "text",
           "id": "text",
           "label": "Text",
-          "default": "Free fabric samples available for every upholstered piece.",
+          "default": "Free treat samples with every first order.",
           "info": "The product metafield custom.gift_note overrides it."
         }
       ]
@@ -711,6 +761,77 @@
       ]
     },
     {
+      "type": "subscription",
+      "name": "Subscribe & save",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "paragraph",
+          "content": "Shows only on products with subscription plans (selling plans), e.g. from the Shopify Subscriptions app."
+        },
+        {
+          "type": "text",
+          "id": "kicker",
+          "label": "Eyebrow",
+          "default": "Easy replenishment"
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading",
+          "default": "Comfort on your schedule"
+        },
+        {
+          "type": "text",
+          "id": "badge",
+          "label": "Badge",
+          "info": "e.g. \"Save 12% with Subscribe & save\". Match your plan's real discount."
+        },
+        {
+          "type": "text",
+          "id": "once_label",
+          "label": "One-time label",
+          "default": "One-time purchase"
+        },
+        {
+          "type": "text",
+          "id": "once_text",
+          "label": "One-time text",
+          "default": "Perfect for trying it out."
+        },
+        {
+          "type": "text",
+          "id": "subscribe_label",
+          "label": "Subscribe label",
+          "default": "Subscribe & save"
+        },
+        {
+          "type": "text",
+          "id": "subscribe_text",
+          "label": "Subscribe text",
+          "default": "Pause or skip whenever you need."
+        },
+        {
+          "type": "text",
+          "id": "frequency_label",
+          "label": "Frequency label",
+          "default": "Delivery frequency"
+        },
+        {
+          "type": "text",
+          "id": "today_label",
+          "label": "Price label",
+          "default": "Your price today:"
+        },
+        {
+          "type": "color_scheme",
+          "id": "color_scheme",
+          "label": "Color scheme",
+          "default": "scheme-7"
+        }
+      ]
+    },
+    {
       "type": "buy_buttons",
       "name": "Buy buttons",
       "limit": 1,
@@ -817,6 +938,46 @@
             {
               "value": "return",
               "label": "Returns"
+            },
+            {
+              "value": "paw",
+              "label": "Paw"
+            },
+            {
+              "value": "bone",
+              "label": "Bone"
+            },
+            {
+              "value": "bowl",
+              "label": "Food bowl"
+            },
+            {
+              "value": "heart-handshake",
+              "label": "Heart in hand"
+            },
+            {
+              "value": "package-check",
+              "label": "Parcel"
+            },
+            {
+              "value": "badge-check",
+              "label": "Quality badge"
+            },
+            {
+              "value": "chat-heart",
+              "label": "Chat"
+            },
+            {
+              "value": "repeat",
+              "label": "Subscription"
+            },
+            {
+              "value": "scissors",
+              "label": "Grooming"
+            },
+            {
+              "value": "home-heart",
+              "label": "Home"
             }
           ],
           "default": "shield-check"
@@ -941,7 +1102,7 @@
           "type": "text",
           "id": "white_glove_text",
           "label": "White-glove note",
-          "default": "Includes white-glove delivery: room of choice, unpacking and packaging removal.",
+          "default": "Larger items are delivered to your door and packed plastic-free.",
           "info": "Shown for products tagged with the white-glove tag (Theme settings › Delivery) or with custom.white_glove set to true."
         },
         {
@@ -1022,7 +1183,7 @@
           "type": "text",
           "id": "text",
           "label": "Text",
-          "default": "Order a free fabric sample before you decide."
+          "default": "Order a free sample before you decide."
         },
         {
           "type": "text",

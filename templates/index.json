@@ -1,320 +1,219 @@
 {
   "sections": {
     "hero": {
-      "type": "hero",
+      "type": "pet-hero",
       "settings": {
-        "height": "lg",
-        "content_x": "left",
-        "content_y": "bottom",
-        "overlay": 65,
-        "placeholder_art": "room",
-        "kicker": "Designed for better living",
-        "heading": "Make space for beautiful living",
-        "text": "<p>Thoughtfully designed furniture and objects for a home that feels like you.</p>",
-        "button_label": "Shop the collection",
-        "button_style": "light",
-        "button2_label": "Explore new arrivals",
-        "button2_style": "ghost-light"
+        "button2_link": "#bundles"
       }
     },
-    "trust": {
-      "type": "trust-bar",
-      "settings": {
-        "color_scheme": "scheme-2",
-        "caps": true
-      },
+    "categories": {
+      "type": "category-cards",
+      "settings": {},
       "blocks": {
-        "item_1": {
-          "type": "item",
+        "category_1": {
+          "type": "category",
           "settings": {
-            "icon": "truck",
-            "title": "Free shipping",
-            "text": "On orders over $150"
+            "title": "For dogs",
+            "text": "Walks, wagging, and more.",
+            "tint": "#f6d4bf"
           }
         },
-        "item_2": {
-          "type": "item",
+        "category_2": {
+          "type": "category",
           "settings": {
-            "icon": "return",
-            "title": "Easy returns",
-            "text": "30-day returns"
+            "title": "For cats",
+            "text": "Comfort for curious cats.",
+            "tint": "#dce9ca"
           }
         },
-        "item_3": {
-          "type": "item",
+        "category_3": {
+          "type": "category",
           "settings": {
-            "icon": "hammer",
-            "title": "Quality craft",
-            "text": "Made with care"
+            "title": "Small pets",
+            "text": "Tiny companions, big joy.",
+            "tint": "#f7e6b5"
           }
         },
-        "item_4": {
-          "type": "item",
+        "category_4": {
+          "type": "category",
           "settings": {
-            "icon": "shield-check",
-            "title": "Secure checkout",
-            "text": "Shop with confidence"
+            "title": "Wellness",
+            "text": "Daily care, made easy.",
+            "tint": "#d7e9ec"
           }
         }
       },
       "block_order": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4"
+        "category_1",
+        "category_2",
+        "category_3",
+        "category_4"
       ]
     },
-    "rooms": {
-      "type": "editorial-cards",
+    "favourites": {
+      "type": "featured-products",
       "settings": {
-        "kicker": "",
-        "heading": "Shop by room",
-        "text": "<p>Create spaces that feel unmistakably yours.</p>",
-        "card_height": 480
-      },
+        "kicker": "Top picks",
+        "heading": "The new favourites.",
+        "heading_align": "left",
+        "text": "",
+        "link_label": "See best sellers →",
+        "link": "/collections/all?sort_by=best-selling",
+        "link_position": "header",
+        "limit": 4,
+        "columns": 4,
+        "layout": "grid",
+        "card_style": "boxed",
+        "image_ratio": "wide",
+        "card_button": "solid",
+        "quick_add_position": "below",
+        "show_rating": true,
+        "color_scheme": "scheme-2"
+      }
+    },
+    "bundle": {
+      "type": "bundle-builder",
+      "settings": {},
       "blocks": {
-        "card_1": {
-          "type": "card",
+        "pet_1": {
+          "type": "pet",
           "settings": {
-            "title": "Living room",
-            "text": "Comfort meets character",
-            "link_label": "Explore →"
+            "label": "For a dog"
           }
         },
-        "card_2": {
-          "type": "card",
+        "pet_2": {
+          "type": "pet",
           "settings": {
-            "title": "Bedroom",
-            "text": "A softer place to unwind",
-            "link_label": "Explore →"
-          }
-        },
-        "card_3": {
-          "type": "card",
-          "settings": {
-            "title": "Dining",
-            "text": "Made for gathering",
-            "link_label": "Explore →"
-          }
-        },
-        "card_4": {
-          "type": "card",
-          "settings": {
-            "title": "Home office",
-            "text": "Work beautifully",
-            "link_label": "Explore →"
+            "label": "For a cat"
           }
         }
       },
       "block_order": [
-        "card_1",
-        "card_2",
-        "card_3",
-        "card_4"
+        "pet_1",
+        "pet_2"
+      ]
+    },
+    "benefits": {
+      "type": "benefit-cards",
+      "settings": {},
+      "blocks": {
+        "benefit_1": {
+          "type": "benefit",
+          "settings": {
+            "icon": "heart-handshake",
+            "title": "Made with heart",
+            "text": "Considered finds from pet-first makers.",
+            "tint": "#f7e6b5"
+          }
+        },
+        "benefit_2": {
+          "type": "benefit",
+          "settings": {
+            "icon": "leaf",
+            "title": "Better ingredients",
+            "text": "Wholesome picks for everyday wellbeing.",
+            "tint": "#d7e9ec"
+          }
+        },
+        "benefit_3": {
+          "type": "benefit",
+          "settings": {
+            "icon": "package-check",
+            "title": "Parcel-perfect delivery",
+            "text": "Fast dispatch, thoughtfully packed.",
+            "tint": "#f6d4bf"
+          }
+        }
+      },
+      "block_order": [
+        "benefit_1",
+        "benefit_2",
+        "benefit_3"
       ]
     },
     "best_sellers": {
       "type": "featured-products",
       "settings": {
-        "kicker": "",
-        "heading": "Best sellers",
-        "text": "<p>The pieces our customers love most.</p>",
-        "heading_align": "center",
-        "link_label": "Shop all best sellers →",
-        "link_position": "bottom",
-        "limit": 4,
+        "kicker": "Loved lately",
+        "heading": "Best sellers, big tails.",
+        "link_label": "",
+        "layout": "carousel",
+        "limit": 8,
+        "heading_align": "left",
+        "text": "",
         "columns": 4,
-        "card_style": "plain",
-        "image_ratio": "classic",
-        "quick_add_position": "below",
-        "color_scheme": "scheme-1"
+        "card_style": "boxed",
+        "image_ratio": "wide",
+        "card_button": "solid",
+        "color_scheme": "scheme-2"
       }
     },
-    "slow_living": {
-      "type": "image-with-text",
-      "settings": {
-        "layout": "panel",
-        "image_side": "left",
-        "placeholder_art": "room",
-        "min_height": 600,
-        "kicker": "Our point of view",
-        "kicker_plain": true,
-        "heading": "The art of slow living",
-        "text": "<p>Create a home that gives you room to breathe. Discover timeless pieces, natural textures, and thoughtful details designed for everyday living.</p>",
-        "button_label": "Discover our philosophy",
-        "button_style": "outline",
-        "color_scheme": "scheme-4"
-      }
-    },
-    "new_arrivals": {
-      "type": "featured-products",
-      "settings": {
-        "kicker": "",
-        "heading": "New arrivals",
-        "text": "<p>Fresh pieces for spaces that keep evolving.</p>",
-        "heading_align": "center",
-        "link_label": "Shop new arrivals →",
-        "link_position": "bottom",
-        "limit": 4,
-        "columns": 4,
-        "card_style": "plain",
-        "image_ratio": "classic",
-        "show_rating": false,
-        "color_scheme": "scheme-1"
-      }
-    },
-    "natural": {
-      "type": "hero",
-      "settings": {
-        "height": "md",
-        "content_x": "left",
-        "content_y": "center",
-        "overlay": 60,
-        "placeholder_art": "sofa",
-        "title_as_h1": false,
-        "kicker": "A considered edit",
-        "heading": "The natural collection",
-        "text": "<p>Warm woods, organic textures, and timeless forms inspired by nature.</p>",
-        "button_label": "Explore the collection",
-        "button_style": "light",
-        "button2_label": ""
-      }
-    },
-    "styles": {
-      "type": "editorial-cards",
-      "settings": {
-        "kicker": "",
-        "heading": "Find your style",
-        "card_height": 480
-      },
+    "subscribe": {
+      "type": "split-panel",
+      "settings": {},
       "blocks": {
-        "card_1": {
-          "type": "card",
+        "point_1": {
+          "type": "point",
           "settings": {
-            "title": "Minimal",
-            "text": "Clean lines. Quiet luxury.",
-            "link_label": ""
+            "text": "Save 10% on every recurring parcel"
           }
         },
-        "card_2": {
-          "type": "card",
+        "point_2": {
+          "type": "point",
           "settings": {
-            "title": "Organic",
-            "text": "Natural textures. Earthy tones.",
-            "link_label": ""
+            "text": "Pause, skip, or adjust whenever you need"
           }
         },
-        "card_3": {
-          "type": "card",
+        "point_3": {
+          "type": "point",
           "settings": {
-            "title": "Modern",
-            "text": "Bold forms. Contemporary living.",
-            "link_label": ""
-          }
-        },
-        "card_4": {
-          "type": "card",
-          "settings": {
-            "title": "Timeless",
-            "text": "Pieces made to last.",
-            "link_label": ""
+            "text": "A surprise treat in every third delivery"
           }
         }
       },
       "block_order": [
-        "card_1",
-        "card_2",
-        "card_3",
-        "card_4"
+        "point_1",
+        "point_2",
+        "point_3"
       ]
     },
-    "shop_the_look": {
-      "type": "shop-the-look",
+    "journal": {
+      "type": "blog-posts",
       "settings": {
-        "kicker": "A room to return to",
-        "heading": "Shop the look",
-        "text": "<p>Layer sculptural forms, tactile finishes, and low-lit warmth for an interior that feels effortlessly composed.</p>",
-        "button_label": "Shop the look",
-        "show_list": false,
-        "scene_height": 640
-      },
-      "blocks": {
-        "hotspot_1": {
-          "type": "hotspot",
-          "settings": {
-            "x": 34,
-            "y": 38
-          }
-        },
-        "hotspot_2": {
-          "type": "hotspot",
-          "settings": {
-            "x": 62,
-            "y": 56
-          }
-        },
-        "hotspot_3": {
-          "type": "hotspot",
-          "settings": {
-            "x": 46,
-            "y": 76
-          }
-        }
-      },
-      "block_order": [
-        "hotspot_1",
-        "hotspot_2",
-        "hotspot_3"
-      ]
-    },
-    "promo": {
-      "type": "hero",
-      "settings": {
-        "height": "sm",
-        "content_x": "left",
-        "content_y": "center",
-        "overlay": 55,
-        "placeholder_art": "lamp",
-        "title_as_h1": false,
-        "kicker": "",
-        "heading": "Small details. Big difference.",
-        "text": "<p>Discover the finishing touches that transform a room.</p>",
-        "button_label": "Shop home accessories",
-        "button_style": "light",
-        "button2_label": ""
+        "kicker": "The paw print",
+        "heading": "Fresh reads for pet people.",
+        "text": "",
+        "link_label": "Read the journal",
+        "limit": 3,
+        "color_scheme": "scheme-1"
       }
     },
     "testimonials": {
-      "type": "testimonials",
-      "settings": {
-        "layout": "lined",
-        "kicker": "",
-        "heading": "Made for real homes",
-        "color_scheme": "scheme-3"
-      },
+      "type": "pet-testimonials",
+      "settings": {},
       "blocks": {
         "testimonial_1": {
           "type": "testimonial",
           "settings": {
-            "quote": "Everything feels beautifully considered. The quality and design completely transformed our living room.",
+            "quote": "The parcel felt so thoughtfully chosen. Olive knew exactly where her new treats were the moment it arrived.",
             "author": "Customer name",
-            "detail": "Verified buyer"
+            "detail": "Pet's person"
           }
         },
         "testimonial_2": {
           "type": "testimonial",
           "settings": {
-            "quote": "The lamp is even more beautiful in person. It gives the whole room a softer, warmer feeling.",
+            "quote": "Our dog food subscription has made life simpler and the ingredients are a genuine win for Archie.",
             "author": "Customer name",
-            "detail": "Verified buyer"
+            "detail": "Pet's person"
           }
         },
         "testimonial_3": {
           "type": "testimonial",
           "settings": {
-            "quote": "Beautiful materials, quick delivery and pieces that feel made to stay.",
+            "quote": "It is the rare pet shop that feels as nice for people as it does for the pets they adore.",
             "author": "Customer name",
-            "detail": "Verified buyer"
+            "detail": "Pet's person"
           }
         }
       },
@@ -324,74 +223,71 @@
         "testimonial_3"
       ]
     },
-    "social": {
-      "type": "social-gallery",
-      "settings": {
-        "heading": "Home, your way",
-        "text": "<p>See how our community styles their spaces.</p>",
-        "layout": "mosaic",
-        "link_label": "@havenandco · Follow along →"
-      },
+    "size_guide": {
+      "type": "guide-tabs",
+      "settings": {},
       "blocks": {
-        "photo_1": {
-          "type": "photo",
-          "settings": {}
+        "size_1": {
+          "type": "size",
+          "settings": {
+            "label": "Small",
+            "title": "Small · under 10 kg",
+            "text": "Ideal for Chihuahuas, toy breeds, puppies, and petite companions."
+          }
         },
-        "photo_2": {
-          "type": "photo",
-          "settings": {}
+        "size_2": {
+          "type": "size",
+          "settings": {
+            "label": "Medium",
+            "title": "Medium · 10–25 kg",
+            "text": "A comfortable fit for Beagles, Spaniels, Corgis, and similar builds."
+          }
         },
-        "photo_3": {
-          "type": "photo",
-          "settings": {}
-        },
-        "photo_4": {
-          "type": "photo",
-          "settings": {}
-        },
-        "photo_5": {
-          "type": "photo",
-          "settings": {}
-        },
-        "photo_6": {
-          "type": "photo",
-          "settings": {}
+        "size_3": {
+          "type": "size",
+          "settings": {
+            "label": "Large",
+            "title": "Large · 25 kg +",
+            "text": "Designed for Labs, Shepherds, larger mixed breeds, and gentle giants."
+          }
         }
       },
       "block_order": [
-        "photo_1",
-        "photo_2",
-        "photo_3",
-        "photo_4",
-        "photo_5",
-        "photo_6"
+        "size_1",
+        "size_2",
+        "size_3"
       ]
+    },
+    "rewards": {
+      "type": "callout-band",
+      "settings": {}
     },
     "newsletter": {
       "type": "newsletter",
       "settings": {
-        "kicker": "",
-        "heading": "Make your home a little more beautiful.",
-        "text": "<p>Join our community for new collections, interior inspiration, styling ideas, and exclusive offers.</p>",
+        "layout": "center",
+        "field_style": "box",
+        "kicker": "Stay close",
+        "heading": "A little good news for your inbox.",
+        "text": "<p>New drops, care notes, and the occasional excellent pet photo. No fluff, unless it is on a dog.</p>",
         "placeholder": "Your email address",
-        "button_label": "Join us",
-        "color_scheme": "scheme-5"
+        "button_label": "Join the pack",
+        "color_scheme": "scheme-2"
       }
     }
   },
   "order": [
     "hero",
-    "trust",
-    "rooms",
+    "categories",
+    "favourites",
+    "bundle",
+    "benefits",
     "best_sellers",
-    "slow_living",
-    "new_arrivals",
-    "natural",
-    "styles",
-    "shop_the_look",
-    "promo",
+    "subscribe",
+    "journal",
     "testimonials",
-    "social",
+    "size_guide",
+    "rewards",
     "newsletter"
   ]
 }

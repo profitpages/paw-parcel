@@ -100,7 +100,7 @@
 
     <div class="header__icons">
       {%- if s.show_search -%}
-        <a class="icon-btn" href="{{ routes.search_url }}" data-search-open aria-label="{{ 'general.search' | t }}">{% render 'icon', name: 'search', size: 21 %}</a>
+        <a class="icon-btn header__search" href="{{ routes.search_url }}" data-search-open aria-label="{{ 'general.search' | t }}">{% render 'icon', name: 'search', size: 21 %}</a>
       {%- endif -%}
       {%- if s.show_account and shop.customer_accounts_enabled -%}
         <a class="icon-btn header__account" href="{% if customer %}{{ routes.account_url }}{% else %}{{ routes.account_login_url }}{% endif %}" aria-label="{{ 'general.account' | t }}">{% render 'icon', name: 'user', size: 21 %}</a>

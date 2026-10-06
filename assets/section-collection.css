@@ -15,7 +15,7 @@
 .coll-hero--overlay .coll-hero__kicker { margin-bottom: 16px; color: var(--text); letter-spacing: .18em; }
 .coll-hero--overlay .coll-hero__title { margin-bottom: 20px; font-size: calc(clamp(3rem, 4.5vw, 3.75rem) * var(--heading-scale)); font-weight: 400; line-height: 1; }
 .coll-hero--overlay .coll-hero__text { font-size: .94rem; line-height: 1.6; color: var(--muted); margin-bottom: 0; }
-.coll-hero--overlay .coll-hero__support { margin-top: 24px; font-size: .69rem; letter-spacing: .1em; text-transform: uppercase; }
+.coll-hero--overlay .coll-hero__support { margin-top: 24px; font-size: .82rem; letter-spacing: 0; text-transform: none; }
 .coll-hero--overlay .coll-hero__cta { margin-top: 28px; }
 .coll-hero__copy { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: clamp(40px, 7vw, 128px); }
 .coll-hero__copy > * { margin: 0; }
@@ -31,13 +31,13 @@
 .coll__tabs { margin-bottom: 4px; border-block: 1px solid var(--border); }
 .coll__tabs ul { display: flex; gap: 6px 28px; overflow-x: auto; scrollbar-width: none; list-style: none; margin: 0; padding: 0; }
 .coll__tabs ul::-webkit-scrollbar { display: none; }
-.coll__tab { position: relative; display: inline-block; padding: 16px 0; white-space: nowrap; font-size: .69rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; text-decoration: none; color: var(--muted); }
+.coll__tab { position: relative; display: inline-block; padding: 16px 0; white-space: nowrap; font-size: .82rem; font-weight: 600; letter-spacing: 0; text-transform: none; text-decoration: none; color: var(--muted); }
 .coll__tab:hover, .coll__tab.is-active { color: var(--text); }
 .coll__tab.is-active::after { content: ''; position: absolute; left: 0; right: 0; bottom: 12px; height: 1px; background: var(--text); }
 .coll__tools { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
-.coll__bar-count { margin: 0; font-size: .69rem; letter-spacing: .1em; text-transform: uppercase; }
+.coll__bar-count { margin: 0; font-size: .82rem; letter-spacing: 0; text-transform: none; }
 .coll__actions { display: flex; align-items: center; gap: 8px; }
-.coll__filter-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border: 1px solid var(--border); background: none; color: var(--text); font-size: .64rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; transition: background-color .2s, color .2s; }
+.coll__filter-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border: 1px solid var(--border); background: none; color: var(--text); font-size: .82rem; font-weight: 600; letter-spacing: 0; text-transform: none; transition: background-color .2s, color .2s; }
 .coll__filter-btn:hover { background: var(--blush); }
 .coll__sort-select { width: auto; min-height: 44px; border-color: var(--border); font-size: .75rem; }
 .coll__density { display: flex; gap: 8px; }
@@ -57,19 +57,19 @@
 .coll--drawer .coll__count { display: none; }
 
 .coll__count { margin: 0; font-size: .88rem; color: var(--muted); }
-.coll__note { margin: 0; font-size: .68rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+.coll__note { margin: 0; font-size: .82rem; font-weight: 700; letter-spacing: 0; text-transform: none; color: var(--muted); }
 .active-filters { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
 .coll .product-grid { column-gap: 20px; row-gap: 44px; }
-.pagination__note { margin: 0; font-size: .64rem; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+.pagination__note { margin: 0; font-size: .82rem; letter-spacing: 0; text-transform: none; color: var(--muted); }
 .pagination .pagination__more { min-width: 0; padding-inline: 32px; }
 
 /* ---------- Filters (drawer by default) ---------- */
 .filters { color: var(--text); background: var(--bg); }
 .filters__head { display: flex; align-items: baseline; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid var(--border); }
 .filters__title { margin: 0; font: 400 1.5rem var(--font-heading); letter-spacing: 0; text-transform: none; }
-.filters__clear { margin-left: auto; font-size: .68rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+.filters__clear { margin-left: auto; font-size: .82rem; font-weight: 700; letter-spacing: 0; text-transform: none; color: var(--accent); }
 .filter { border-bottom: 1px solid var(--border); }
-.filter__title { display: flex; align-items: center; gap: 8px; padding: 16px 0; list-style: none; cursor: pointer; font-size: .69rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
+.filter__title { display: flex; align-items: center; gap: 8px; padding: 16px 0; list-style: none; cursor: pointer; font-size: .82rem; font-weight: 600; letter-spacing: 0; text-transform: none; }
 .filter__title::-webkit-details-marker { display: none; }
 .filter__title .icon { margin-left: auto; transition: transform .25s; }
 .filter[open] .filter__title .icon { transform: rotate(180deg); }
@@ -150,3 +150,22 @@
   .grid-promo--full .grid-promo__media { min-height: 260px; }
   .grid-promo__media { min-height: 220px; }
 }
+
+/* ==========================================================================
+   Paw & Parcel collection skin (Canva page 3): pill toolbar, rounded filter drawer.
+   ========================================================================== */
+.coll__bar-count { font-size: .95rem; letter-spacing: 0; text-transform: none; color: var(--muted); }
+.coll__bar-count strong, .coll__bar-count b { color: var(--text); }
+.coll__filter-btn { min-height: 46px; padding: 0 20px; border: 2px solid var(--text); border-radius: 999px; font-size: .92rem; font-weight: 700; letter-spacing: 0; text-transform: none; }
+.coll__filter-btn:hover { background: var(--text); color: var(--bg); }
+.coll__density { gap: 4px; padding: 3px; border: 1px solid var(--border); border-radius: 999px; background: var(--card); }
+.coll__density-btn { width: 38px; height: 38px; border-radius: 50%; font-size: .85rem; font-weight: 700; }
+.coll__density-btn[aria-pressed='true'] { background: var(--text); color: var(--bg); }
+.coll__tab { font-size: .9rem; letter-spacing: 0; text-transform: none; font-weight: 700; }
+.coll__note, .pagination__note { font-size: .85rem; letter-spacing: 0; text-transform: none; }
+.coll-hero--overlay .coll-hero__support { font-size: .9rem; letter-spacing: 0; text-transform: none; }
+.filters__clear { font-size: .88rem; letter-spacing: 0; text-transform: none; }
+.filter__title { font-size: 1rem; font-weight: 700; letter-spacing: 0; text-transform: none; }
+.coll--drawer .filters { border-radius: 28px 0 0 28px; }
+@media (max-width: 749px) { .coll--drawer .filters { border-radius: 0; } }
+.filter__price .input { border-radius: 14px; }

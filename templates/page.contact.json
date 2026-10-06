@@ -7,40 +7,10 @@
     "form": {
       "type": "contact-form",
       "settings": {}
-    },
-    "showrooms": {
-      "type": "boutiques",
-      "settings": {},
-      "blocks": {
-        "store_1": {
-          "type": "store",
-          "settings": {}
-        },
-        "store_2": {
-          "type": "store",
-          "settings": {
-            "city": "Paris",
-            "address": "8 Rue Exemple\n75003 Paris"
-          }
-        },
-        "store_3": {
-          "type": "store",
-          "settings": {
-            "city": "New York",
-            "address": "100 Example Avenue\nNew York, NY"
-          }
-        }
-      },
-      "block_order": [
-        "store_1",
-        "store_2",
-        "store_3"
-      ]
     }
   },
   "order": [
     "main",
-    "form",
-    "showrooms"
+    "form"
   ]
 }

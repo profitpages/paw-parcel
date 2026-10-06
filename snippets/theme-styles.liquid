@@ -53,11 +53,22 @@
     --blush: {{ settings.color_blush }};
     --linen: {{ settings.color_linen }};
     --champagne: {{ settings.color_champagne }};
-    --slab-color: color-mix(in srgb, {{ settings.color_champagne }} 38%, transparent);
+    --slab-color: rgba({{ settings.color_slab.red }}, {{ settings.color_slab.green }}, {{ settings.color_slab.blue }}, .08);
     /* aliases used by shared components */
     --orb-1: var(--blush);
     --orb-2: var(--linen);
     --orb-3: var(--champagne);
+    --coral: {{ settings.color_coral }};
+    --sky: {{ settings.color_sky }};
+    --sage: {{ settings.color_sage }};
+    --butter: {{ settings.color_champagne }};
+    --peach: {{ settings.color_blush }};
+    --oat: {{ settings.color_linen }};
+    --slab-rgb: {{ settings.color_slab.red }}, {{ settings.color_slab.green }}, {{ settings.color_slab.blue }};
+    /* 2.5D depth: a solid slab under the element plus a soft cast shadow */
+    --depth-shadow: 0 var(--slab) 0 rgba(var(--slab-rgb), calc(.07 * var(--shadow-k))), 0 calc(var(--slab) * 1.6) 45px rgba(var(--slab-rgb), calc(.13 * var(--shadow-k)));
+    --depth-shadow-hover: 0 calc(var(--slab) * 1.4) 0 rgba(var(--slab-rgb), calc(.07 * var(--shadow-k))), 0 calc(var(--slab) * 2) 52px rgba(var(--slab-rgb), calc(.17 * var(--shadow-k)));
+    --depth-shadow-sm: 0 calc(var(--slab) * .5) 0 rgba(var(--slab-rgb), calc(.07 * var(--shadow-k))), 0 calc(var(--slab) * .9) 26px rgba(var(--slab-rgb), calc(.11 * var(--shadow-k)));
     --stars: {{ settings.color_stars }};
     --sale: {{ settings.color_sale }};
     --sale-text: {{ settings.color_sale_text }};

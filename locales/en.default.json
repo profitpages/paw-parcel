@@ -76,7 +76,7 @@
     "added_short": "Added ✓",
     "on_sale": "Sale",
     "low_stock_badge": "Low stock",
-    "view_in_room": "View in your room",
+    "view_in_room": "View in your space",
     "delivery_estimate": "Estimated delivery: [from] – [to]",
     "delivery_days": "Estimated delivery: {{ min }}–{{ max }} business days",
     "dim_w": "W",
@@ -100,7 +100,9 @@
       "material": "Materials",
       "finish": "Finish",
       "dimensions": "Overall"
-    }
+    },
+    "purchase_options": "Purchase options",
+    "subscription_hint": "Subscribe & save appears here on products with subscription plans (add a subscriptions app and assign plans to this product)."
   },
   "cart": {
     "apply": "Apply",
@@ -171,9 +173,9 @@
     "kicker": "Find your next piece",
     "more": "Collections & articles",
     "no_results": "Nothing found for “{{ terms }}”",
-    "no_results_tip": "Check the spelling or try a broader word, like “sofa” or “lamp”.",
+    "no_results_tip": "Check the spelling or try a broader word, like “treats” or “bed”.",
     "page": "Page",
-    "placeholder": "Search furniture, decor and lighting",
+    "placeholder": "Search treats, toys, food…",
     "popular": "Try:",
     "products": "Products",
     "results_count": {
@@ -187,9 +189,9 @@
     "modal_title": "Search {{ shop }}"
   },
   "sections": {
-    "blog_demo_1": "How to layer textures in a neutral room",
-    "blog_demo_2": "Bouclé, linen or velvet: choosing your fabric",
-    "blog_demo_3": "Five ways to make a small space feel bigger",
+    "blog_demo_1": "A calmer approach to choosing everyday food.",
+    "blog_demo_2": "Little grooming rituals that build trust.",
+    "blog_demo_3": "Three tiny wins for happier everyday walks.",
     "blog_placeholder": "Pick a blog in the theme editor to show your posts here.",
     "reviewed": "Reviewed",
     "reviews_hint": "Install a reviews app (Judge.me, Okendo, Shopify Product Reviews…) and add its block to this section. Shoppers won't see this message.",
@@ -228,7 +230,11 @@
     "fit_no": "It's larger than your space.",
     "fit_door_ok": "It will pass through your doorway.",
     "fit_door_no": "It may not pass through your doorway — contact us about delivery options.",
-    "fit_hint": "Add custom.width and custom.depth to the product (or sizes in this section) to show the fit checker. Shoppers won't see this message."
+    "fit_hint": "Add custom.width and custom.depth to the product (or sizes in this section) to show the fit checker. Shoppers won't see this message.",
+    "bundle_pick_products": "Choose products for this tab in the theme editor.",
+    "browse": "Browse",
+    "previous_testimonial": "Previous testimonial",
+    "next_testimonial": "Next testimonial"
   },
   "newsletter": {
     "email_label": "Your email address",
@@ -354,7 +360,7 @@
     "reward_percent_short": "{{ percent }}% off",
     "reward_gift_short": "Free gift",
     "timer_default": "Your cart is reserved for {{ time }}",
-    "upsells_heading": "Complete the room",
+    "upsells_heading": "Little extras they'll love",
     "payment_methods": "Payment methods we accept"
   }
 }

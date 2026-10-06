@@ -12,42 +12,35 @@
             "menu": "main-menu"
           }
         },
-        "rooms": {
-          "type": "menu",
-          "settings": {
-            "heading": "Rooms",
-            "menu": "footer"
-          }
-        },
-        "about": {
-          "type": "menu",
-          "settings": {
-            "heading": "About",
-            "menu": "footer"
-          }
-        },
         "help": {
           "type": "menu",
           "settings": {
-            "heading": "Help",
+            "heading": "Need a paw?",
             "menu": "footer"
+          }
+        },
+        "hello": {
+          "type": "text",
+          "settings": {
+            "heading": "Say hello",
+            "text": "<p>Monday–Friday, 9am–5pm. We are always happy to talk pets.</p>"
           }
         }
       },
       "block_order": [
         "shop",
-        "rooms",
-        "about",
-        "help"
+        "help",
+        "hello"
       ],
       "settings": {
         "color_scheme": "scheme-6",
-        "blurb": "<p>Thoughtfully designed pieces for better everyday living.</p>",
+        "blurb": "<p>A brighter kind of pet supply shop, made for the whole household.</p>",
         "show_social": true,
         "show_country": true,
         "show_language": true,
         "show_policies": true,
-        "show_payment": true
+        "show_payment": true,
+        "copyright": "Made for good pets."
       }
     }
   },

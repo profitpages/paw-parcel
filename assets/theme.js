@@ -388,6 +388,7 @@
       if (!v) { if (btn) btn.disabled = true; if (label) label.textContent = theme.strings.unavailable; return; }
       const idInput = this.form && $('[data-variant-id]', this.form);
       if (idInput) idInput.value = v.id;
+      this.dispatchEvent(new CustomEvent('pp:variant', { detail: v, bubbles: false }));
       if (btn) btn.disabled = !v.available;
       if (label) label.textContent = v.available ? theme.strings.addToCart : theme.strings.soldOut;
       if (v.featured_media) $('media-gallery', this)?.goToMedia(v.featured_media.id);
@@ -1052,6 +1053,85 @@
   }
   define('tab-set', TabSet);
 
+  /* ---------- Paw & Parcel: bundle builder ---------- */
+  class BundleBuilder extends HTMLElement {
+    connectedCallback() {
+      this.tabs = $$('[data-bb-tab]', this);
+      this.panels = $$('[data-bb-panel]', this);
+      this.media = $$('[data-bb-media]', this);
+      this.totalEl = $('[data-bb-total]', this);
+      this.btn = $('[data-bb-add]', this);
+      this.err = $('[data-bb-error]', this);
+      this.index = 0;
+      this.tabs.forEach((tab, i) => {
+        tab.addEventListener('click', () => this.select(i));
+        tab.addEventListener('keydown', (e) => {
+          const n = this.tabs.length;
+          let k = null;
+          if (e.key === 'ArrowRight' || e.key === 'ArrowDown') k = (i + 1) % n;
+          if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') k = (i - 1 + n) % n;
+          if (e.key === 'Home') k = 0;
+          if (e.key === 'End') k = n - 1;
+          if (k !== null) { e.preventDefault(); this.select(k); this.tabs[k].focus(); }
+        });
+      });
+      this.addEventListener('change', (e) => { if (e.target.matches('.bb__check')) this.total(); });
+      this.btn?.addEventListener('click', () => this.add());
+      this.total();
+    }
+    select(i) {
+      this.index = i;
+      this.tabs.forEach((t, k) => { const on = k === i; t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1; });
+      this.panels.forEach((p) => { p.hidden = Number(p.dataset.bbPanel) !== i; });
+      this.media.forEach((m) => { m.hidden = Number(m.dataset.bbMedia) !== i; });
+      this.total();
+    }
+    checked() { return $$('.bb__check:checked:not(:disabled)', this.panels[this.index] || this); }
+    total() {
+      const boxes = this.checked();
+      const sum = boxes.reduce((n, b) => n + Number(b.dataset.price || 0), 0);
+      if (this.totalEl) this.totalEl.textContent = formatMoney(sum);
+      if (this.btn) this.btn.disabled = boxes.length === 0;
+    }
+    async add() {
+      const items = this.checked().map((b) => ({ id: Number(b.value), quantity: 1 }));
+      if (!items.length || this.btn.disabled) return;
+      if (this.err) this.err.hidden = true;
+      this.btn.classList.add('is-loading');
+      let ok = false;
+      try { await Cart.addItems(items); ok = true; Cart.afterAdd(); }
+      catch (ex) { if (this.err) { this.err.textContent = ex.message; this.err.hidden = false; } else toast(ex.message); }
+      finally { this.btn.classList.remove('is-loading'); }
+      if (ok) addedPop(this.btn);
+    }
+  }
+  define('bundle-builder', BundleBuilder);
+
+  /* ---------- Paw & Parcel: subscribe & save (selling plans) ---------- */
+  class SubscribeSave extends HTMLElement {
+    connectedCallback() {
+      try { this.data = JSON.parse($('[data-subs-json]', this)?.textContent || '{}'); } catch (e) { this.data = {}; }
+      this.form = document.getElementById(this.dataset.form);
+      this.plan = $('[data-subs-plan]', this);
+      this.freq = $('[data-subs-freq]', this);
+      this.priceEl = $('[data-subs-price]', this);
+      this.addEventListener('change', () => this.update());
+      this.closest('product-info')?.addEventListener('pp:variant', () => this.update());
+      this.update();
+    }
+    update() {
+      const sub = $('[data-subs-mode]:checked', this)?.value === 'subscribe' || this.dataset.requires === 'true';
+      if (this.freq) this.freq.hidden = !sub;
+      if (this.plan) this.plan.disabled = !sub;
+      const id = this.form && $('[data-variant-id]', this.form)?.value;
+      const v = this.data[id];
+      if (!v || !this.priceEl) return;
+      const price = sub && this.plan && v.plans[this.plan.value] != null ? v.plans[this.plan.value] : v.price;
+      this.priceEl.textContent = formatMoney(price);
+    }
+  }
+  define('subscribe-save', SubscribeSave);
+
   /* ---------- Quote slider ---------- */
   class QuoteSlider extends HTMLElement {
     connectedCallback() {
@@ -1065,6 +1145,7 @@
       if (!n) return;
       this.index = (i + n) % n;
       this.slides.forEach((s, k) => { s.hidden = k !== this.index; });
+      const c = $('[data-count]', this); if (c) c.textContent = String(this.index + 1);
     }
     goToBlock(el) { const i = this.slides.indexOf(el); if (i > -1) this.go(i); }
   }

@@ -1,185 +1,271 @@
 {
   "sections": {
-    "banner": {
-      "type": "collection-hero",
+    "hero": {
+      "type": "pet-hero",
       "settings": {
-        "layout": "overlay",
-        "kicker": "The Paw & Parcel collection",
-        "support": "Designed for everyday living.",
-        "link_label": "Shop the collection",
-        "color_scheme": "scheme-2"
+        "source": "collection",
+        "show_breadcrumb": true,
+        "photo_style": "arch",
+        "kicker": "For everyday tail wags",
+        "heading": "Everyday essentials, thoughtfully chosen.",
+        "text": "<p>From nourishing bowls to soft places to land, discover the little things that make every day feel extra loved.</p>",
+        "button_label": "Shop the collection",
+        "button_style": "solid",
+        "button2_label": "",
+        "note": "Loved by happy pets 🐾",
+        "color_scheme": "scheme-7"
       }
+    },
+    "stats": {
+      "type": "stat-tiles",
+      "settings": {},
+      "blocks": {
+        "stat_1": {
+          "type": "stat",
+          "settings": {
+            "value": "98%",
+            "label": "happy customer rating",
+            "tint": "#ffffff"
+          }
+        },
+        "stat_2": {
+          "type": "stat",
+          "settings": {
+            "value": "48hr",
+            "label": "dispatch promise",
+            "tint": "#dce9ca"
+          }
+        },
+        "stat_3": {
+          "type": "stat",
+          "settings": {
+            "value": "4.9/5",
+            "label": "average product review",
+            "tint": "#ffffff"
+          }
+        },
+        "stat_4": {
+          "type": "stat",
+          "settings": {
+            "value": "Free",
+            "label": "shipping over $49",
+            "tint": "#f6d4bf"
+          }
+        }
+      },
+      "block_order": [
+        "stat_1",
+        "stat_2",
+        "stat_3",
+        "stat_4"
+      ]
+    },
+    "chips": {
+      "type": "chip-links",
+      "settings": {},
+      "blocks": {
+        "tag_1": {
+          "type": "tag",
+          "settings": {
+            "tag": "dog",
+            "label": "Dogs"
+          }
+        },
+        "tag_2": {
+          "type": "tag",
+          "settings": {
+            "tag": "cat",
+            "label": "Cats"
+          }
+        },
+        "tag_3": {
+          "type": "tag",
+          "settings": {
+            "tag": "small-pet",
+            "label": "Small pets"
+          }
+        },
+        "tag_4": {
+          "type": "tag",
+          "settings": {
+            "tag": "wellness",
+            "label": "Wellness"
+          }
+        },
+        "tag_5": {
+          "type": "tag",
+          "settings": {
+            "tag": "new",
+            "label": "New arrivals"
+          }
+        },
+        "tag_6": {
+          "type": "tag",
+          "settings": {
+            "tag": "best-seller",
+            "label": "Best sellers"
+          }
+        }
+      },
+      "block_order": [
+        "tag_1",
+        "tag_2",
+        "tag_3",
+        "tag_4",
+        "tag_5",
+        "tag_6"
+      ]
     },
     "grid": {
       "type": "main-collection",
       "settings": {
         "filter_layout": "drawer",
         "columns": 4,
-        "card_style": "plain",
-        "image_ratio": "classic",
-        "quick_add_position": "overlay",
+        "columns_mobile": "2",
+        "card_style": "boxed",
+        "image_ratio": "wide",
+        "quick_add_position": "below",
         "per_page": 12,
         "load_more": true
-      },
-      "blocks": {
-        "tab_1": {
-          "type": "tab",
-          "settings": {
-            "label": "All furniture"
-          }
-        },
-        "tab_2": {
-          "type": "tab",
-          "settings": {
-            "label": "Sofas"
-          }
-        },
-        "tab_3": {
-          "type": "tab",
-          "settings": {
-            "label": "Lounge chairs"
-          }
-        },
-        "tab_4": {
-          "type": "tab",
-          "settings": {
-            "label": "Coffee tables"
-          }
-        },
-        "tab_5": {
-          "type": "tab",
-          "settings": {
-            "label": "Dining tables"
-          }
-        },
-        "tab_6": {
-          "type": "tab",
-          "settings": {
-            "label": "Side tables"
-          }
-        },
-        "tab_7": {
-          "type": "tab",
-          "settings": {
-            "label": "Storage"
-          }
-        },
-        "promo_8": {
-          "type": "promo",
-          "settings": {
-            "position": 1,
-            "width": "full",
-            "image_right": false,
-            "kicker": "Living, considered",
-            "heading": "The pieces that anchor a room",
-            "text": "<p>Begin with the silhouettes that make everything else feel possible.</p>",
-            "link_label": "Explore living room",
-            "color_scheme": "scheme-4"
-          }
-        },
-        "promo_9": {
-          "type": "promo",
-          "settings": {
-            "position": 5,
-            "width": "full",
-            "image_right": true,
-            "kicker": "Materials, with meaning",
-            "heading": "Designed to live with",
-            "text": "<p>Warm woods, tactile fabrics and enduring forms, chosen to become part of your everyday.</p>",
-            "link_label": "Discover our materials",
-            "color_scheme": "scheme-4"
-          }
-        }
-      },
-      "block_order": [
-        "tab_1",
-        "tab_2",
-        "tab_3",
-        "tab_4",
-        "tab_5",
-        "tab_6",
-        "tab_7",
-        "promo_8",
-        "promo_9"
-      ]
-    },
-    "complete_room": {
-      "type": "featured-products",
-      "settings": {
-        "kicker": "The finishing layer",
-        "heading": "Complete the room",
-        "heading_align": "left",
-        "link_label": "Shop decor",
-        "link_position": "header",
-        "limit": 4,
-        "columns": 4,
-        "card_style": "plain",
-        "image_ratio": "portrait",
-        "show_quick_add": false,
-        "color_scheme": "scheme-4"
       }
     },
-    "guidance": {
-      "type": "rich-text",
+    "featured": {
+      "type": "split-panel",
       "settings": {
-        "alignment": "center",
-        "color_scheme": "scheme-2",
-        "section_scheme": "scheme-2"
+        "image_side": "right",
+        "art": "bed",
+        "kicker": "The cosy edit",
+        "heading": "Better rest starts here.",
+        "text": "<p>Plush beds, calming comforts, and little rituals designed for the softest landings.</p>",
+        "button_label": "Explore cosy comforts",
+        "color_scheme": "scheme-8",
+        "depth": false,
+        "compact": true
+      }
+    },
+    "shop_by_pet": {
+      "type": "category-cards",
+      "settings": {
+        "kicker": "Every kind of companion",
+        "heading": "Shop by pet",
+        "style": "label",
+        "columns": 3
       },
       "blocks": {
-        "kicker_1": {
-          "type": "kicker",
+        "category_1": {
+          "type": "category",
           "settings": {
-            "text": "Our approach"
+            "title": "For dogs",
+            "text": "",
+            "tint": "#f6d4bf"
           }
         },
-        "heading_2": {
-          "type": "heading",
+        "category_2": {
+          "type": "category",
           "settings": {
-            "heading": "A more considered way to furnish"
+            "title": "For cats",
+            "text": "",
+            "tint": "#f6d4bf"
           }
         },
-        "text_3": {
-          "type": "text",
+        "category_3": {
+          "type": "category",
           "settings": {
-            "text": "<p>Start with one piece you love, then let the room grow around it. Our furniture is designed to layer easily, age beautifully and feel at home from the very first day.</p>"
-          }
-        },
-        "buttons_4": {
-          "type": "buttons",
-          "settings": {
-            "label": "Read our design philosophy",
-            "style": "link",
-            "label2": ""
+            "title": "For small pets",
+            "text": "",
+            "tint": "#f6d4bf"
           }
         }
       },
       "block_order": [
-        "kicker_1",
-        "heading_2",
-        "text_3",
-        "buttons_4"
+        "category_1",
+        "category_2",
+        "category_3"
       ]
+    },
+    "bundle_banner": {
+      "type": "split-panel",
+      "settings": {
+        "image_side": "right",
+        "art": "scene",
+        "kicker": "Bundle & save",
+        "heading": "Build their happiest routine.",
+        "text": "<p>Pick any three everyday favourites and enjoy 15% off your parcel. More joy, less decision fatigue.</p>",
+        "button_label": "Create a bundle",
+        "button_style": "accent",
+        "color_scheme": "scheme-6",
+        "depth": false,
+        "compact": true,
+        "button_link": "/#bundles"
+      }
+    },
+    "subscription": {
+      "type": "callout-band",
+      "settings": {
+        "icon": "repeat",
+        "kicker": "",
+        "heading": "Never run low on their favourites.",
+        "text": "<p>Choose your delivery rhythm, save 10% every time, and pause or skip whenever life gets busy.</p>",
+        "button_label": "Explore subscriptions",
+        "color_scheme": "scheme-7"
+      }
+    },
+    "review": {
+      "type": "pet-testimonials",
+      "settings": {
+        "layout": "spotlight",
+        "color_scheme": "scheme-1",
+        "card_scheme": "scheme-1",
+        "compact": true
+      },
+      "blocks": {
+        "testimonial_1": {
+          "type": "testimonial",
+          "settings": {
+            "quote": "Paw & Parcel makes the practical things feel like a treat. Our pup knows the parcel sound before I do.",
+            "author": "Customer name",
+            "detail": "and their pet"
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_1"
+      ]
+    },
+    "recent": {
+      "type": "recently-viewed",
+      "settings": {
+        "kicker": "",
+        "heading": "Recently viewed",
+        "link_label": "",
+        "color_scheme": "scheme-1"
+      }
     },
     "newsletter": {
       "type": "newsletter",
       "settings": {
-        "color_scheme": "scheme-8",
         "layout": "split",
-        "field_style": "line",
-        "kicker": "",
-        "heading": "Make your home a little more beautiful.",
-        "text": "<p>Join our community for new collections, interior inspiration, styling ideas, and exclusive offers.</p>",
+        "field_style": "box",
+        "kicker": "A little note from us",
+        "heading": "Join the good pet people.",
+        "text": "<p>New drops, thoughtful tips, and treats worth wagging about.</p>",
         "placeholder": "Your email address",
-        "button_label": "Join us"
+        "button_label": "Join us",
+        "color_scheme": "scheme-8"
       }
     }
   },
   "order": [
-    "banner",
+    "hero",
+    "stats",
+    "chips",
     "grid",
-    "complete_room",
-    "guidance",
+    "featured",
+    "shop_by_pet",
+    "bundle_banner",
+    "subscription",
+    "review",
+    "recent",
     "newsletter"
   ]
 }

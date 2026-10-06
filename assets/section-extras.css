@@ -32,7 +32,7 @@
 .spotlight .gallery { position: relative; }
 .spotlight__sticker {
   position: absolute; z-index: 3; top: 18px; left: 18px; padding: 9px 16px; border-radius: 999px; transform: rotate(-6deg);
-  background: var(--accent-btn); color: #fff; font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+  background: var(--accent-btn); color: #fff; font-size: .82rem; font-weight: 700; letter-spacing: 0; text-transform: none;
   box-shadow: 0 12px 24px rgba(var(--shadow-rgb), calc(.2 * var(--shadow-k)));
 }
 .spotlight__info { position: relative; padding: clamp(24px, 3.5vw, 44px); border-radius: calc(var(--radius-card) + 6px); background: rgba(var(--card-rgb), .82); backdrop-filter: blur(14px); box-shadow: 0 22px 45px rgba(var(--shadow-rgb), calc(.1 * var(--shadow-k))), inset 0 1px 0 rgba(255, 255, 255, .7); }

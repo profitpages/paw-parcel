@@ -28,7 +28,7 @@ media-gallery:not(:has(.gallery__thumbs)) { grid-template-columns: minmax(0, 1fr
 .gallery__count { position: absolute; z-index: 3; right: 16px; bottom: 16px; padding: 6px 10px; background: rgba(251, 250, 247, .9); color: #1d1a17; font-size: .62rem; font-weight: 600; letter-spacing: .1em; }
 .gallery__controls { position: absolute; z-index: 3; left: 16px; bottom: 16px; display: flex; gap: 8px; }
 .gallery__controls .circle-btn { width: 40px; height: 40px; }
-.gallery__hint { position: absolute; z-index: 3; right: 20px; bottom: 20px; padding: 8px 12px; background: color-mix(in srgb, var(--card) 90%, transparent); color: var(--text); font-size: .625rem; letter-spacing: .14em; text-transform: uppercase; pointer-events: none; }
+.gallery__hint { position: absolute; z-index: 3; right: 20px; bottom: 20px; padding: 8px 12px; background: color-mix(in srgb, var(--card) 90%, transparent); color: var(--text); font-size: .82rem; letter-spacing: 0; text-transform: none; pointer-events: none; }
 .gallery__stage:has(.gallery__hint) .gallery__controls .pill-btn { display: none; }
 .gallery__xr { justify-self: start; margin-top: 4px; }
 .gallery__xr[data-shopify-xr-hidden] { display: none; }
@@ -60,7 +60,7 @@ media-gallery:not(:has(.gallery__thumbs)) { grid-template-columns: minmax(0, 1fr
 .pdp__price .price { align-items: center; gap: 12px; }
 .pdp__price .price--lg .price__now { font-size: 1.875rem; }
 .pdp__price .price__was { font-size: .875rem; }
-.pdp__price .badge--sale { padding: 0; background: none; color: var(--action); font-size: .625rem; letter-spacing: .1em; text-transform: uppercase; }
+.pdp__price .badge--sale { padding: 0; background: none; color: var(--action); font-size: .82rem; letter-spacing: 0; text-transform: none; }
 .pdp__tax { margin: -8px 0 0; font-size: .74rem; color: var(--muted); }
 .pdp__tax a { color: inherit; }
 .pdp__stock { display: flex; align-items: center; gap: 8px; margin: 0; font-weight: 500; font-size: .82rem; }
@@ -85,7 +85,7 @@ media-gallery:not(:has(.gallery__thumbs)) { grid-template-columns: minmax(0, 1fr
 /* Options: square size pills */
 .variants { display: grid; gap: 28px; margin-top: 12px; padding-top: 28px; border-top: 1px solid var(--border); }
 .variants__group { position: relative; margin: 0; padding: 0; border: 0; min-width: 0; }
-.variants__legend { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; width: 100%; padding: 0; margin-bottom: 14px; font-size: .625rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
+.variants__legend { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; width: 100%; padding: 0; margin-bottom: 14px; font-size: .82rem; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--muted); }
 .variants__selected { font-weight: 400; letter-spacing: .02em; text-transform: none; font-size: .75rem; color: var(--text); }
 .variants__guide { position: absolute; right: 0; top: -8px; min-height: 32px; padding: 6px 0; border: 0; background: none; color: var(--text); font-size: .75rem; text-decoration: underline; text-underline-offset: 4px; }
 .variants__guide:hover { color: var(--accent); }
@@ -120,7 +120,7 @@ media-gallery:not(:has(.gallery__thumbs)) { grid-template-columns: minmax(0, 1fr
 .wish--square { position: static; width: 56px; height: auto; min-height: 56px; flex: 0 0 56px; border: 1px solid var(--text); border-radius: 0; background: transparent; color: var(--text); }
 .wish--square[aria-pressed='true'] { color: #8c2e2e; }
 .buy__dynamic .shopify-payment-button__button { border-radius: var(--radius-btn); min-height: 54px; overflow: hidden; }
-.buy__dynamic .shopify-payment-button__button--unbranded { background: transparent; color: var(--text); border: 1px solid var(--text); font-weight: 600; font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; }
+.buy__dynamic .shopify-payment-button__button--unbranded { background: transparent; color: var(--text); border: 1px solid var(--text); font-weight: 600; font-size: .82rem; letter-spacing: 0; text-transform: none; }
 .buy__dynamic .shopify-payment-button__button--unbranded:hover:not([disabled]) { background: var(--linen); color: var(--text); }
 .buy__dynamic .shopify-payment-button__more-options { color: var(--muted); font-size: .78rem; text-decoration: underline; }
 .buy .form-msg { margin-top: 0; }
@@ -134,7 +134,7 @@ media-gallery:not(:has(.gallery__thumbs)) { grid-template-columns: minmax(0, 1fr
 .pdp-trust { margin: 16px 0 0; padding: 0; list-style: none; }
 .pdp-trust__row { display: flex; gap: 15px; padding: 17px 0; border-bottom: 1px solid var(--border); }
 .pdp-trust__row > .icon { flex: 0 0 18px; color: var(--action); margin-top: 1px; }
-.pdp-trust__row strong { display: block; font-size: .625rem; letter-spacing: .13em; text-transform: uppercase; }
+.pdp-trust__row strong { display: block; font-size: .82rem; letter-spacing: 0; text-transform: none; }
 .pdp-trust__row span { display: block; margin-top: 3px; font-size: .75rem; color: var(--muted); }
 .pdp-trust__row .pdp-trust__note { margin-top: 6px; color: var(--text); }
 .pdp-pay { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; padding-top: 8px; font-size: .69rem; color: var(--muted); }
@@ -186,4 +186,80 @@ media-gallery:not(:has(.gallery__thumbs)) { grid-template-columns: minmax(0, 1fr
   .pdp__micro { grid-template-columns: 1fr; gap: 4px; }
   .buy__note { max-width: 150px; }
   .sticky-buy { bottom: 0; width: 100%; border-width: 1px 0 0; }
+}
+
+/* ==========================================================================
+   Paw & Parcel product skin (Canva page 2): rounded gallery on a tilted backing slab,
+   kicker as a sage tag, pill buttons in sentence case, subscribe & save card.
+   ========================================================================== */
+.gallery__stage { overflow: visible; border-radius: 30px; background: transparent; isolation: isolate; }
+.gallery__stage::before { content: ''; position: absolute; inset: 20px; z-index: -1; border-radius: 24px; background: #e8d6c4; rotate: 2deg; }
+.gallery__track { border-radius: 26px; background: var(--oat); box-shadow: var(--depth-shadow); }
+.gallery__thumb { border-radius: 14px; border-width: 2px; }
+.gallery__thumb[aria-current='true'], .gallery__thumb.is-active { border-color: var(--action); }
+.gallery__badge .badge { padding: 6px 12px; font-size: .78rem; border-radius: 999px; background: var(--sale); color: var(--sale-text); }
+.gallery__hint { right: 18px; bottom: 18px; padding: 8px 14px; border-radius: 999px; background: rgba(255, 253, 248, .92); font-size: .8rem; font-weight: 700; letter-spacing: 0; text-transform: none; }
+.gallery__count { border-radius: 999px; }
+.pdp__top .kicker { display: inline-block; padding: 6px 12px; border-radius: 999px; background: var(--sage); color: #36503f; font-size: .72rem; letter-spacing: .08em; }
+.pdp__title { font-size: calc(clamp(2.2rem, 3.4vw, 3rem) * var(--heading-scale)); line-height: 1.08; }
+.pdp__lead { color: var(--muted); font-size: 1rem; }
+.pdp__price .price--lg .price__now { font: var(--font-heading-weight) 2rem/1 var(--font-heading); }
+.pdp__price .badge--sale { padding: 5px 12px; border-radius: 999px; background: var(--sale); color: var(--sale-text); font-size: .75rem; letter-spacing: 0; text-transform: none; }
+.variants__legend { font-size: .9rem; font-weight: 700; letter-spacing: 0; text-transform: none; }
+.variants__pill { min-height: 46px; padding: 8px 18px; border: 1px solid #ddd1c1; border-radius: 14px; background: var(--card); font-size: .95rem; font-weight: 600; letter-spacing: 0; }
+.variants__pill:hover { border-color: var(--action); }
+.variants__input:checked + .variants__pill { border-color: var(--action); background: var(--sage); color: #29231f; box-shadow: 0 3px 0 rgba(49, 91, 75, .2); }
+.variants__pill--swatch { border-radius: 50%; }
+.variants__input:checked + .variants__pill--swatch { background: transparent; box-shadow: 0 0 0 2px var(--action); }
+.buy { padding: 18px; border-radius: 22px; background: var(--card); box-shadow: var(--depth-shadow-sm); }
+.buy__row { margin-top: 0; }
+.buy__row .qty { border-radius: 14px; }
+.buy .buy__add { border-radius: 15px; font-size: 1rem; letter-spacing: 0; text-transform: none; }
+.wish--square { width: 52px; min-height: 52px; flex: 0 0 52px; border: 1px solid var(--border); border-radius: 50%; background: var(--card); align-self: center; }
+.wish--square[aria-pressed='true'] { background: var(--coral); border-color: var(--coral); color: #fff; }
+.buy__dynamic { margin-top: 12px; }
+.buy__dynamic .shopify-payment-button__button { border-radius: 15px; }
+.buy__dynamic .shopify-payment-button__button--unbranded { background: var(--accent-btn); border: 0; color: var(--accent-btn-label); font-size: 1rem; font-weight: 700; letter-spacing: 0; text-transform: none; }
+.buy__dynamic .shopify-payment-button__button--unbranded:hover:not([disabled]) { background: color-mix(in srgb, var(--accent-btn) 88%, #000); }
+.ship-note { justify-content: center; padding-top: 4px; border-top: 0; font-size: .82rem; text-align: center; }
+.pdp-trust__row strong { font-size: .82rem; letter-spacing: 0; text-transform: none; }
+.sticky-buy { border-radius: 22px; box-shadow: var(--depth-shadow); }
+
+/* Subscribe & save (selling plans) */
+.subs { display: grid; gap: 14px; padding: 20px; border-radius: 22px; background: var(--bg); color: var(--text); }
+.subs__head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.subs__title { margin: 4px 0 0; font-size: 1.4rem; }
+.subs__badge { white-space: normal; }
+.subs__choices { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; margin: 0; padding: 0; border: 0; }
+.subs__choice { position: relative; display: block; cursor: pointer; }
+.subs__choice input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.subs__choice > span { display: grid; gap: 2px; height: 100%; padding: 12px 15px; border: 1px solid #ddd1c1; border-radius: 14px; background: var(--card); transition: border-color .18s, background-color .18s, box-shadow .18s; }
+.subs__choice > span span { font-size: .88rem; color: var(--muted); }
+.subs__choice input:checked + span { border-color: var(--action); background: var(--sage); box-shadow: 0 3px 0 rgba(49, 91, 75, .2); color: #29231f; }
+.subs__choice input:checked + span span { color: #4b5a45; }
+.subs__choice input:focus-visible + span { outline: 3px solid var(--text); outline-offset: 2px; }
+.subs__desc { margin: 6px 0 0; font-size: .85rem; color: var(--muted); }
+.subs__today { margin: 0; font-weight: 700; }
+
+/* sticky bar: desktop off (after base rule) */
+@media (min-width: 990px) { .sticky-buy { display: none; } }
+@media (max-width: 989px) {
+  .pdp__grid { grid-template-columns: minmax(0, 1fr); }
+  media-gallery, .gallery__stage, .gallery__thumbs { min-width: 0; }
+  .gallery__stage::before { inset: 12px; }
+}
+.gallery__count { font-size: .78rem; }
+.pdp__info { grid-template-columns: minmax(0, 1fr); min-width: 0; }
+@media (max-width: 749px) {
+  .buy { padding: 14px; }
+  .buy__row { gap: 8px; }
+  .buy__row .qty { flex: 0 0 112px; }
+  .buy__row .qty__btn { width: 36px; }
+  .buy .buy__add { min-width: 0; padding-inline: 12px; }
+  .wish--square { width: 48px; min-height: 48px; flex-basis: 48px; }
+}
+@media (max-width: 420px) {
+  .buy__row { flex-wrap: wrap; }
+  .buy__row .qty { flex: 1 1 auto; }
+  .buy .buy__add { flex: 1 0 100%; order: 3; }
 }

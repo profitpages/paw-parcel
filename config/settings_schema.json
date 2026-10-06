@@ -65,13 +65,20 @@
         "step": 5,
         "unit": "px",
         "label": "Logo width",
-        "default": 150
+        "default": 170
       },
       {
         "type": "image_picker",
         "id": "logo_inverse",
         "label": "Logo on dark backgrounds",
         "info": "Used in dark color schemes, e.g. a dark footer."
+      },
+      {
+        "type": "text",
+        "id": "wordmark_badge",
+        "label": "Badge beside the shop name",
+        "default": "♥",
+        "info": "A single character or emoji shown in a coral tile when no logo image is set. Leave blank to hide."
       },
       {
         "type": "select",
@@ -87,7 +94,7 @@
             "label": "As typed"
           }
         ],
-        "default": "spaced"
+        "default": "plain"
       },
       {
         "type": "select",
@@ -124,7 +131,7 @@
             "type": "color",
             "id": "background",
             "label": "Background",
-            "default": "#f5f1ea"
+            "default": "#fffaf0"
           },
           {
             "type": "color_background",
@@ -136,55 +143,55 @@
             "type": "color",
             "id": "text",
             "label": "Text",
-            "default": "#292622"
+            "default": "#29231f"
           },
           {
             "type": "color",
             "id": "muted",
             "label": "Secondary text",
-            "default": "#746d65"
+            "default": "#685d54"
           },
           {
             "type": "color",
             "id": "accent",
-            "label": "Secondary accent (eyebrows, New badge)",
-            "default": "#626553"
+            "label": "Accent (eyebrows, links)",
+            "default": "#b8492a"
           },
           {
             "type": "color",
             "id": "card",
             "label": "Card surface",
-            "default": "#fbf9f4"
+            "default": "#ffffff"
           },
           {
             "type": "color",
             "id": "border",
             "label": "Borders",
-            "default": "#d9d1c6"
+            "default": "#e9ded0"
           },
           {
             "type": "color",
             "id": "button",
             "label": "Solid button",
-            "default": "#292622"
+            "default": "#29231f"
           },
           {
             "type": "color",
             "id": "button_label",
             "label": "Solid button label",
-            "default": "#fbf9f4"
+            "default": "#fffaf0"
           },
           {
             "type": "color",
             "id": "secondary_button_label",
             "label": "Outline button",
-            "default": "#292622"
+            "default": "#29231f"
           },
           {
             "type": "color",
             "id": "shadow",
             "label": "Shadow tint",
-            "default": "#3c2d1e"
+            "default": "#4b301c"
           }
         ],
         "role": {
@@ -210,15 +217,15 @@
       {
         "type": "color",
         "id": "color_action",
-        "label": "Primary action hover / checkout",
-        "default": "#5d4939",
+        "label": "Button hover",
+        "default": "#315b4b",
         "info": "Reserved for primary actions: button hover, checkout, filled wishlist heart."
       },
       {
         "type": "color",
         "id": "color_action_label",
         "label": "Primary action label",
-        "default": "#fbf9f4"
+        "default": "#fffaf0"
       },
       {
         "type": "header",
@@ -227,14 +234,15 @@
       {
         "type": "color",
         "id": "color_accent_button",
-        "label": "Background",
-        "default": "#f8f4ed"
+        "label": "Coral button",
+        "default": "#c4502f",
+        "info": "Canva coral #eb6c4d is too light for white text (3.1:1). The default #c4502f passes WCAG AA."
       },
       {
         "type": "color",
         "id": "color_accent_button_label",
-        "label": "Label",
-        "default": "#292622"
+        "label": "Coral button label",
+        "default": "#ffffff"
       },
       {
         "type": "header",
@@ -243,20 +251,20 @@
       {
         "type": "color",
         "id": "color_linen",
-        "label": "Image stage (behind product photos)",
-        "default": "#eee9e1"
+        "label": "Oat (image placeholders)",
+        "default": "#f7f0e4"
       },
       {
         "type": "color",
         "id": "color_blush",
-        "label": "Soft fill (selected options, chips)",
-        "default": "#ece4d8"
+        "label": "Peach",
+        "default": "#f6d4bf"
       },
       {
         "type": "color",
         "id": "color_champagne",
-        "label": "Highlight on dark backgrounds",
-        "default": "#d8cabb"
+        "label": "Butter",
+        "default": "#f7d97a"
       },
       {
         "type": "header",
@@ -266,31 +274,59 @@
         "type": "color",
         "id": "color_stars",
         "label": "Rating stars",
-        "default": "#916f45"
+        "default": "#e29a2a"
       },
       {
         "type": "color",
         "id": "color_sale",
         "label": "Badge background",
-        "default": "#fbf8f2"
+        "default": "#c4502f"
       },
       {
         "type": "color",
         "id": "color_sale_text",
         "label": "Badge text",
-        "default": "#292622"
+        "default": "#ffffff"
       },
       {
         "type": "color",
         "id": "color_badge_new",
         "label": "New badge background",
-        "default": "#626553"
+        "default": "#315b4b"
       },
       {
         "type": "color",
         "id": "color_low_stock",
         "label": "Low-stock text",
-        "default": "#8a4b2e"
+        "default": "#b23b28"
+      },
+      {
+        "type": "header",
+        "content": "Paw & Parcel palette"
+      },
+      {
+        "type": "color",
+        "id": "color_coral",
+        "label": "Bright coral (orbs, accents)",
+        "default": "#eb6c4d"
+      },
+      {
+        "type": "color",
+        "id": "color_sky",
+        "label": "Sky",
+        "default": "#cfe9f1"
+      },
+      {
+        "type": "color",
+        "id": "color_sage",
+        "label": "Sage",
+        "default": "#dce9ca"
+      },
+      {
+        "type": "color",
+        "id": "color_slab",
+        "label": "2.5D slab tint",
+        "default": "#4b301c"
       }
     ]
   },
@@ -301,7 +337,7 @@
         "type": "font_picker",
         "id": "type_heading_font",
         "label": "Heading font",
-        "default": "fraunces_n4",
+        "default": "fraunces_n6",
         "info": "Served as WOFF2 from Shopify's font CDN and preloaded."
       },
       {
@@ -344,7 +380,7 @@
             "label": "As typed"
           }
         ],
-        "default": "uppercase"
+        "default": "none"
       },
       {
         "type": "select",
@@ -375,7 +411,7 @@
         "step": 20,
         "unit": "px",
         "label": "Content width",
-        "default": 1420
+        "default": 1240
       },
       {
         "type": "range",
@@ -385,7 +421,7 @@
         "step": 4,
         "unit": "px",
         "label": "Section spacing (desktop)",
-        "default": 108
+        "default": 84
       },
       {
         "type": "range",
@@ -395,7 +431,7 @@
         "step": 2,
         "unit": "px",
         "label": "Card radius",
-        "default": 0,
+        "default": 26,
         "info": "Paw & Parcel uses square corners."
       },
       {
@@ -406,7 +442,7 @@
         "step": 2,
         "unit": "px",
         "label": "Media radius",
-        "default": 0,
+        "default": 20,
         "info": "Product gallery, thumbnails and dialogs."
       },
       {
@@ -417,8 +453,8 @@
         "step": 2,
         "unit": "px",
         "label": "Button radius",
-        "default": 0,
-        "info": "0 = square (Paw & Parcel). 40 = pill."
+        "default": 40,
+        "info": "40 = pill (Paw & Parcel default)."
       },
       {
         "type": "select",
@@ -468,7 +504,7 @@
         "step": 1,
         "unit": "px",
         "label": "Card lift on hover",
-        "default": 4
+        "default": 6
       },
       {
         "type": "range",
@@ -478,19 +514,19 @@
         "step": 10,
         "unit": "%",
         "label": "Shadow intensity",
-        "default": 60
+        "default": 100
       },
       {
         "type": "checkbox",
         "id": "decor_enable",
         "label": "Decorative accents",
-        "default": false
+        "default": true
       },
       {
         "type": "checkbox",
         "id": "float_enable",
         "label": "Floating motion",
-        "default": false
+        "default": true
       },
       {
         "type": "checkbox",
@@ -506,7 +542,8 @@
         "step": 2,
         "unit": "px",
         "label": "Offset frame depth",
-        "default": 0
+        "default": 14,
+        "info": "The solid \"2.5D\" slab under cards and panels. 0 turns it off."
       }
     ]
   },
@@ -531,13 +568,21 @@
             "label": "Bordered (hairline outline)"
           }
         ],
-        "default": "plain"
+        "default": "boxed"
       },
       {
         "type": "select",
         "id": "card_ratio",
         "label": "Image ratio",
         "options": [
+          {
+            "value": "wide",
+            "label": "Wide 6:5 (Paw & Parcel)"
+          },
+          {
+            "value": "square",
+            "label": "Square"
+          },
           {
             "value": "portrait",
             "label": "Portrait 4:5"
@@ -547,15 +592,11 @@
             "label": "Classic (4:4.75)"
           },
           {
-            "value": "square",
-            "label": "Square"
-          },
-          {
             "value": "tall",
             "label": "Tall 3:4"
           }
         ],
-        "default": "classic"
+        "default": "wide"
       },
       {
         "type": "select",
@@ -587,7 +628,7 @@
             "label": "Solid"
           }
         ],
-        "default": "outline"
+        "default": "solid"
       },
       {
         "type": "checkbox",
@@ -679,7 +720,7 @@
         "type": "number",
         "id": "free_shipping_threshold",
         "label": "Free shipping threshold",
-        "default": 150,
+        "default": 49,
         "info": "In your store currency. 0 hides the progress bar."
       },
       {
@@ -704,7 +745,7 @@
         "type": "text",
         "id": "cart_reassurance",
         "label": "Reassurance line",
-        "default": "Secure checkout · Easy 30-day returns"
+        "default": "Packed with care · Free returns within 30 days"
       },
       {
         "type": "checkbox",
@@ -717,7 +758,7 @@
         "type": "text",
         "id": "cart_gift_label",
         "label": "Gift option label",
-        "default": "This order is a gift"
+        "default": "This parcel is a gift"
       }
     ]
   },
@@ -785,7 +826,7 @@
     "settings": [
       {
         "type": "paragraph",
-        "content": "Used by the product page Delivery block to show an estimated delivery date range. Products can override with the metafields custom.lead_time_min / custom.lead_time_max (business days)."
+        "content": "Used by the \"Delivery estimate\" block on product pages: business days from today."
       },
       {
         "type": "range",
@@ -804,12 +845,6 @@
         "step": 1,
         "label": "Maximum business days",
         "default": 7
-      },
-      {
-        "type": "text",
-        "id": "delivery_white_glove_tag",
-        "label": "White-glove product tag",
-        "default": "white-glove"
       }
     ]
   },
@@ -826,7 +861,7 @@
         "type": "text",
         "id": "search_suggestions",
         "label": "Popular searches (comma-separated)",
-        "default": "Living room, Lighting, Tables, Textiles"
+        "default": "Dog food, Treats, Cat toys, Beds"
       }
     ]
   }

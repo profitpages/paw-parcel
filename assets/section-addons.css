@@ -47,7 +47,7 @@ ul.pp-bundle__items { display: grid; gap: 12px; margin: 0; padding: 0; list-styl
 .pp-bundle__thumb { display: block; width: 60px; aspect-ratio: 1; overflow: hidden; background: var(--card); }
 .pp-bundle__thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .pp-bundle__name { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; min-width: 0; }
-.pp-bundle__this { font-size: .62rem; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); }
+.pp-bundle__this { font-size: .82rem; letter-spacing: 0; text-transform: none; color: var(--accent); }
 .pp-bundle__title { text-decoration: none; overflow: hidden; text-overflow: ellipsis; }
 a.pp-bundle__title:hover { text-decoration: underline; }
 .pp-bundle__variant { justify-self: start; width: auto; max-width: 100%; min-height: 36px; padding: 4px 30px 4px 10px; font: inherit; font-size: .82rem; color: var(--text); background-color: transparent; border: 1px solid var(--border); }
@@ -148,7 +148,7 @@ ul.pp-payments { display: flex; flex-wrap: wrap; justify-content: center; gap: 6
 .pp-qb__tier:has(.pp-qb__input:checked) { background: var(--card); box-shadow: inset 2px 0 0 var(--text); }
 .pp-qb__dot { border-radius: 0; width: 16px; height: 16px; }
 .pp-qb__dot::after { border-radius: 0; width: 8px; height: 8px; background: var(--text); }
-.pp-qb__label { font-size: .69rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
+.pp-qb__label { font-size: .82rem; font-weight: 600; letter-spacing: 0; text-transform: none; }
 .pp-qb__price strong { font-size: .95rem; font-weight: 600; }
 .pp-qb__badge { background: var(--text); color: var(--bg); }
 
@@ -163,7 +163,7 @@ ul.pp-bundle__items { gap: 0; }
 .pp-bundle__variant { min-height: 34px; font-size: .74rem; letter-spacing: .04em; }
 .pp-bundle__price { font-size: .875rem; font-weight: 600; }
 .pp-bundle__foot { padding: 14px 16px 16px; }
-.pp-bundle__total-label { font-size: .625rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
+.pp-bundle__total-label { font-size: .82rem; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--muted); }
 .pp-bundle__total strong { font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 1.35rem; }
 
 .pp-reviews__list { gap: 0; border-top: 1px solid var(--border); }
@@ -171,7 +171,7 @@ ul.pp-bundle__items { gap: 0; }
 .pp-review { grid-template-columns: 180px minmax(0, 1fr); column-gap: 32px; row-gap: 8px; padding: 24px 0; border-bottom: 1px solid var(--border); }
 .pp-review > * { grid-column: 2; }
 .pp-review__top { grid-column: 1; grid-row: 1; flex-direction: column; align-items: flex-start; gap: 6px; }
-.pp-review__author { grid-column: 1; grid-row: 2; align-self: start; flex-direction: column; gap: 2px; font-size: .69rem; letter-spacing: .12em; text-transform: uppercase; }
+.pp-review__author { grid-column: 1; grid-row: 2; align-self: start; flex-direction: column; gap: 2px; font-size: .82rem; letter-spacing: 0; text-transform: none; }
 .pp-review__date { margin: 0; font-size: .7rem; }
 .pp-review__title { font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 1.15rem; }
 .pp-review__body { font-size: .95rem; line-height: 1.7; color: color-mix(in srgb, var(--text) 82%, var(--bg)); }
@@ -185,8 +185,11 @@ ul.pp-bundle__items { gap: 0; }
 .pp-rewards__stop { width: 8px; height: 8px; background: var(--bg); border: 1px solid var(--text); font-size: 0; }
 .pp-rewards__stop :is(svg, .icon) { display: none; }
 .pp-rewards__stop.is-done { background: var(--text); }
-.pp-rewards__label { font-size: .58rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
+.pp-rewards__label { font-size: .82rem; font-weight: 600; letter-spacing: 0; text-transform: none; }
 .pp-protect.check { border: 1px solid var(--border); }
 .pp-upsell { border: 1px solid var(--border); background: var(--bg); }
 .pp-upsell__media { aspect-ratio: 4 / 4.75; }
 .pp-upsell__title { font-size: .8rem; }
+
+/* Paw & Parcel */
+.pp-rewards__label { font-size: .74rem; letter-spacing: 0; text-transform: none; }

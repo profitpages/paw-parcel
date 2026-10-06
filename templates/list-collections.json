@@ -3,7 +3,7 @@
     "main": {
       "type": "main-list-collections",
       "settings": {
-        "kicker": "Discover Paw & Parcel",
+        "kicker": "Shop Paw & Parcel",
         "heading": "All collections",
         "tile_link_label": "Explore →"
       }

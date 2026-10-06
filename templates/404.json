@@ -9,10 +9,14 @@
       "settings": {
         "kicker": "While you're here",
         "heading": "Best sellers",
+        "heading_align": "left",
         "link_label": "",
-        "card_style": "plain",
+        "card_style": "boxed",
+        "image_ratio": "wide",
+        "card_button": "solid",
         "limit": 4,
-        "columns": 4
+        "columns": 4,
+        "color_scheme": "scheme-2"
       }
     }
   },

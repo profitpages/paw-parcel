@@ -1,6 +1,6 @@
 {%- comment -%}
   Paw & Parcel hero / image banner — full-bleed photograph with a tonal overlay and editorial copy.
-  The same section powers the home hero ("Make space for beautiful living"), the story banner and the
+  The same section powers the home hero ("Good things for very good pets."), the story banner and the
   centred "Signature collection" banner via presets. Separate desktop and mobile images.
 {%- endcomment -%}
 {{ 'section-hero.css' | asset_url | stylesheet_tag }}
@@ -99,42 +99,50 @@
     {
       "type": "select",
       "id": "placeholder_art",
-      "label": "Placeholder drawing (until an image is chosen)",
+      "label": "Placeholder drawing",
       "options": [
         {
-          "value": "room",
-          "label": "Room scene"
+          "value": "scene",
+          "label": "Dog and cat"
         },
         {
-          "value": "chair",
-          "label": "Armchair"
+          "value": "dog",
+          "label": "Dog"
         },
         {
-          "value": "sofa",
-          "label": "Sofa"
-        },
-        {
-          "value": "lamp",
-          "label": "Lamp"
-        },
-        {
-          "value": "vase",
-          "label": "Vase"
-        },
-        {
-          "value": "table",
-          "label": "Table"
+          "value": "cat",
+          "label": "Cat"
         },
         {
           "value": "bed",
-          "label": "Bed"
+          "label": "Pet bed"
         },
         {
-          "value": "plant",
-          "label": "Plant"
+          "value": "bowl",
+          "label": "Food bowl"
+        },
+        {
+          "value": "bone",
+          "label": "Bone"
+        },
+        {
+          "value": "ball",
+          "label": "Ball"
+        },
+        {
+          "value": "jar",
+          "label": "Treat jar"
+        },
+        {
+          "value": "mouse",
+          "label": "Toy mouse"
+        },
+        {
+          "value": "collar",
+          "label": "Collar"
         }
       ],
-      "default": "room"
+      "default": "scene"
     },
     {
       "type": "checkbox",
@@ -245,13 +253,13 @@
       "type": "text",
       "id": "kicker",
       "label": "Eyebrow",
-      "default": "Designed for better living"
+      "default": "Thoughtful essentials for every tail"
     },
     {
       "type": "text",
       "id": "heading",
       "label": "Heading",
-      "default": "Make space for beautiful living"
+      "default": "Good things for very good pets."
     },
     {
       "type": "select",
@@ -279,7 +287,7 @@
       "type": "richtext",
       "id": "text",
       "label": "Text",
-      "default": "<p>Thoughtfully designed furniture and objects for a home that feels like you.</p>"
+      "default": "<p>Premium food, playful finds, and everyday care delivered with a little more heart.</p>"
     },
     {
       "type": "text",
@@ -377,11 +385,11 @@
         "content_x": "left",
         "content_y": "center",
         "overlay": 45,
-        "placeholder_art": "chair",
+        "placeholder_art": "dog",
         "title_as_h1": false,
-        "kicker": "A considered edit",
+        "kicker": "The cosy edit",
         "heading": "The natural collection",
-        "text": "<p>Warm woods, organic textures, and timeless forms inspired by nature.</p>",
+        "text": "<p>Plush beds, calming comforts and little rituals for the softest landings.</p>",
         "button_label": "Explore the collection",
         "button_style": "link",
         "button2_label": ""
@@ -394,12 +402,12 @@
         "content_x": "center",
         "content_y": "center",
         "overlay": 55,
-        "placeholder_art": "sofa",
+        "placeholder_art": "bed",
         "title_as_h1": false,
-        "kicker": "A considered edit",
+        "kicker": "The cosy edit",
         "heading": "Small details. Big difference.",
-        "text": "<p>Discover the finishing touches that transform a room.</p>",
-        "button_label": "Shop home accessories",
+        "text": "<p>Little extras that make every walk, nap and dinner feel special.</p>",
+        "button_label": "Shop the extras",
         "button_style": "light",
         "button2_label": ""
       }
