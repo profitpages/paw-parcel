@@ -145,3 +145,5 @@ ol.tline { position: relative; display: grid; grid-template-columns: repeat(var(
   .note__dot { right: -6px; width: 52px; }
 }
 @media (prefers-reduced-motion: reduce) { .look__dot::after { animation: none; display: none; } }
+.ctabs { grid-template-columns: minmax(0, 1fr); }
+.ctabs__head, .ctabs__list { min-width: 0; }

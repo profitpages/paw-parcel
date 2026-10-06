@@ -110,6 +110,17 @@ The design audit with every decision is in `_design-source/AUDIT.md`. The origin
 | **Stat tiles** | Up to 4 small figure tiles. |
 | **Chip links** | Pill row. "Tag in this collection" filters the current collection by tag; "Collection link" goes elsewhere. The current chip is highlighted. |
 
+### Extra pet sections
+| Section | What it does |
+|---|---|
+| **Portion calculator** | Pet type, weight (kg/lb) and life stage give daily kcal, grams, grams per meal and optional cups. It uses the standard resting-energy formula (70 × kg^0.75 × life-stage factor) and the food's kcal per 100 g. On product pages the energy comes from `custom.kcal_per_100g`. Hidden without an energy value. Always shown with a "check the pack and your vet" note. |
+| **Shop by need** | Round tinted icon tiles (calm, dental, skin & coat, joints, digestion, puppy) linking to collections. Swipes on phones. |
+| **Pet club signup** | Newsletter form with pet name, pet type and birthday month. Saved as customer tags: `pet-club`, `pet:dog` / `pet:cat` / `pet:small-pet`, `pet-name:…`, `birthday:may`. Use them to segment birthday emails. |
+| **Nutrition panel** (product page) | Ingredient pills, a guaranteed-analysis table and a feeding table, all from product metafields. Hidden on products without them. |
+| **Savings calculator** | Spend slider + delivery rhythm give the saving per parcel and per year at your Subscribe & save discount. |
+| **Meet the pack** | Customers' pets on tilted polaroid cards with name, breed and "Loves …" product links. |
+| **Discount ticket** | Coupon-style band with your code and a Copy button. Hidden until a code is entered. |
+
 Every Haven extra section is included and restyled with pet copy:
 - TikTok-style video reviews
 - multirow, multicolumn, image with text (floating card)
@@ -129,6 +140,10 @@ To preview them all, add `?view=sections-demo`, `-2` or `-3` to the preview URL.
 | Complete the look | `custom.complete_the_look` | List of products | "Make it a ritual" add-ons (overrides the section's picks) |
 | Category label | `custom.collection_label` | Single line text | Tag above the product title |
 | Badge | `custom.badge` | Single line text | Card badge (a `badge:Text` tag also works; tag `new` for the New badge) |
+| Energy | `custom.kcal_per_100g` | Number (decimal) | Portion calculator, Nutrition panel |
+| Ingredients | `custom.ingredients` | Multi-line text (comma-separated) | Nutrition panel |
+| Guaranteed analysis | `custom.guaranteed_analysis` | Multi-line text, one `Label: value` per line | Nutrition panel |
+| Feeding guide | `custom.feeding_guide` | Multi-line text, one `Weight: amount` per line | Nutrition panel |
 | Lead time | `custom.lead_time_min`, `custom.lead_time_max` | Integer | Delivery estimate block |
 
 **Pet type filters:** in *Search & Discovery › Filters*, add a filter for product tags (`dog`, `cat`, `small-pet`, …) or a `custom.pet_type` metafield. The Chip links section uses the same tags.
@@ -159,6 +174,10 @@ These all show friendly line drawings until you upload photos:
 - **Collection hero note:** "Loved by happy pets 🐾" (Canva said "18k+"; add a number only if it's real).
 - **Dark bundle banner:** "15% off your parcel". Only keep this if a discount really applies.
 - **Callout bands:** "1 point per $1", "save 10%". These must match your loyalty and subscription apps.
+- **Portion calculator demo:** it uses 380 kcal / 100 g for "Harvest Bowl Food". Enter your food's real value, or rely on the product metafield.
+- **Pet club perks:** "A birthday surprise every year" is a promise. Keep it only if you send one.
+- **Savings calculator:** the discount (10%) must match your subscription plans.
+- **Discount ticket:** create the code in *Shopify › Discounts* before entering it.
 - **Shipping and returns copy:** free shipping over $49, dispatch in 1–2 business days, 30-day returns.
 
 ## 8. Accessibility & motion

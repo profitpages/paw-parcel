@@ -1,0 +1,116 @@
+{%- comment -%}
+  Portion calculator — shoppers enter their pet's weight and life stage; the section estimates daily calories with the
+  standard resting-energy formula (RER = 70 × kg^0.75) × a life-stage factor, then converts to grams (and cups) using the
+  food's energy density. On product pages the energy comes from the metafield custom.kcal_per_100g; elsewhere from the setting.
+  Always shown as a starting point — the pack's feeding guide and the shopper's vet come first.
+{%- endcomment -%}
+{{ 'section-paw-more.css' | asset_url | stylesheet_tag }}
+{%- liquid
+  assign s = section.settings
+  assign kcal = s.kcal_per_100g
+  assign food_name = s.food_name
+  if product
+    assign mf = product.metafields.custom.kcal_per_100g.value
+    if mf != blank
+      assign kcal = mf
+    endif
+    if s.use_product_title
+      assign food_name = product.title
+    endif
+  endif
+  assign uid = 'Portion-' | append: section.id
+-%}
+{%- if kcal != blank and kcal > 0 -%}
+<section class="section color-{{ s.section_scheme }}">
+  <div class="page-width">
+    <portion-calc class="pcalc panel color-{{ s.color_scheme }} depth" data-kcal="{{ kcal }}" data-cup="{{ s.grams_per_cup }}" data-unit="{{ s.default_unit }}" data-meals="{{ s.meals }}">
+      <span class="orb orb--butter orb--float pcalc__orb" aria-hidden="true"></span>
+      <div class="pcalc__copy">
+        {%- if s.kicker != blank -%}<p class="kicker">{{ s.kicker | escape }}</p>{%- endif -%}
+        {%- if s.heading != blank -%}<h2 class="h2">{{ s.heading | escape }}</h2>{%- endif -%}
+        {%- if s.text != blank -%}<div class="pcalc__text rte">{{ s.text }}</div>{%- endif -%}
+        <form class="pcalc__form" data-pcalc-form novalidate>
+          <fieldset class="pcalc__pets">
+            <legend class="label">{{ 'sections.pcalc_pet' | t }}</legend>
+            <label class="pcalc__pill"><input type="radio" name="{{ uid }}-pet" value="dog" checked data-pcalc-pet><span>{% render 'icon', name: 'paw', size: 18 %} {{ 'sections.pcalc_dog' | t }}</span></label>
+            <label class="pcalc__pill"><input type="radio" name="{{ uid }}-pet" value="cat" data-pcalc-pet><span>{% render 'icon', name: 'paw', size: 18 %} {{ 'sections.pcalc_cat' | t }}</span></label>
+          </fieldset>
+          <div class="pcalc__row">
+            <div class="pcalc__field">
+              <label class="label" for="{{ uid }}-weight">{{ 'sections.pcalc_weight' | t }}</label>
+              <div class="pcalc__weight">
+                <input class="input" id="{{ uid }}-weight" type="number" inputmode="decimal" min="0.3" max="100" step="0.1" value="{% if s.default_unit == 'lb' %}22{% else %}10{% endif %}" data-pcalc-weight>
+                <div class="pcalc__unit" role="group" aria-label="{{ 'sections.pcalc_unit' | t }}">
+                  <button type="button" data-pcalc-unit="kg" aria-pressed="{% if s.default_unit == 'kg' %}true{% else %}false{% endif %}">kg</button>
+                  <button type="button" data-pcalc-unit="lb" aria-pressed="{% if s.default_unit == 'lb' %}true{% else %}false{% endif %}">lb</button>
+                </div>
+              </div>
+            </div>
+            <div class="pcalc__field">
+              <label class="label" for="{{ uid }}-stage">{{ 'sections.pcalc_stage' | t }}</label>
+              <select class="select" id="{{ uid }}-stage" data-pcalc-stage>
+                <option value="1.6" data-for="dog">{{ 'sections.pcalc_dog_neutered' | t }}</option>
+                <option value="1.8" data-for="dog">{{ 'sections.pcalc_dog_intact' | t }}</option>
+                <option value="1.0" data-for="dog">{{ 'sections.pcalc_weight_loss' | t }}</option>
+                <option value="3.0" data-for="dog">{{ 'sections.pcalc_puppy_young' | t }}</option>
+                <option value="2.0" data-for="dog">{{ 'sections.pcalc_puppy_older' | t }}</option>
+                <option value="1.4" data-for="dog">{{ 'sections.pcalc_senior' | t }}</option>
+                <option value="2.5" data-for="dog">{{ 'sections.pcalc_active' | t }}</option>
+                <option value="1.2" data-for="cat" hidden disabled>{{ 'sections.pcalc_cat_neutered' | t }}</option>
+                <option value="1.4" data-for="cat" hidden disabled>{{ 'sections.pcalc_cat_intact' | t }}</option>
+                <option value="0.8" data-for="cat" hidden disabled>{{ 'sections.pcalc_weight_loss' | t }}</option>
+                <option value="2.5" data-for="cat" hidden disabled>{{ 'sections.pcalc_kitten' | t }}</option>
+              </select>
+            </div>
+          </div>
+        </form>
+      </div>
+      <div class="pcalc__result color-{{ s.result_scheme }}" aria-live="polite">
+        {%- if food_name != blank -%}<p class="pcalc__food">{{ food_name | escape }} · {{ kcal }} kcal / 100 g</p>{%- endif -%}
+        <p class="pcalc__label">{{ 'sections.pcalc_daily' | t }}</p>
+        <p class="pcalc__grams"><span data-pcalc-grams>—</span> <small>g</small></p>
+        <ul class="pcalc__stats" role="list">
+          <li><strong data-pcalc-kcal>—</strong> {{ 'sections.pcalc_kcal_day' | t }}</li>
+          {%- if s.grams_per_cup > 0 -%}<li><strong data-pcalc-cups>—</strong> {{ 'sections.pcalc_cups' | t }}</li>{%- endif -%}
+          <li><strong data-pcalc-meal>—</strong> {{ 'sections.pcalc_per_meal' | t: meals: s.meals }}</li>
+        </ul>
+        <p class="pcalc__note">{{ s.disclaimer | escape }}</p>
+        {%- if s.button_label != blank -%}<a class="btn btn--accent btn--block" href="{{ s.button_link | default: routes.all_products_collection_url }}">{{ s.button_label | escape }}</a>{%- endif -%}
+      </div>
+    </portion-calc>
+  </div>
+</section>
+{%- elsif request.design_mode -%}
+  <div class="page-width"><p class="setup-hint">{{ 'sections.pcalc_hint' | t }}</p></div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Portion calculator",
+  "class": "section-portion-calculator",
+  "settings": [
+    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Feeding guide" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "How much should they eat?" },
+    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Pop in their weight and life stage for a daily starting point. Adjust to keep them at a healthy shape.</p>" },
+    { "type": "header", "content": "Food" },
+    { "type": "paragraph", "content": "On product pages the energy comes from the product metafield custom.kcal_per_100g (number). The section hides when no value is available." },
+    { "type": "number", "id": "kcal_per_100g", "label": "Energy (kcal per 100 g)", "info": "Printed on the pack. Used outside product pages." },
+    { "type": "text", "id": "food_name", "label": "Food name" },
+    { "type": "checkbox", "id": "use_product_title", "label": "Use the product title on product pages", "default": true },
+    { "type": "range", "id": "grams_per_cup", "label": "Grams per cup (0 hides cups)", "min": 0, "max": 150, "step": 5, "default": 0 },
+    { "type": "range", "id": "meals", "label": "Meals per day", "min": 1, "max": 4, "step": 1, "default": 2 },
+    {
+      "type": "select", "id": "default_unit", "label": "Default weight unit",
+      "options": [{ "value": "kg", "label": "Kilograms" }, { "value": "lb", "label": "Pounds" }],
+      "default": "kg"
+    },
+    { "type": "text", "id": "disclaimer", "label": "Note", "default": "A starting point based on typical energy needs. Always check the pack's feeding guide and ask your vet." },
+    { "type": "text", "id": "button_label", "label": "Button label" },
+    { "type": "url", "id": "button_link", "label": "Button link" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Panel", "default": "scheme-3" },
+    { "type": "color_scheme", "id": "result_scheme", "label": "Result card", "default": "scheme-1" },
+    { "type": "color_scheme", "id": "section_scheme", "label": "Section background", "default": "scheme-1" }
+  ],
+  "presets": [{ "name": "Portion calculator", "settings": { "kcal_per_100g": 380, "food_name": "Harvest Bowl Food", "button_label": "Shop dog food" } }]
+}
+{% endschema %}

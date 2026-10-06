@@ -1,0 +1,69 @@
+{%- comment -%}
+  Subscription savings calculator — shoppers slide to their usual parcel spend and pick a delivery rhythm; the section shows
+  the saving per parcel and per year at your Subscribe & save discount. Set the discount to match your real selling plans.
+{%- endcomment -%}
+{{ 'section-paw-more.css' | asset_url | stylesheet_tag }}
+{%- liquid
+  assign s = section.settings
+  assign uid = 'Save-' | append: section.id
+  assign start = s.default_spend | times: 100
+-%}
+<section class="section color-{{ s.section_scheme }}">
+  <div class="page-width">
+    <savings-calc class="scalc panel color-{{ s.color_scheme }} depth" data-pct="{{ s.discount }}">
+      <div class="scalc__copy">
+        {%- if s.kicker != blank -%}<p class="kicker">{{ s.kicker | escape }}</p>{%- endif -%}
+        {%- if s.heading != blank -%}<h2 class="h2">{{ s.heading | escape }}</h2>{%- endif -%}
+        {%- if s.text != blank -%}<div class="scalc__text rte">{{ s.text }}</div>{%- endif -%}
+        <div class="scalc__field">
+          <label class="label" for="{{ uid }}-spend">{{ s.spend_label | escape }} <output class="scalc__spend" data-scalc-spend-out for="{{ uid }}-spend">{{ start | money_without_trailing_zeros }}</output></label>
+          <input class="scalc__range" id="{{ uid }}-spend" type="range" min="{{ s.min_spend }}" max="{{ s.max_spend }}" step="5" value="{{ s.default_spend }}" data-scalc-spend>
+        </div>
+        <fieldset class="scalc__rhythm">
+          <legend class="label">{{ s.rhythm_label | escape }}</legend>
+          {%- assign weeks = '2,4,6,8' | split: ',' -%}
+          {%- for w in weeks -%}
+            {%- assign wn = w | plus: 0 -%}
+            <label class="scalc__pill"><input type="radio" name="{{ uid }}-weeks" value="{{ w }}"{% if w == '4' %} checked{% endif %} data-scalc-weeks><span>{{ 'sections.scalc_every_weeks' | t: count: wn }}</span></label>
+          {%- endfor -%}
+        </fieldset>
+      </div>
+      <div class="scalc__result color-{{ s.result_scheme }}" aria-live="polite">
+        <span class="badge badge--new scalc__badge">{{ 'sections.scalc_badge' | t: percent: s.discount }}</span>
+        <p class="scalc__label">{{ 'sections.scalc_year' | t }}</p>
+        <p class="scalc__big" data-scalc-year>—</p>
+        <ul class="scalc__stats" role="list">
+          <li><strong data-scalc-parcel>—</strong> {{ 'sections.scalc_per_parcel' | t }}</li>
+          <li><strong data-scalc-count>—</strong> {{ 'sections.scalc_parcels' | t }}</li>
+        </ul>
+        {%- if s.button_label != blank -%}<a class="btn btn--solid btn--block" href="{{ s.button_link | default: routes.all_products_collection_url }}">{{ s.button_label | escape }}</a>{%- endif -%}
+        {%- if s.note != blank -%}<p class="scalc__note">{{ s.note | escape }}</p>{%- endif -%}
+      </div>
+    </savings-calc>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Savings calculator",
+  "class": "section-savings-calculator",
+  "settings": [
+    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Subscribe & save" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "See what a regular parcel saves you." },
+    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Slide to your usual order and pick a rhythm. Pause, skip or cancel whenever you like.</p>" },
+    { "type": "range", "id": "discount", "label": "Subscription discount", "min": 1, "max": 50, "step": 1, "unit": "%", "default": 10, "info": "Match the discount in your subscription plans." },
+    { "type": "range", "id": "min_spend", "label": "Lowest spend", "min": 5, "max": 50, "step": 5, "default": 20 },
+    { "type": "range", "id": "max_spend", "label": "Highest spend", "min": 60, "max": 400, "step": 10, "default": 200 },
+    { "type": "range", "id": "default_spend", "label": "Starting spend", "min": 10, "max": 200, "step": 5, "default": 60 },
+    { "type": "text", "id": "spend_label", "label": "Spend label", "default": "Each parcel" },
+    { "type": "text", "id": "rhythm_label", "label": "Rhythm label", "default": "Delivered" },
+    { "type": "text", "id": "button_label", "label": "Button label", "default": "Start a subscription" },
+    { "type": "url", "id": "button_link", "label": "Button link" },
+    { "type": "text", "id": "note", "label": "Small print", "default": "Estimate in your store currency. Your saving is shown at checkout." },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Panel", "default": "scheme-8" },
+    { "type": "color_scheme", "id": "result_scheme", "label": "Result card", "default": "scheme-1" },
+    { "type": "color_scheme", "id": "section_scheme", "label": "Section background", "default": "scheme-1" }
+  ],
+  "presets": [{ "name": "Savings calculator" }]
+}
+{% endschema %}

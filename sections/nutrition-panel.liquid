@@ -1,0 +1,98 @@
+{%- comment -%}
+  Nutrition panel (product page) — what's inside a food or treat, read from product metafields so every product shows its own facts:
+    custom.ingredients          multi-line text   (comma-separated list → ingredient pills)
+    custom.guaranteed_analysis  multi-line text   one "Label: value" per line, e.g. "Crude protein (min): 26%"
+    custom.feeding_guide        multi-line text   one "Pet weight: daily amount" per line, e.g. "5–10 kg: 90–150 g"
+    custom.kcal_per_100g        number            energy line
+  Hidden when the product has none of these (nothing is invented). Shows a setup hint in the theme editor.
+{%- endcomment -%}
+{{ 'section-paw-more.css' | asset_url | stylesheet_tag }}
+{%- liquid
+  assign s = section.settings
+  assign mf = product.metafields.custom
+  assign ingredients = mf.ingredients.value
+  assign analysis = mf.guaranteed_analysis.value
+  assign feeding = mf.feeding_guide.value
+  assign kcal = mf.kcal_per_100g.value
+  assign has_data = false
+  if ingredients != blank or analysis != blank or feeding != blank
+    assign has_data = true
+  endif
+-%}
+{%- if has_data -%}
+<section class="section color-{{ s.color_scheme }}" id="nutrition">
+  <div class="page-width">
+    {%- render 'section-heading', kicker: s.kicker, title: s.heading, text: s.text -%}
+    <div class="nutri">
+      {%- if ingredients != blank -%}
+        <div class="nutri__card nutri__card--wide color-{{ s.card_scheme }}">
+          <h3 class="nutri__title">{% render 'icon', name: 'leaf', size: 22 %}{{ s.ingredients_label | escape }}</h3>
+          {%- assign parts = ingredients | newline_to_br | replace: '<br />', ',' | split: ',' -%}
+          <ul class="nutri__pills" role="list">
+            {%- for part in parts -%}
+              {%- assign p = part | strip -%}
+              {%- if p != blank -%}<li>{{ p | escape }}</li>{%- endif -%}
+            {%- endfor -%}
+          </ul>
+        </div>
+      {%- endif -%}
+      {%- if analysis != blank -%}
+        <div class="nutri__card color-{{ s.card_scheme }}">
+          <h3 class="nutri__title">{% render 'icon', name: 'badge-check', size: 22 %}{{ s.analysis_label | escape }}</h3>
+          <dl class="nutri__table">
+            {%- assign rows = analysis | newline_to_br | split: '<br />' -%}
+            {%- for row in rows -%}
+              {%- assign cells = row | split: ':' -%}
+              {%- if cells.size > 1 -%}
+                <div><dt>{{ cells[0] | strip | escape }}</dt><dd>{{ cells | slice: 1, 9 | join: ':' | strip | escape }}</dd></div>
+              {%- endif -%}
+            {%- endfor -%}
+            {%- if kcal != blank -%}<div><dt>{{ 'sections.nutri_energy' | t }}</dt><dd>{{ kcal }} kcal / 100 g</dd></div>{%- endif -%}
+          </dl>
+        </div>
+      {%- endif -%}
+      {%- if feeding != blank -%}
+        <div class="nutri__card color-{{ s.card_scheme }}">
+          <h3 class="nutri__title">{% render 'icon', name: 'bowl', size: 22 %}{{ s.feeding_label | escape }}</h3>
+          <dl class="nutri__table nutri__table--feed">
+            <div class="nutri__thead"><dt>{{ s.weight_label | escape }}</dt><dd>{{ s.amount_label | escape }}</dd></div>
+            {%- assign rows = feeding | newline_to_br | split: '<br />' -%}
+            {%- for row in rows -%}
+              {%- assign cells = row | split: ':' -%}
+              {%- if cells.size > 1 -%}
+                <div><dt>{{ cells[0] | strip | escape }}</dt><dd>{{ cells | slice: 1, 9 | join: ':' | strip | escape }}</dd></div>
+              {%- endif -%}
+            {%- endfor -%}
+          </dl>
+          {%- if s.feeding_note != blank -%}<p class="nutri__note">{{ s.feeding_note | escape }}</p>{%- endif -%}
+        </div>
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+{%- elsif request.design_mode -%}
+  <div class="page-width"><p class="setup-hint">{{ 'sections.nutri_hint' | t }}</p></div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Nutrition panel",
+  "class": "section-nutrition-panel",
+  "enabled_on": { "templates": ["product"] },
+  "settings": [
+    { "type": "paragraph", "content": "Reads product metafields custom.ingredients, custom.guaranteed_analysis (one \"Label: value\" per line), custom.feeding_guide (one \"Weight: amount\" per line) and custom.kcal_per_100g. Hidden on products without them." },
+    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "What's inside" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Good food, nothing to hide." },
+    { "type": "richtext", "id": "text", "label": "Text" },
+    { "type": "text", "id": "ingredients_label", "label": "Ingredients title", "default": "Ingredients" },
+    { "type": "text", "id": "analysis_label", "label": "Analysis title", "default": "Guaranteed analysis" },
+    { "type": "text", "id": "feeding_label", "label": "Feeding title", "default": "Daily feeding guide" },
+    { "type": "text", "id": "weight_label", "label": "Weight column", "default": "Pet weight" },
+    { "type": "text", "id": "amount_label", "label": "Amount column", "default": "Per day" },
+    { "type": "text", "id": "feeding_note", "label": "Feeding note", "default": "Split across two meals and keep fresh water nearby." },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Section", "default": "scheme-2" },
+    { "type": "color_scheme", "id": "card_scheme", "label": "Cards", "default": "scheme-1" }
+  ],
+  "presets": [{ "name": "Nutrition panel" }]
+}
+{% endschema %}

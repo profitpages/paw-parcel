@@ -1,0 +1,54 @@
+{%- comment -%}
+  Discount ticket — a coupon-style band with your code and a copy button (Clipboard API, with a select-text fallback).
+  Create the discount in Shopify first so the code really works. Hidden when no code is set.
+{%- endcomment -%}
+{{ 'section-paw-more.css' | asset_url | stylesheet_tag }}
+{%- assign s = section.settings -%}
+{%- if s.code != blank or request.design_mode -%}
+<section class="section section--compact color-{{ s.section_scheme }}">
+  <div class="page-width">
+    <code-ticket class="ticket color-{{ s.color_scheme }}" style="--section-bg: {{ settings.color_schemes[s.section_scheme].settings.background }};" data-copied="{{ 'sections.ticket_copied' | t }}">
+      <div class="ticket__main">
+        <span class="ticket__icon" aria-hidden="true">{% render 'icon', name: s.icon, size: 30 %}</span>
+        <div>
+          {%- if s.kicker != blank -%}<p class="kicker">{{ s.kicker | escape }}</p>{%- endif -%}
+          {%- if s.heading != blank -%}<h2 class="ticket__title">{{ s.heading | escape }}</h2>{%- endif -%}
+          {%- if s.text != blank -%}<div class="ticket__text rte">{{ s.text }}</div>{%- endif -%}
+        </div>
+      </div>
+      <div class="ticket__stub">
+        {%- if s.code != blank -%}
+          <p class="ticket__code" data-ticket-code>{{ s.code | escape }}</p>
+          <button class="btn btn--solid btn--sm ticket__copy" type="button" data-ticket-copy>{% render 'icon', name: 'copy', size: 16 %}<span data-ticket-label>{{ s.button_label | escape }}</span></button>
+        {%- else -%}
+          <p class="ticket__code">{{ 'sections.ticket_hint' | t }}</p>
+        {%- endif -%}
+        {%- if s.small_print != blank -%}<p class="ticket__small">{{ s.small_print | escape }}</p>{%- endif -%}
+      </div>
+    </code-ticket>
+  </div>
+</section>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Discount ticket",
+  "class": "section-code-ticket",
+  "settings": [
+    {
+      "type": "select", "id": "icon", "label": "Icon",
+      "options": [{ "value": "gift", "label": "Gift" }, { "value": "tag", "label": "Tag" }, { "value": "paw", "label": "Paw" }, { "value": "bone", "label": "Bone" }, { "value": "cake", "label": "Cake" }],
+      "default": "gift"
+    },
+    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Welcome to the pack" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "A little treat for your first parcel." },
+    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Use this code at checkout.</p>" },
+    { "type": "text", "id": "code", "label": "Discount code", "info": "Create this code in Shopify › Discounts. The section is hidden while blank." },
+    { "type": "text", "id": "button_label", "label": "Button label", "default": "Copy code" },
+    { "type": "text", "id": "small_print", "label": "Small print", "default": "One use per customer." },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Ticket", "default": "scheme-1" },
+    { "type": "color_scheme", "id": "section_scheme", "label": "Section background", "default": "scheme-2" }
+  ],
+  "presets": [{ "name": "Discount ticket" }]
+}
+{% endschema %}

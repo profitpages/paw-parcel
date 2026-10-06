@@ -18,6 +18,7 @@ def sec(name, preset=None, settings=None, blocks=None):
         assert pr is not None or preset is None, (name, preset, [p['name'] for p in sc['presets']])
     st = dict(pr.get('settings', {})) if pr else {}
     st.update(settings or {})
+    st = {k: v for k, v in st.items() if v is not None}
     valid = {x['id'] for x in sc.get('settings', []) if 'id' in x}
     bad = set(st) - valid
     assert not bad, (name, bad)
@@ -92,6 +93,8 @@ write('templates/product.json', [
         {"type": "row", "settings": {"heading": "Sizing & fit", "source": "custom", "content": "<p>Choose a size based on your pet's relaxed, curled-up sleeping length. See the fit guide below.</p>"}},
         {"type": "row", "settings": {"heading": "Care instructions", "source": "care", "content": "<p>Machine wash cover cold on a gentle cycle. Tumble dry low. Fluff the centre insert between washes.</p>"}},
         {"type": "row", "settings": {"heading": "Delivery & returns", "source": "shipping", "content": "<p>Dispatched in 1–2 business days. Free returns within 30 days.</p>"}}])),
+    ("nutrition", sec('nutrition-panel')),
+    ("portions", sec('portion-calculator', settings={"kcal_per_100g": None, "food_name": "", "button_label": ""})),
     ("ritual", sec('complete-the-look', settings={"kicker": "Make it a ritual", "heading": "Build the ultimate wind-down bundle", "text": "", "link_label": "",
         "limit": 3, "columns": 3, "image_ratio": "wide", "show_bundle": True, "include_current": True, "button_label": "Add the bundle to cart", "color_scheme": "scheme-1"})),
     ("reviews", sec('reviews', settings={"kicker": "Community notes", "heading": "Loved by the nap club", "color_scheme": "scheme-2"})),
@@ -149,7 +152,8 @@ for n in optional:
     if 'templates' in sc.get('enabled_on', {}) and 'index' not in sc['enabled_on']['templates']: continue
     for p in sc['presets']:
         key = re.sub(r'[^a-z0-9]+', '_', (n + '_' + p['name']).lower())[:40]
-        entries.append((key, sec(n, p['name'])))
+        demo = {'code-ticket': {'code': 'DEMO-CODE'}}.get(n)
+        entries.append((key, sec(n, p['name'], settings=demo)))
 for i in range(0, len(entries), 25):
     write(f'templates/index.sections-demo{"" if i == 0 else "-" + str(i // 25 + 1)}.json', entries[i:i + 25])
 print('demo sections:', len(entries))

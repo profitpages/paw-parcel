@@ -183,6 +183,17 @@
         "row_5"
       ]
     },
+    "nutrition": {
+      "type": "nutrition-panel",
+      "settings": {}
+    },
+    "portions": {
+      "type": "portion-calculator",
+      "settings": {
+        "food_name": "",
+        "button_label": ""
+      }
+    },
     "ritual": {
       "type": "complete-the-look",
       "settings": {
@@ -283,6 +294,8 @@
     "main",
     "benefits",
     "details",
+    "nutrition",
+    "portions",
     "ritual",
     "reviews",
     "fit_guide",

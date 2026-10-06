@@ -1,0 +1,99 @@
+{%- comment -%}
+  Pet club — a newsletter signup that also asks for the pet's name, type and birthday month.
+  Uses Shopify's customer form; the pet details are saved as customer tags (e.g. "pet-club", "pet:dog",
+  "pet-name:Olive", "birthday:may") so you can segment birthday emails in Shopify Email or Klaviyo.
+{%- endcomment -%}
+{{ 'section-paw-more.css' | asset_url | stylesheet_tag }}
+{%- liquid
+  assign s = section.settings
+  assign uid = 'PetClub-' | append: section.id
+  assign months = 'january,february,march,april,may,june,july,august,september,october,november,december' | split: ','
+-%}
+<section class="section color-{{ s.section_scheme }}">
+  <div class="page-width">
+    <div class="club panel color-{{ s.color_scheme }} depth">
+      <span class="orb orb--butter orb--float club__orb club__orb--1" aria-hidden="true"></span>
+      <span class="orb orb--sky club__orb club__orb--2" aria-hidden="true"></span>
+      <div class="club__copy">
+        <span class="club__icon" aria-hidden="true">{% render 'icon', name: 'cake', size: 34 %}</span>
+        {%- if s.kicker != blank -%}<p class="kicker">{{ s.kicker | escape }}</p>{%- endif -%}
+        {%- if s.heading != blank -%}<h2 class="h2">{{ s.heading | escape }}</h2>{%- endif -%}
+        {%- if s.text != blank -%}<div class="club__text rte">{{ s.text }}</div>{%- endif -%}
+        {%- if section.blocks.size > 0 -%}
+          <ul class="club__perks" role="list">
+            {%- for block in section.blocks -%}
+              <li {{ block.shopify_attributes }}><span aria-hidden="true">{% render 'icon', name: 'check', size: 14, stroke: 2.6 %}</span>{{ block.settings.text | escape }}</li>
+            {%- endfor -%}
+          </ul>
+        {%- endif -%}
+      </div>
+      <div class="club__card color-{{ s.card_scheme }}">
+        {%- form 'customer', id: uid, class: 'club__form', data-pet-club: '' -%}
+          <input type="hidden" name="contact[tags]" value="newsletter, pet-club" data-club-tags>
+          {%- if form.posted_successfully? -%}
+            <p class="form-msg form-msg--ok" role="status" tabindex="-1" autofocus>{%- render 'icon', name: 'paw', size: 18 -%} {{ s.success | escape }}</p>
+          {%- else -%}
+            {%- if form.errors -%}<p class="form-msg form-msg--error" role="alert">{{ form.errors.translated_fields.email | capitalize }} {{ form.errors.messages.email }}</p>{%- endif -%}
+            <div class="club__field">
+              <label class="label" for="{{ uid }}-pet">{{ 'sections.club_pet_name' | t }}</label>
+              <input class="input" id="{{ uid }}-pet" type="text" maxlength="30" autocomplete="off" placeholder="{{ 'sections.club_pet_placeholder' | t }}" data-club-name>
+            </div>
+            <fieldset class="club__types">
+              <legend class="label">{{ 'sections.club_pet_type' | t }}</legend>
+              <label class="club__type"><input type="radio" name="{{ uid }}-type" value="dog" checked data-club-type><span>{{ 'sections.club_type_dog' | t }}</span></label>
+              <label class="club__type"><input type="radio" name="{{ uid }}-type" value="cat" data-club-type><span>{{ 'sections.club_type_cat' | t }}</span></label>
+              <label class="club__type"><input type="radio" name="{{ uid }}-type" value="small-pet" data-club-type><span>{{ 'sections.club_type_small_pet' | t }}</span></label>
+            </fieldset>
+            <div class="club__field">
+              <label class="label" for="{{ uid }}-month">{{ 'sections.club_birthday' | t }}</label>
+              <select class="select" id="{{ uid }}-month" data-club-month>
+                <option value="">{{ 'sections.club_birthday_skip' | t }}</option>
+                {%- for m in months -%}<option value="{{ m }}">{{ m | capitalize }}</option>{%- endfor -%}
+              </select>
+            </div>
+            <div class="club__field">
+              <label class="label" for="{{ uid }}-email">{{ 'sections.club_email' | t }}</label>
+              <input class="input" id="{{ uid }}-email" type="email" name="contact[email]" required autocomplete="email" autocorrect="off" autocapitalize="off" placeholder="{{ s.placeholder | escape }}">
+            </div>
+            <button class="btn btn--accent btn--block" type="submit">{{ s.button_label | escape }}</button>
+            {%- if s.consent != blank -%}<p class="club__consent">{{ s.consent | escape }}</p>{%- endif -%}
+          {%- endif -%}
+        {%- endform -%}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Pet club signup",
+  "class": "section-pet-club",
+  "max_blocks": 4,
+  "settings": [
+    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "The birthday club" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Tell us about your best friend." },
+    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Join the pack for care notes, new drops and a little something on their birthday.</p>" },
+    { "type": "text", "id": "placeholder", "label": "Email placeholder", "default": "you@example.com" },
+    { "type": "text", "id": "button_label", "label": "Button label", "default": "Join the club" },
+    { "type": "text", "id": "success", "label": "Success message", "default": "Welcome to the pack! Keep an eye on your inbox." },
+    { "type": "text", "id": "consent", "label": "Small print", "default": "We'll only email you about Paw & Parcel. Unsubscribe anytime." },
+    { "type": "paragraph", "content": "Pet details are saved as customer tags: pet-club, pet:dog / pet:cat / pet:small-pet, pet-name:…, birthday:month." },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Panel", "default": "scheme-7" },
+    { "type": "color_scheme", "id": "card_scheme", "label": "Form card", "default": "scheme-1" },
+    { "type": "color_scheme", "id": "section_scheme", "label": "Section background", "default": "scheme-1" }
+  ],
+  "blocks": [
+    { "type": "perk", "name": "Perk", "settings": [{ "type": "text", "id": "text", "label": "Text", "default": "A birthday surprise every year" }] }
+  ],
+  "presets": [
+    {
+      "name": "Pet club signup",
+      "blocks": [
+        { "type": "perk", "settings": { "text": "A birthday surprise every year" } },
+        { "type": "perk", "settings": { "text": "Care notes picked for your pet" } },
+        { "type": "perk", "settings": { "text": "First look at new treats and toys" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

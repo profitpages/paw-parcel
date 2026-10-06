@@ -1,0 +1,148 @@
+/* ==========================================================================
+   Paw & Parcel extra sections: portion calculator, shop by need, pet club signup, nutrition panel,
+   savings calculator, meet the pack, discount ticket.
+   ========================================================================== */
+
+/* ---------- Shared calculator layout ---------- */
+.pcalc, .scalc { position: relative; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: clamp(24px, 4vw, 48px); align-items: center; padding: clamp(28px, 5vw, 52px); border-radius: clamp(28px, 3.4vw, 38px); }
+.pcalc > *, .scalc > * { position: relative; z-index: 1; }
+.pcalc__orb { width: 200px; height: 200px; left: -80px; bottom: -90px; opacity: .55; }
+.pcalc__copy, .scalc__copy { display: grid; gap: 14px; }
+.pcalc__text, .scalc__text { font-size: 1.05rem; max-width: 34em; }
+.pcalc__form { display: grid; gap: 16px; margin-top: 6px; }
+.pcalc__pets, .scalc__rhythm { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; border: 0; }
+.pcalc__pets .label, .scalc__rhythm .label { flex-basis: 100%; margin-bottom: 2px; }
+.pcalc__pill, .scalc__pill { position: relative; cursor: pointer; }
+.pcalc__pill input, .scalc__pill input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.pcalc__pill span, .scalc__pill span { display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0 20px; border: 2px solid var(--text); border-radius: 999px; font-weight: 700; transition: background-color .2s, color .2s; }
+.pcalc__pill input:checked + span, .scalc__pill input:checked + span { background: var(--text); color: var(--bg); }
+.pcalc__pill input:focus-visible + span, .scalc__pill input:focus-visible + span { outline: 3px solid var(--text); outline-offset: 3px; }
+.pcalc__row { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 12px; }
+.pcalc__field { display: grid; gap: 4px; }
+.pcalc__weight { display: flex; gap: 8px; }
+.pcalc__weight .input { flex: 1; min-width: 0; }
+.pcalc__unit { display: flex; padding: 3px; border-radius: 999px; background: var(--card); border: 2px solid color-mix(in srgb, var(--text) 18%, transparent); }
+.pcalc__unit button { min-width: 44px; border: 0; border-radius: 999px; background: none; font-weight: 700; color: var(--text); }
+.pcalc__unit button[aria-pressed='true'] { background: var(--text); color: var(--bg); }
+.pcalc__result, .scalc__result { display: grid; gap: 6px; padding: clamp(22px, 3vw, 32px); border-radius: 28px; background: var(--bg); color: var(--text); box-shadow: var(--depth-shadow); }
+.pcalc__food { margin: 0 0 6px; font-size: .85rem; font-weight: 700; color: var(--muted); }
+.pcalc__label, .scalc__label { margin: 0; font-weight: 700; }
+.pcalc__grams { margin: 0; font: var(--font-heading-weight) clamp(3rem, 6vw, 4.4rem)/1 var(--font-heading); letter-spacing: -.03em; }
+.pcalc__grams small { font-size: .4em; letter-spacing: 0; }
+.pcalc__stats, .scalc__stats { display: grid; gap: 6px; margin: 10px 0 14px; padding: 14px 0 0; border-top: 1px solid var(--border); list-style: none; }
+.pcalc__stats strong, .scalc__stats strong { font-size: 1.1rem; }
+.pcalc__note, .scalc__note { margin: 6px 0 0; font-size: .82rem; color: var(--muted); }
+
+/* ---------- Savings calculator ---------- */
+.scalc__field { display: grid; gap: 10px; margin-top: 4px; }
+.scalc__spend { margin-left: 6px; font: var(--font-heading-weight) 1.4rem var(--font-heading); }
+.scalc__range { --fill: 30%; width: 100%; height: 12px; appearance: none; -webkit-appearance: none; border-radius: 999px; background: linear-gradient(90deg, var(--text) var(--fill), rgba(var(--text-rgb), .15) var(--fill)); cursor: pointer; }
+.scalc__range::-webkit-slider-thumb { -webkit-appearance: none; width: 30px; height: 30px; border: 4px solid #fff; border-radius: 50%; background: var(--accent-btn); box-shadow: 0 4px 10px rgba(var(--slab-rgb), .25); }
+.scalc__range::-moz-range-thumb { width: 24px; height: 24px; border: 4px solid #fff; border-radius: 50%; background: var(--accent-btn); }
+.scalc__range:focus-visible { outline: 3px solid var(--text); outline-offset: 6px; }
+.scalc__badge { justify-self: start; margin-bottom: 6px; }
+.scalc__big { margin: 0; font: var(--font-heading-weight) clamp(2.8rem, 5.4vw, 4rem)/1 var(--font-heading); letter-spacing: -.03em; color: var(--accent); }
+
+/* ---------- Shop by need ---------- */
+.needs { display: grid; grid-template-columns: repeat(var(--cols, 6), minmax(0, 1fr)); gap: 18px; list-style: none; margin: 0; padding: 0; }
+.need { display: grid; justify-items: center; gap: 12px; padding: 6px 4px 10px; text-align: center; text-decoration: none; color: inherit; }
+.need__disc { width: min(132px, 100%); aspect-ratio: 1; display: grid; place-items: center; overflow: hidden; border-radius: 50%; background: var(--tint); color: #29231f; box-shadow: 0 10px 0 rgba(var(--slab-rgb), .06), 0 16px 30px rgba(var(--slab-rgb), .12); transition: transform .3s var(--ease), box-shadow .3s var(--ease); }
+.need__img { width: 100%; height: 100%; object-fit: cover; }
+.need__title { font: var(--font-heading-weight) 1.12rem/1.2 var(--font-heading); }
+.need__text { font-size: .88rem; color: var(--muted); }
+@media (prefers-reduced-motion: no-preference) {
+  .has-motion .need:hover .need__disc { transform: translateY(-6px) rotate(-4deg); box-shadow: 0 14px 0 rgba(var(--slab-rgb), .06), 0 22px 36px rgba(var(--slab-rgb), .16); }
+}
+
+/* ---------- Pet club ---------- */
+.club { position: relative; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); gap: clamp(24px, 4vw, 48px); align-items: center; padding: clamp(28px, 5vw, 52px); border-radius: clamp(28px, 3.4vw, 38px); }
+.club > *:not(.orb) { position: relative; z-index: 1; }
+.club__orb--1 { width: 120px; height: 120px; right: 38%; top: -40px; }
+.club__orb--2 { width: 200px; height: 200px; left: -70px; bottom: -80px; opacity: .8; }
+.club__copy { display: grid; gap: 14px; justify-items: start; }
+.club__icon { width: 64px; height: 64px; display: grid; place-items: center; border-radius: 22px; background: #fff; color: var(--accent-btn); box-shadow: 0 6px 0 rgba(var(--slab-rgb), .08); }
+.club__text { font-size: 1.05rem; max-width: 32em; }
+.club__perks { display: grid; gap: 8px; margin: 4px 0 0; padding: 0; list-style: none; }
+.club__perks li { display: flex; align-items: center; gap: 10px; font-weight: 600; }
+.club__perks li span { width: 24px; height: 24px; flex: 0 0 24px; display: grid; place-items: center; border-radius: 50%; background: var(--text); color: var(--bg); }
+.club__card { padding: clamp(20px, 3vw, 30px); border-radius: 28px; background: var(--bg); color: var(--text); box-shadow: var(--depth-shadow); }
+.club__form { display: grid; gap: 14px; }
+.club__field { display: grid; gap: 4px; }
+.club__types { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; border: 0; }
+.club__types .label { flex-basis: 100%; margin-bottom: 2px; }
+.club__type { position: relative; cursor: pointer; }
+.club__type input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.club__type span { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1px solid color-mix(in srgb, var(--text) 25%, transparent); border-radius: 999px; background: var(--card); font-weight: 700; }
+.club__type input:checked + span { border-color: var(--action); background: var(--sage); color: #29231f; }
+.club__type input:focus-visible + span { outline: 3px solid var(--text); outline-offset: 2px; }
+.club__consent { margin: 0; font-size: .8rem; color: var(--muted); }
+
+/* ---------- Nutrition panel ---------- */
+.nutri { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.nutri__card { display: grid; gap: 14px; align-content: start; padding: clamp(20px, 3vw, 28px); border-radius: 26px; background: var(--bg); color: var(--text); box-shadow: var(--depth-shadow-sm); }
+.nutri__card--wide { grid-column: 1 / -1; }
+.nutri__title { display: flex; align-items: center; gap: 10px; margin: 0; font-size: 1.35rem; }
+.nutri__title .icon { color: var(--accent); }
+.nutri__pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.nutri__pills li { padding: 7px 14px; border-radius: 999px; background: var(--sage); color: #29231f; font-size: .9rem; font-weight: 600; }
+.nutri__pills li:nth-child(3n+2) { background: var(--peach); }
+.nutri__pills li:nth-child(3n) { background: #f7e6b5; }
+.nutri__table { display: grid; margin: 0; }
+.nutri__table > div { display: flex; justify-content: space-between; gap: 16px; padding: 11px 0; border-bottom: 1px dashed var(--border); }
+.nutri__table > div:last-child { border-bottom: 0; }
+.nutri__table dt { margin: 0; }
+.nutri__table dd { margin: 0; font-weight: 700; text-align: right; }
+.nutri__thead dt, .nutri__thead dd { font-size: .78rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.nutri__note { margin: 0; font-size: .85rem; color: var(--muted); }
+
+/* ---------- Meet the pack ---------- */
+.pwall { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(18px, 2.4vw, 30px); list-style: none; margin: 0; padding: 12px 6px 18px; }
+.pwall__item { display: flex; }
+.pwall__card { flex: 1; margin: 0; padding: 12px 12px 16px; border-radius: 22px; background: #fff; color: #29231f; box-shadow: var(--depth-shadow); rotate: var(--tilt, 0deg); transition: rotate .35s var(--ease), translate .35s var(--ease); }
+.pwall__photo { overflow: hidden; aspect-ratio: 1; border-radius: 16px; background: var(--tint); }
+.pwall__img, .pwall__photo .art-fallback { width: 100%; height: 100%; object-fit: cover; }
+.pwall__photo .art-fallback { background: var(--tint); }
+.pwall__cap { display: grid; gap: 2px; padding: 12px 4px 0; text-align: center; }
+.pwall__name { font: var(--font-heading-weight) 1.3rem/1.15 var(--font-heading); }
+.pwall__detail { font-size: .88rem; color: #685d54; }
+.pwall__loves { display: inline-flex; align-items: center; justify-content: center; gap: 6px; margin-top: 6px; font-size: .85rem; font-weight: 700; color: #b8492a; text-decoration: none; }
+.pwall__loves:hover { text-decoration: underline; }
+@media (prefers-reduced-motion: no-preference) {
+  .has-motion .pwall__card:hover { rotate: 0deg; translate: 0 -8px; }
+}
+
+/* ---------- Discount ticket ---------- */
+.ticket { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; border-radius: 28px; background: var(--bg); color: var(--text); box-shadow: var(--depth-shadow); }
+.ticket::before, .ticket::after { content: ''; position: absolute; z-index: 1; left: calc(100% - var(--stub-w, 300px)); width: 30px; height: 30px; border-radius: 50%; background: var(--section-bg, #f7f0e4); translate: -50% 0; }
+.ticket::before { top: -15px; }
+.ticket::after { bottom: -15px; }
+.ticket__main { display: flex; align-items: center; gap: 20px; padding: clamp(24px, 3.4vw, 36px); }
+.ticket__icon { width: 64px; height: 64px; flex: 0 0 64px; display: grid; place-items: center; border-radius: 22px; background: var(--peach); color: #29231f; rotate: -6deg; }
+.ticket__title { margin: 2px 0 4px; font-size: calc(clamp(1.4rem, 2.4vw, 1.9rem) * var(--heading-scale)); }
+.ticket__text { color: var(--muted); }
+.ticket__stub { width: var(--stub-w, 300px); display: grid; gap: 10px; justify-items: center; align-content: center; padding: 24px; border-left: 2px dashed var(--border); text-align: center; }
+.ticket__code { margin: 0; padding: 10px 18px; border: 2px dashed var(--text); border-radius: 14px; font: 700 1.5rem/1.1 var(--font-body); letter-spacing: .12em; user-select: all; }
+.ticket.is-copied .ticket__copy { background: var(--action); border-color: var(--action); color: var(--action-label); }
+.ticket__small { margin: 0; font-size: .8rem; color: var(--muted); }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 989px) {
+  .pcalc, .scalc, .club { grid-template-columns: 1fr; }
+  .needs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .pwall { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 749px) {
+  .pcalc, .scalc, .club { padding: 26px 18px; }
+  .pcalc__row { grid-template-columns: 1fr; }
+  .needs { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 38%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; scrollbar-width: none; }
+  .needs > li { scroll-snap-align: start; }
+  .nutri { grid-template-columns: 1fr; }
+  .pwall { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 72%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 16px 10px 24px; }
+  .pwall > li { scroll-snap-align: center; }
+  .ticket { grid-template-columns: 1fr; }
+  .ticket::before, .ticket::after { display: none; }
+  .ticket__main { padding: 22px 20px 18px; align-items: flex-start; }
+  .ticket__icon { width: 52px; height: 52px; flex-basis: 52px; }
+  .ticket__stub { width: auto; border-left: 0; border-top: 2px dashed var(--border); padding: 18px 20px 22px; }
+  .ticket__code { font-size: 1.25rem; }
+}
