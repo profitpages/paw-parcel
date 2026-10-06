@@ -1,0 +1,261 @@
+===== home
+announcement-text | Free standard shipping on orders over $49
+benefit-one-copy | Considered finds from pet-first makers.
+benefit-one-title | Made with heart
+benefit-three-copy | Fast dispatch, thoughtfully packed.
+benefit-three-title | Parcel-perfect delivery
+benefit-two-copy | Wholesome picks for everyday wellbeing.
+benefit-two-title | Better ingredients
+best-four-name | Seafood Supper
+best-four-price | $19.00
+best-one-name | Carrot Snuffle Mat
+best-one-price | $24.00
+best-three-name | Sunday Walk Harness
+best-three-price | $32.00
+best-two-name | Cedar Scratch Tower
+best-two-price | $38.00
+bestseller-eyebrow | Loved lately
+bestseller-title | Best sellers, big tails.
+brand-logo | Paw & Parcel
+bundle-add-button | Add bundle to cart
+bundle-cat-button | For a cat
+bundle-copy | Choose a pet type, tick the essentials, and bring home a personalised parcel.
+bundle-dog-button | For a dog
+bundle-eyebrow | Made for your pet
+bundle-summary-label | Your bundle total
+bundle-title | Build their happy place.
+category-cats-copy | Comfort for curious cats.
+category-cats-name | For cats
+category-dogs-copy | Walks, wagging, and more.
+category-dogs-name | For dogs
+category-eyebrow | Start exploring
+category-small-copy | Tiny companions, big joy.
+category-small-name | Small pets
+category-title | Shop by who they are.
+category-wellness-copy | Daily care, made easy.
+category-wellness-name | Wellness
+featured-eyebrow | Top picks
+featured-next-button | See best sellers →
+featured-title | The new favourites.
+footer-brand | Paw & Parcel
+footer-brand-copy | A brighter kind of pet supply shop, made for the whole household.
+footer-contact-copy | Monday–Friday, 9am–5pm. We are always happy to talk pets.
+footer-contact-heading | Say hello
+footer-help-heading | Need a paw?
+footer-help-one | Size guide
+footer-help-three | hello@pawandparcel.example
+footer-help-two | Delivery & returns
+footer-legal | © 2026 Paw & Parcel. Made for good pets.
+footer-payments | VISA · MC · AMEX · PayPal
+footer-privacy | Privacy
+footer-shop-heading | Shop
+footer-shop-one | All essentials
+footer-shop-three | Subscriptions
+footer-shop-two | Build a bundle
+footer-terms | Terms
+hero-copy | Premium food, playful finds, and everyday care delivered with a little more heart.
+hero-eyebrow | Thoughtful essentials for every tail
+hero-note | Curated with care
+hero-primary-cta | Shop the collection
+hero-secondary-cta | Build a bundle
+hero-title | Good things for very good pets.
+journal-eyebrow | The paw print
+journal-title | Fresh reads for pet people.
+nav-bundles | Bundles
+nav-journal | Journal
+nav-shop | Shop
+nav-subscribe | Subscribe & save
+newsletter-button | Join the pack
+newsletter-copy | New drops, care notes, and the occasional excellent pet photo. No fluff, unless it is on a dog.
+newsletter-eyebrow | Stay close
+newsletter-input | Your email address
+newsletter-title | A little good news for your inbox.
+product-bed-badge | Save 15%
+product-bed-copy | Plush calm for every nap.
+product-bed-name | Cloud Nest Bed
+product-bed-price | $44.00
+product-bed-rating | ★★★★★ 5.0
+product-food-badge | Best seller
+product-food-copy | Chicken, oats & garden greens.
+product-food-name | Harvest Bowl Food
+product-food-price | $28.00
+product-food-rating | ★★★★★ 4.9
+product-toy-badge | Playtime
+product-toy-copy | Bounce-worthy, gentle on teeth.
+product-toy-name | Orbit Chew Toy
+product-toy-price | $16.00
+product-toy-rating | ★★★★★ 4.7
+product-treats-badge | New
+product-treats-copy | Soft-baked blueberry bites.
+product-treats-name | Berry Bone Treats
+product-treats-price | $12.00
+product-treats-rating | ★★★★★ 4.8
+rewards-copy | Collect 1 point for every $1 spent and trade them for future treats.
+rewards-cta | Join the club
+rewards-eyebrow | Paw points
+rewards-title | Every parcel earns a little extra.
+size-copy | Use their usual weight and chest measurement for an easy starting point.
+size-eyebrow | Find the fit
+size-large-copy | Designed for Labs, Shepherds, larger mixed breeds, and gentle giants.
+size-large-title | Large · 25 kg +
+size-medium-copy | A comfortable fit for Beagles, Spaniels, Corgis, and similar builds.
+size-medium-title | Medium · 10–25 kg
+size-small-copy | Ideal for Chihuahuas, toy breeds, puppies, and petite companions.
+size-small-title | Small · under 10 kg
+size-title | A little size guidance.
+story-one-link | Read the story →
+story-one-tag | Nutrition
+story-one-title | A calmer approach to choosing everyday food.
+story-three-link | Read the story →
+story-three-tag | Training
+story-three-title | Three tiny wins for happier everyday walks.
+story-two-link | Read the story →
+story-two-tag | Care
+story-two-title | Little grooming rituals that build trust.
+subscription-copy | Set up your pet's staples once, then enjoy a gentler rhythm at your door.
+subscription-cta | Explore subscriptions
+subscription-eyebrow | Never run low
+subscription-point-one | Save 10% on every recurring parcel
+subscription-point-three | A surprise treat in every third delivery
+subscription-point-two | Pause, skip, or adjust whenever you need
+subscription-title | Your regular delivery, made delightful.
+testimonial-eyebrow | From the pack
+testimonial-one-name | Mia R. · Olive's person
+testimonial-one-quote | “The parcel felt so thoughtfully chosen. Olive knew exactly where her new treats were the moment it arrived.”
+testimonial-one-stars | ★★★★★
+testimonial-three-name | Nora T. · Miso's person
+testimonial-three-quote | “It is the rare pet shop that feels as nice for people as it does for the pets they adore.”
+testimonial-three-stars | ★★★★★
+testimonial-title | Pet parents are into it.
+testimonial-two-name | Jon B. · Archie's person
+testimonial-two-quote | “Our dog food subscription has made life simpler and the ingredients are a genuine win for Archie.”
+testimonial-two-stars | ★★★★★
+===== product
+add-cart-button | Add to cart
+announcement-text | Free shipping on orders over ₹2,500 · 30-day easy returns · Made for soft landings
+benefit-1-copy | Pet-safe, tested materials
+benefit-1-title | Thoughtful quality
+benefit-2-copy | Free over ₹2,500
+benefit-2-title | Swift delivery
+benefit-3-copy | 30-day comfort promise
+benefit-3-title | Easy returns
+benefit-4-copy | Here when you need us
+benefit-4-title | Real pet people
+brand-name | Paw & Parcel
+breadcrumb-product | Cloud Nap Calming Bed
+bundle-blanket-copy | A soft, machine-washable layer for every nap nook.
+bundle-blanket-name | Sunday Washable Throw
+bundle-spray-copy | A light lavender-and-oat mist for quiet evenings.
+bundle-spray-name | Settle Down Room Spray
+bundle-title | Build the ultimate wind-down bundle
+bundle-toy-copy | A floppy-eared bedtime buddy with a gentle squeak.
+bundle-toy-name | Snuggle Bunny Plush
+buy-now-button | Buy now — secure checkout
+colour-label | Colour: Warm Oat
+compare-price | ₹6,499
+details-title | Everything your little lounger needs to know
+fit-title | The right fit for every kind of curl
+newsletter-button | Join the pack
+newsletter-copy | New comforts, thoughtful tips, and a little extra joy in your inbox.
+newsletter-title | Good things for good pets.
+product-description | A deeply cushioned, nest-shaped retreat that gives your favourite floof a softer place to land. Plush recycled filling, washable comfort, and a stay-put base.
+product-kicker | BESTSELLER · REST & RESET
+product-title | Cloud Nap™ Calming Bed
+related-name-1 | Mellow Chew Ring
+related-name-2 | Moonbeam Cat Nest
+related-name-3 | Cloud Coat Brush
+related-name-4 | Good Dog Treat Tin
+related-title | Small joys, big wag potential
+review-summary | 4.9 · 248 happy reviews
+reviews-title | Loved by the nap club
+sale-badge | SAVE 15%
+shipping-note | Packed with care · Dispatches in 1–2 business days · Free returns within 30 days
+size-label | Choose a size
+subscription-badge | SAVE 12% WITH SUBSCRIBE & SAVE
+subscription-title | Comfort on your schedule
+===== collection
+announcement-text | Complimentary shipping on orders over $60 · Packed with care for every paw
+brand-name | Paw & Parcel
+breadcrumb-current | Everyday Essentials
+breadcrumb-home | Home
+bundle-button | Create a bundle
+bundle-description | Pick any three everyday favourites and enjoy 15% off your parcel. More joy, less decision fatigue.
+bundle-kicker | Bundle & save
+bundle-title | Build their happiest routine.
+category-heading | Browse by what they love
+featured-cta | Explore cosy comforts
+featured-description | Plush beds, calming comforts, and little rituals designed for the softest landings.
+featured-kicker | The cosy edit
+featured-title | Better rest starts here.
+filter-button | Filters
+footer-brand | Paw & Parcel
+footer-contact-text | hello@pawandparcel.co
+Mon–Fri, 9am–5pm
+footer-contact-title | Say hello
+footer-description | Everyday goodness for pets, packed with a little extra delight.
+footer-help-title | Support
+footer-legal | © 2026 Paw & Parcel. All rights reserved.
+footer-shop-title | Shop
+hero-cta | Shop the collection
+hero-description | From nourishing bowls to soft places to land, discover the little things that make every day feel extra loved.
+hero-kicker | For everyday tail wags
+hero-title | Everyday essentials, thoughtfully chosen.
+load-more-button | Load more favourites
+nav-cats | Cats
+nav-dogs | Dogs
+nav-shop | Shop
+nav-wellness | Wellness
+newsletter-button | Join us
+newsletter-description | New drops, thoughtful tips, and treats worth wagging about.
+newsletter-input | Your email address
+newsletter-kicker | A little note from us
+newsletter-title | Join the good pet people.
+p1-badge | 20% off
+p1-compare | $40
+p1-name | Harvest Bowl Chicken Recipe
+p1-price | $32
+p1-type | Dog food
+p2-badge | New
+p2-name | Whisker Crunch Treats
+p2-price | $18
+p2-type | Cat treats
+p3-badge | Best seller
+p3-name | Tug & Tumble Rope Set
+p3-price | $24
+p3-type | Toys
+p4-name | Cloud Nap Bolster Bed
+p4-price | $56
+p4-type | Sleep
+p5-name | Gentle Groom Brush
+p5-price | $29
+p5-type | Grooming
+p6-badge | New
+p6-name | Heritage Walk Collar
+p6-price | $38
+p6-type | Walks
+p7-badge | Top rated
+p7-name | Daily Shine Chews
+p7-price | $34
+p7-type | Wellness
+p8-badge | New
+p8-name | Little Forager Mix
+p8-price | $16
+p8-type | Small pets
+recent-one-text | Harvest Bowl Chicken Recipe
+recent-three-text | Daily Shine Chews
+recent-title | Recently viewed
+recent-two-text | Tug & Tumble Rope Set
+review-author | Maya R. · and Olive the Cavoodle
+review-quote | “Paw & Parcel makes the practical things feel like a treat. Our pup knows the parcel sound before I do.”
+shop-cats-label | For cats →
+shop-dogs-label | For dogs →
+shop-kicker | Every kind of companion
+shop-small-label | For small pets →
+shop-title | Shop by pet
+stat-four-label | shipping over $60
+stat-one-label | happy customer rating
+stat-three-label | average product review
+stat-two-label | dispatch promise
+subscription-button | Explore subscriptions
+subscription-description | Choose your delivery rhythm, save 10% every time, and pause or skip whenever life gets busy.
+subscription-title | Never run low on their favourites.

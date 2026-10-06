@@ -1,0 +1,95 @@
+{%- comment -%}
+  Paw & Parcel placeholder art: warm monoline furniture and decor drawings on linen, shown wherever an image hasn't been chosen.
+  Usage: {% render 'cosmetic-art', name: 'chair', tone: 'brown' %}
+  names: chair, sofa, lamp, vase, table, rug, bed, plant, mirror, cushion, room  ·  tones: brown (default), light
+  Older names used by shared sections are mapped to these.
+{%- endcomment -%}
+{%- liquid
+  assign art_name = name | default: 'chair'
+  case art_name
+    when 'ring', 'serum', 'jar'
+      assign art_name = 'vase'
+    when 'necklace', 'pump'
+      assign art_name = 'lamp'
+    when 'earrings', 'tube'
+      assign art_name = 'cushion'
+    when 'bracelet', 'compact'
+      assign art_name = 'rug'
+    when 'chain', 'lipstick'
+      assign art_name = 'plant'
+    when 'gift'
+      assign art_name = 'table'
+    when 'bust', 'portrait'
+      assign art_name = 'room'
+    when 'stack', 'swatch'
+      assign art_name = 'sofa'
+  endcase
+  assign art_tone = 'brown'
+  if tone == 'light' or tone == 'dark' or tone == 'ink'
+    assign art_tone = 'light'
+  endif
+-%}
+<span class="cosmo cosmo--{{ art_name }} cosmo-tone--{{ art_tone }}" aria-hidden="true">
+  <svg viewBox="0 0 200 160" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+    <path class="cosmo__floor" d="M18 146h164" stroke-opacity=".35"/>
+    {%- case art_name -%}
+      {%- when 'sofa' -%}
+        <path class="cosmo__fill" d="M40 92h120v28H40z"/>
+        <path d="M46 92V70c0-8 6-12 14-12h80c8 0 14 4 14 12v22"/>
+        <path d="M32 98c0-8 6-12 12-12s10 4 10 12v24H32zM146 98c0-8 4-12 10-12s12 4 12 12v24h-22z"/>
+        <path d="M54 92h92v30H54zM100 92v30"/>
+        <path d="M40 122v14M160 122v14"/>
+      {%- when 'lamp' -%}
+        <path class="cosmo__fill" d="M72 30h56l14 40H58z"/>
+        <path d="M72 30h56l14 40H58z"/>
+        <path d="M100 70v62"/>
+        <ellipse cx="100" cy="138" rx="24" ry="6"/>
+        <path d="M100 30V20" stroke-opacity=".5"/>
+      {%- when 'vase' -%}
+        <path class="cosmo__fill" d="M86 46c-14 10-20 30-16 56 3 20 12 34 30 34s27-14 30-34c4-26-2-46-16-56z"/>
+        <path d="M86 46c-14 10-20 30-16 56 3 20 12 34 30 34s27-14 30-34c4-26-2-46-16-56"/>
+        <path d="M88 46h24l-3-14h-18z"/>
+        <path d="M100 32c-6-12-20-16-28-12M100 32c4-14 16-20 26-16M100 32c0-10 2-18 6-22" stroke-opacity=".6"/>
+      {%- when 'table' -%}
+        <ellipse class="cosmo__fill" cx="100" cy="76" rx="62" ry="14"/>
+        <ellipse cx="100" cy="76" rx="62" ry="14"/>
+        <path d="M58 86l-8 50M142 86l8 50M78 90l-4 44M122 90l4 44"/>
+        <path d="M84 62c0-8 4-12 10-12s10 4 10 12" stroke-opacity=".6"/>
+      {%- when 'rug' -%}
+        <path class="cosmo__fill" d="M30 112l30-40h110l-30 40z"/>
+        <path d="M30 112l30-40h110l-30 40z"/>
+        <path d="M48 106l22-28h86l-22 28z" stroke-opacity=".55"/>
+        <path d="M30 112l-6 6M50 112l-6 6M70 112l-6 6M90 112l-6 6M110 112l-6 6M130 112l-6 6" stroke-opacity=".6"/>
+      {%- when 'bed' -%}
+        <path class="cosmo__fill" d="M34 92h132v24H34z"/>
+        <path d="M34 60v76M34 92h132v24H34M166 92v44"/>
+        <path d="M34 60c0-10 6-14 14-14h0c8 0 14 4 14 14v32"/>
+        <path d="M66 80c0-6 4-8 10-8h28c6 0 10 2 10 8v12H66z"/>
+      {%- when 'plant' -%}
+        <path class="cosmo__fill" d="M80 104h40l-6 32H86z"/>
+        <path d="M80 104h40l-6 32H86z"/>
+        <path d="M100 104V58M100 80c-14-4-24-14-26-28 14 0 24 8 26 22M100 70c12-6 18-18 18-32-12 4-18 14-18 26M100 92c10-2 20-8 24-20-10 0-20 6-24 14"/>
+      {%- when 'mirror' -%}
+        <path class="cosmo__fill" d="M76 136V60a24 24 0 0 1 48 0v76z"/>
+        <path d="M70 140V60a30 30 0 0 1 60 0v80z"/>
+        <path d="M76 136V60a24 24 0 0 1 48 0v76z"/>
+        <path d="M88 56l12-10M92 70l20-18" stroke-opacity=".5"/>
+      {%- when 'cushion' -%}
+        <path class="cosmo__fill" d="M56 56c16 6 72 6 88 0 6 24 6 48 0 72-16-6-72-6-88 0-6-24-6-48 0-72z"/>
+        <path d="M56 56c16 6 72 6 88 0 6 24 6 48 0 72-16-6-72-6-88 0-6-24-6-48 0-72z"/>
+        <path d="M76 76c16 4 32 4 48 0M76 108c16-4 32-4 48 0" stroke-opacity=".45"/>
+      {%- when 'room' -%}
+        <path d="M20 128h160M20 30v98M180 30v98" stroke-opacity=".4"/>
+        <path d="M124 30v40h40V30" stroke-opacity=".6"/>
+        <path class="cosmo__fill" d="M48 100h76v20H48z"/>
+        <path d="M52 100V86c0-6 4-10 10-10h48c6 0 10 4 10 10v14M44 104c0-6 3-8 8-8M128 104c0-6-3-8-8-8M48 100h76v20H48zM52 120v8M120 120v8"/>
+        <path d="M150 76v52M140 76h20l-4-14h-12z"/>
+      {%- else -%}
+        <path class="cosmo__fill" d="M62 94c0-20 10-34 38-34s38 14 38 34v18H62z"/>
+        <path d="M62 94c0-20 10-34 38-34s38 14 38 34"/>
+        <path d="M54 96c0-6 4-10 10-10s8 4 8 10v18H54zM128 96c0-6 2-10 8-10s10 4 10 10v18h-18z"/>
+        <path d="M70 102h60v12H70zM54 114h92"/>
+        <path d="M64 114l-6 22M136 114l6 22"/>
+    {%- endcase -%}
+  </svg>
+</span>

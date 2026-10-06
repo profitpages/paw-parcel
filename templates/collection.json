@@ -1,0 +1,185 @@
+{
+  "sections": {
+    "banner": {
+      "type": "collection-hero",
+      "settings": {
+        "layout": "overlay",
+        "kicker": "The Paw & Parcel collection",
+        "support": "Designed for everyday living.",
+        "link_label": "Shop the collection",
+        "color_scheme": "scheme-2"
+      }
+    },
+    "grid": {
+      "type": "main-collection",
+      "settings": {
+        "filter_layout": "drawer",
+        "columns": 4,
+        "card_style": "plain",
+        "image_ratio": "classic",
+        "quick_add_position": "overlay",
+        "per_page": 12,
+        "load_more": true
+      },
+      "blocks": {
+        "tab_1": {
+          "type": "tab",
+          "settings": {
+            "label": "All furniture"
+          }
+        },
+        "tab_2": {
+          "type": "tab",
+          "settings": {
+            "label": "Sofas"
+          }
+        },
+        "tab_3": {
+          "type": "tab",
+          "settings": {
+            "label": "Lounge chairs"
+          }
+        },
+        "tab_4": {
+          "type": "tab",
+          "settings": {
+            "label": "Coffee tables"
+          }
+        },
+        "tab_5": {
+          "type": "tab",
+          "settings": {
+            "label": "Dining tables"
+          }
+        },
+        "tab_6": {
+          "type": "tab",
+          "settings": {
+            "label": "Side tables"
+          }
+        },
+        "tab_7": {
+          "type": "tab",
+          "settings": {
+            "label": "Storage"
+          }
+        },
+        "promo_8": {
+          "type": "promo",
+          "settings": {
+            "position": 1,
+            "width": "full",
+            "image_right": false,
+            "kicker": "Living, considered",
+            "heading": "The pieces that anchor a room",
+            "text": "<p>Begin with the silhouettes that make everything else feel possible.</p>",
+            "link_label": "Explore living room",
+            "color_scheme": "scheme-4"
+          }
+        },
+        "promo_9": {
+          "type": "promo",
+          "settings": {
+            "position": 5,
+            "width": "full",
+            "image_right": true,
+            "kicker": "Materials, with meaning",
+            "heading": "Designed to live with",
+            "text": "<p>Warm woods, tactile fabrics and enduring forms, chosen to become part of your everyday.</p>",
+            "link_label": "Discover our materials",
+            "color_scheme": "scheme-4"
+          }
+        }
+      },
+      "block_order": [
+        "tab_1",
+        "tab_2",
+        "tab_3",
+        "tab_4",
+        "tab_5",
+        "tab_6",
+        "tab_7",
+        "promo_8",
+        "promo_9"
+      ]
+    },
+    "complete_room": {
+      "type": "featured-products",
+      "settings": {
+        "kicker": "The finishing layer",
+        "heading": "Complete the room",
+        "heading_align": "left",
+        "link_label": "Shop decor",
+        "link_position": "header",
+        "limit": 4,
+        "columns": 4,
+        "card_style": "plain",
+        "image_ratio": "portrait",
+        "show_quick_add": false,
+        "color_scheme": "scheme-4"
+      }
+    },
+    "guidance": {
+      "type": "rich-text",
+      "settings": {
+        "alignment": "center",
+        "color_scheme": "scheme-2",
+        "section_scheme": "scheme-2"
+      },
+      "blocks": {
+        "kicker_1": {
+          "type": "kicker",
+          "settings": {
+            "text": "Our approach"
+          }
+        },
+        "heading_2": {
+          "type": "heading",
+          "settings": {
+            "heading": "A more considered way to furnish"
+          }
+        },
+        "text_3": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Start with one piece you love, then let the room grow around it. Our furniture is designed to layer easily, age beautifully and feel at home from the very first day.</p>"
+          }
+        },
+        "buttons_4": {
+          "type": "buttons",
+          "settings": {
+            "label": "Read our design philosophy",
+            "style": "link",
+            "label2": ""
+          }
+        }
+      },
+      "block_order": [
+        "kicker_1",
+        "heading_2",
+        "text_3",
+        "buttons_4"
+      ]
+    },
+    "newsletter": {
+      "type": "newsletter",
+      "settings": {
+        "color_scheme": "scheme-8",
+        "layout": "split",
+        "field_style": "line",
+        "kicker": "",
+        "heading": "Make your home a little more beautiful.",
+        "text": "<p>Join our community for new collections, interior inspiration, styling ideas, and exclusive offers.</p>",
+        "placeholder": "Your email address",
+        "button_label": "Join us"
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "grid",
+    "complete_room",
+    "guidance",
+    "newsletter"
+  ]
+}

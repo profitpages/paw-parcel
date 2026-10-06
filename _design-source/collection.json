@@ -1,0 +1,704 @@
+{
+ "__page-root": {
+  "colors": {
+   "E": "#fffaf1"
+  }
+ },
+ "announcement-bar": {
+  "colors": {
+   "E": "#26342d",
+   "F": "#fffaf1"
+  }
+ },
+ "announcement-text": {
+  "text": "Complimentary shipping on orders over $60 · Packed with care for every paw",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf1"
+  }
+ },
+ "brand-name": {
+  "text": "Paw & Parcel",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "breadcrumb": {
+  "colors": {
+   "F": "#68736b"
+  }
+ },
+ "breadcrumb-current": {
+  "text": "Everyday Essentials",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "breadcrumb-home": {
+  "text": "Home",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#68736b"
+  }
+ },
+ "bundle-banner": {
+  "colors": {
+   "E": "#26342d",
+   "F": "#fffaf1"
+  }
+ },
+ "bundle-button": {
+  "text": "Create a bundle",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "E": "#e96c3d",
+   "F": "#ffffff"
+  }
+ },
+ "bundle-description": {
+  "text": "Pick any three everyday favourites and enjoy 15% off your parcel. More joy, less decision fatigue.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#e7eee3"
+  }
+ },
+ "bundle-image": {},
+ "bundle-kicker": {
+  "text": "Bundle & save",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#f9d9bd"
+  }
+ },
+ "bundle-title": {
+  "text": "Build their happiest routine.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf1"
+  }
+ },
+ "category-heading": {
+  "text": "Browse by what they love",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "collection-hero": {
+  "colors": {
+   "E": "#f9d9bd"
+  }
+ },
+ "featured-banner": {
+  "colors": {
+   "E": "#dce7d7"
+  }
+ },
+ "featured-cta": {
+  "text": "Explore cosy comforts",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "E": "#26342d",
+   "F": "#ffffff"
+  }
+ },
+ "featured-description": {
+  "text": "Plush beds, calming comforts, and little rituals designed for the softest landings.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#526151"
+  }
+ },
+ "featured-image": {},
+ "featured-kicker": {
+  "text": "The cosy edit",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#b14f34"
+  }
+ },
+ "featured-title": {
+  "text": "Better rest starts here.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "filter-button": {
+  "text": "Filters",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "footer-brand": {
+  "text": "Paw & Parcel",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf1"
+  }
+ },
+ "footer-contact-text": {
+  "text": "hello@pawandparcel.co\nMon–Fri, 9am–5pm",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#dbe7d7"
+  }
+ },
+ "footer-contact-title": {
+  "text": "Say hello",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf1"
+  }
+ },
+ "footer-description": {
+  "text": "Everyday goodness for pets, packed with a little extra delight.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#dbe7d7"
+  }
+ },
+ "footer-help-title": {
+  "text": "Support",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf1"
+  }
+ },
+ "footer-legal": {
+  "text": "© 2026 Paw & Parcel. All rights reserved.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#b8c8b5"
+  }
+ },
+ "footer-section": {
+  "colors": {
+   "E": "#26342d",
+   "F": "#fffaf1"
+  }
+ },
+ "footer-shop-title": {
+  "text": "Shop",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf1"
+  }
+ },
+ "hero-cat-image": {},
+ "hero-cta": {
+  "text": "Shop the collection",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "E": "#26342d",
+   "F": "#fffaf1"
+  }
+ },
+ "hero-description": {
+  "text": "From nourishing bowls to soft places to land, discover the little things that make every day feel extra loved.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#4f5a52"
+  }
+ },
+ "hero-dog-image": {},
+ "hero-kicker": {
+  "text": "For everyday tail wags",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#b14f34"
+  }
+ },
+ "hero-title": {
+  "text": "Everyday essentials, thoughtfully chosen.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "load-more-button": {
+  "text": "Load more favourites",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "nav-cats": {
+  "text": "Cats",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "nav-dogs": {
+  "text": "Dogs",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "nav-shop": {
+  "text": "Shop",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "nav-wellness": {
+  "text": "Wellness",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "newsletter-button": {
+  "text": "Join us",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "E": "#26342d",
+   "F": "#ffffff"
+  }
+ },
+ "newsletter-description": {
+  "text": "New drops, thoughtful tips, and treats worth wagging about.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#526151"
+  }
+ },
+ "newsletter-input": {
+  "text": "Your email address",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "E": "#ffffff",
+   "F": "#26342d"
+  }
+ },
+ "newsletter-kicker": {
+  "text": "A little note from us",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#b14f34"
+  }
+ },
+ "newsletter-title": {
+  "text": "Join the good pet people.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "p1-badge": {
+  "text": "20% off",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "E": "#e96c3d",
+   "F": "#ffffff"
+  }
+ },
+ "p1-compare": {
+  "text": "$40",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#8d918c"
+  }
+ },
+ "p1-image": {},
+ "p1-name": {
+  "text": "Harvest Bowl Chicken Recipe",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "p1-price": {
+  "text": "$32",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "p1-type": {
+  "text": "Dog food",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#b14f34"
+  }
+ },
+ "p2-badge": {
+  "text": "New",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "E": "#668061",
+   "F": "#ffffff"
+  }
+ },
+ "p2-image": {},
+ "p2-name": {
+  "text": "Whisker Crunch Treats",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "p2-price": {
+  "text": "$18",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "p2-type": {
+  "text": "Cat treats",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#b14f34"
+  }
+ },
+ "p3-badge": {
+  "text": "Best seller",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "E": "#e96c3d",
+   "F": "#ffffff"
+  }
+ },
+ "p3-image": {},
+ "p3-name": {
+  "text": "Tug & Tumble Rope Set",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "p3-price": {
+  "text": "$24",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "p3-type": {
+  "text": "Toys",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#b14f34"
+  }
+ },
+ "p4-image": {},
+ "p4-name": {
+  "text": "Cloud Nap Bolster Bed",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "p4-price": {
+  "text": "$56",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "p4-type": {
+  "text": "Sleep",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#b14f34"
+  }
+ },
+ "p5-image": {},
+ "p5-name": {
+  "text": "Gentle Groom Brush",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "p5-price": {
+  "text": "$29",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "p5-type": {
+  "text": "Grooming",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#b14f34"
+  }
+ },
+ "p6-badge": {
+  "text": "New",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "E": "#668061",
+   "F": "#ffffff"
+  }
+ },
+ "p6-image": {},
+ "p6-name": {
+  "text": "Heritage Walk Collar",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "p6-price": {
+  "text": "$38",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "p6-type": {
+  "text": "Walks",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#b14f34"
+  }
+ },
+ "p7-badge": {
+  "text": "Top rated",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "E": "#e96c3d",
+   "F": "#ffffff"
+  }
+ },
+ "p7-image": {},
+ "p7-name": {
+  "text": "Daily Shine Chews",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "p7-price": {
+  "text": "$34",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "p7-type": {
+  "text": "Wellness",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#b14f34"
+  }
+ },
+ "p8-badge": {
+  "text": "New",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "E": "#668061",
+   "F": "#ffffff"
+  }
+ },
+ "p8-image": {},
+ "p8-name": {
+  "text": "Little Forager Mix",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "p8-price": {
+  "text": "$16",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "p8-type": {
+  "text": "Small pets",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#b14f34"
+  }
+ },
+ "recent-one": {
+  "colors": {
+   "E": "#dce7d7"
+  }
+ },
+ "recent-one-text": {
+  "text": "Harvest Bowl Chicken Recipe",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "recent-three": {
+  "colors": {
+   "E": "#ffffff"
+  }
+ },
+ "recent-three-text": {
+  "text": "Daily Shine Chews",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "recent-title": {
+  "text": "Recently viewed",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "recent-two": {
+  "colors": {
+   "E": "#f9d9bd"
+  }
+ },
+ "recent-two-text": {
+  "text": "Tug & Tumble Rope Set",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "review-author": {
+  "text": "Maya R. · and Olive the Cavoodle",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#68736b"
+  }
+ },
+ "review-quote": {
+  "text": "“Paw & Parcel makes the practical things feel like a treat. Our pup knows the parcel sound before I do.”",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "review-section": {
+  "colors": {
+   "E": "#ffffff"
+  }
+ },
+ "reviewer-image": {},
+ "shop-cats-image": {},
+ "shop-cats-label": {
+  "text": "For cats →",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "E": "#ffffff",
+   "F": "#26342d"
+  }
+ },
+ "shop-dogs-image": {},
+ "shop-dogs-label": {
+  "text": "For dogs →",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "E": "#ffffff",
+   "F": "#26342d"
+  }
+ },
+ "shop-kicker": {
+  "text": "Every kind of companion",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#b14f34"
+  }
+ },
+ "shop-small-image": {},
+ "shop-small-label": {
+  "text": "For small pets →",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "E": "#ffffff",
+   "F": "#26342d"
+  }
+ },
+ "shop-title": {
+  "text": "Shop by pet",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ },
+ "stat-four": {
+  "colors": {
+   "E": "#f9d9bd"
+  }
+ },
+ "stat-four-label": {
+  "text": "shipping over $60",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#526151"
+  }
+ },
+ "stat-one": {
+  "colors": {
+   "E": "#ffffff"
+  }
+ },
+ "stat-one-label": {
+  "text": "happy customer rating",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#68736b"
+  }
+ },
+ "stat-three": {
+  "colors": {
+   "E": "#ffffff"
+  }
+ },
+ "stat-three-label": {
+  "text": "average product review",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#68736b"
+  }
+ },
+ "stat-two": {
+  "colors": {
+   "E": "#dce7d7"
+  }
+ },
+ "stat-two-label": {
+  "text": "dispatch promise",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#526151"
+  }
+ },
+ "subscription-button": {
+  "text": "Explore subscriptions",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "E": "#26342d",
+   "F": "#ffffff"
+  }
+ },
+ "subscription-callout": {
+  "colors": {
+   "E": "#f9d9bd"
+  }
+ },
+ "subscription-description": {
+  "text": "Choose your delivery rhythm, save 10% every time, and pause or skip whenever life gets busy.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#526151"
+  }
+ },
+ "subscription-title": {
+  "text": "Never run low on their favourites.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26342d"
+  }
+ }
+}

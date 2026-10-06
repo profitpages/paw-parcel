@@ -1,0 +1,396 @@
+{
+ "__page-root": {
+  "colors": {
+   "E": "#fff8ec"
+  }
+ },
+ "add-cart-button": {
+  "text": "Add to cart",
+  "img": "YAGXhLOKv44",
+  "colors": {
+   "E": "#26352e",
+   "F": "#ffffff"
+  }
+ },
+ "announcement-section": {
+  "colors": {
+   "E": "#26352e"
+  }
+ },
+ "announcement-text": {
+  "text": "Free shipping on orders over ₹2,500 · 30-day easy returns · Made for soft landings",
+  "img": "YAGXhLOKv44",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "benefit-1-copy": {
+  "text": "Pet-safe, tested materials",
+  "img": "YAGXhLOKv44",
+  "colors": {
+   "F": "#526057"
+  }
+ },
+ "benefit-1-title": {
+  "text": "Thoughtful quality",
+  "img": "YAGXhLOKv44",
+  "colors": {
+   "F": "#26352e"
+  }
+ },
+ "benefit-2-copy": {
+  "text": "Free over ₹2,500",
+  "img": "YAGXhLOKv44",
+  "colors": {
+   "F": "#526057"
+  }
+ },
+ "benefit-2-title": {
+  "text": "Swift delivery",
+  "img": "YAGXhLOKv44",
+  "colors": {
+   "F": "#26352e"
+  }
+ },
+ "benefit-3-copy": {
+  "text": "30-day comfort promise",
+  "img": "YAGXhLOKv44",
+  "colors": {
+   "F": "#526057"
+  }
+ },
+ "benefit-3-title": {
+  "text": "Easy returns",
+  "img": "YAGXhLOKv44",
+  "colors": {
+   "F": "#26352e"
+  }
+ },
+ "benefit-4-copy": {
+  "text": "Here when you need us",
+  "img": "YAGXhLOKv44",
+  "colors": {
+   "F": "#526057"
+  }
+ },
+ "benefit-4-title": {
+  "text": "Real pet people",
+  "img": "YAGXhLOKv44",
+  "colors": {
+   "F": "#26352e"
+  }
+ },
+ "benefits-section": {
+  "colors": {
+   "E": "#dce8d5"
+  }
+ },
+ "brand-name": {
+  "text": "Paw & Parcel",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26352e"
+  }
+ },
+ "breadcrumb-product": {
+  "text": "Cloud Nap Calming Bed",
+  "img": "YAGXhLOKv44",
+  "colors": {
+   "F": "#26352e"
+  }
+ },
+ "breadcrumb-section": {
+  "colors": {
+   "E": "#fff8ec"
+  }
+ },
+ "bundle-blanket-copy": {
+  "text": "A soft, machine-washable layer for every nap nook.",
+  "img": "YAGXhLOKv44",
+  "colors": {
+   "F": "#667068"
+  }
+ },
+ "bundle-blanket-image": {},
+ "bundle-blanket-name": {
+  "text": "Sunday Washable Throw",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26352e"
+  }
+ },
+ "bundle-section": {
+  "colors": {
+   "E": "#fff8ec"
+  }
+ },
+ "bundle-spray-copy": {
+  "text": "A light lavender-and-oat mist for quiet evenings.",
+  "img": "YAGXhLOKv44",
+  "colors": {
+   "F": "#667068"
+  }
+ },
+ "bundle-spray-image": {},
+ "bundle-spray-name": {
+  "text": "Settle Down Room Spray",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26352e"
+  }
+ },
+ "bundle-title": {
+  "text": "Build the ultimate wind-down bundle",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26352e"
+  }
+ },
+ "bundle-toy-copy": {
+  "text": "A floppy-eared bedtime buddy with a gentle squeak.",
+  "img": "YAGXhLOKv44",
+  "colors": {
+   "F": "#667068"
+  }
+ },
+ "bundle-toy-image": {},
+ "bundle-toy-name": {
+  "text": "Snuggle Bunny Plush",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26352e"
+  }
+ },
+ "buy-now-button": {
+  "text": "Buy now — secure checkout",
+  "img": "YAGXhLOKv44",
+  "colors": {
+   "E": "#c86f50",
+   "F": "#ffffff"
+  }
+ },
+ "cart-panel-section": {
+  "colors": {
+   "E": "#fffdf8"
+  }
+ },
+ "colour-label": {
+  "text": "Colour: Warm Oat",
+  "img": "YAGXhLOKv44",
+  "colors": {
+   "F": "#26352e"
+  }
+ },
+ "compare-price": {
+  "text": "₹6,499",
+  "img": "YAGXhLOKv44",
+  "colors": {
+   "F": "#8c8277"
+  }
+ },
+ "details-section": {
+  "colors": {
+   "E": "#fff8ec"
+  }
+ },
+ "details-title": {
+  "text": "Everything your little lounger needs to know",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26352e"
+  }
+ },
+ "fit-section": {
+  "colors": {
+   "E": "#fff8ec"
+  }
+ },
+ "fit-title": {
+  "text": "The right fit for every kind of curl",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26352e"
+  }
+ },
+ "footer-section": {
+  "colors": {
+   "E": "#26352e"
+  }
+ },
+ "gallery-section": {
+  "colors": {
+   "E": "#fff8ec"
+  }
+ },
+ "header-section": {
+  "colors": {
+   "E": "#fffdf8"
+  }
+ },
+ "main-product-image": {},
+ "newsletter-button": {
+  "text": "Join the pack",
+  "img": "YAGXhLOKv44",
+  "colors": {
+   "E": "#c86f50",
+   "F": "#ffffff"
+  }
+ },
+ "newsletter-copy": {
+  "text": "New comforts, thoughtful tips, and a little extra joy in your inbox.",
+  "img": "YAGXhLOKv44",
+  "colors": {
+   "F": "#e5ded2"
+  }
+ },
+ "newsletter-title": {
+  "text": "Good things for good pets.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fff8ec"
+  }
+ },
+ "product-description": {
+  "text": "A deeply cushioned, nest-shaped retreat that gives your favourite floof a softer place to land. Plush recycled filling, washable comfort, and a stay-put base.",
+  "img": "YAGXhLOKv44",
+  "colors": {
+   "F": "#566158"
+  }
+ },
+ "product-info-section": {
+  "colors": {
+   "E": "#fff8ec"
+  }
+ },
+ "product-kicker": {
+  "text": "BESTSELLER · REST & RESET",
+  "img": "YAGXhLOKv44",
+  "colors": {
+   "E": "#dce8d5",
+   "F": "#36503f"
+  }
+ },
+ "product-title": {
+  "text": "Cloud Nap™ Calming Bed",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26352e"
+  }
+ },
+ "related-image-1": {},
+ "related-image-2": {},
+ "related-image-3": {},
+ "related-image-4": {},
+ "related-name-1": {
+  "text": "Mellow Chew Ring",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26352e"
+  }
+ },
+ "related-name-2": {
+  "text": "Moonbeam Cat Nest",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26352e"
+  }
+ },
+ "related-name-3": {
+  "text": "Cloud Coat Brush",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26352e"
+  }
+ },
+ "related-name-4": {
+  "text": "Good Dog Treat Tin",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26352e"
+  }
+ },
+ "related-section": {
+  "colors": {
+   "E": "#dce8d5"
+  }
+ },
+ "related-title": {
+  "text": "Small joys, big wag potential",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26352e"
+  }
+ },
+ "review-photo-1": {},
+ "review-photo-2": {},
+ "review-summary": {
+  "text": "4.9 · 248 happy reviews",
+  "img": "YAGXhLOKv44",
+  "colors": {
+   "F": "#26352e"
+  }
+ },
+ "reviews-section": {
+  "colors": {
+   "E": "#fff4e8"
+  }
+ },
+ "reviews-title": {
+  "text": "Loved by the nap club",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26352e"
+  }
+ },
+ "sale-badge": {
+  "text": "SAVE 15%",
+  "img": "YAGXhLOKv44",
+  "colors": {
+   "E": "#c86f50",
+   "F": "#ffffff"
+  }
+ },
+ "shipping-note": {
+  "text": "Packed with care · Dispatches in 1–2 business days · Free returns within 30 days",
+  "img": "YAGXhLOKv44",
+  "colors": {
+   "F": "#677168"
+  }
+ },
+ "size-label": {
+  "text": "Choose a size",
+  "img": "YAGXhLOKv44",
+  "colors": {
+   "F": "#26352e"
+  }
+ },
+ "subscription-badge": {
+  "text": "SAVE 12% WITH SUBSCRIBE & SAVE",
+  "img": "YAGXhLOKv44",
+  "colors": {
+   "E": "#52725d",
+   "F": "#ffffff"
+  }
+ },
+ "subscription-section": {
+  "colors": {
+   "E": "#f8ddd1"
+  }
+ },
+ "subscription-title": {
+  "text": "Comfort on your schedule",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#26352e"
+  }
+ },
+ "thumb-image-1": {},
+ "thumb-image-2": {},
+ "thumb-image-3": {},
+ "thumb-image-4": {},
+ "variant-section": {
+  "colors": {
+   "E": "#fff8ec"
+  }
+ }
+}

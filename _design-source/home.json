@@ -1,0 +1,1117 @@
+{
+ "__page-root": {
+  "colors": {
+   "E": "#fffaf0"
+  }
+ },
+ "account-button": {
+  "colors": {
+   "E": "#ffffff",
+   "F": "#29231f"
+  }
+ },
+ "announcement-bar": {
+  "colors": {
+   "E": "#29231f"
+  }
+ },
+ "announcement-text": {
+  "text": "Free standard shipping on orders over $49",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#fffaf0"
+  }
+ },
+ "benefit-one": {
+  "colors": {
+   "E": "#f7e6b5"
+  }
+ },
+ "benefit-one-copy": {
+  "text": "Considered finds from pet-first makers.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "benefit-one-title": {
+  "text": "Made with heart",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "benefit-three": {
+  "colors": {
+   "E": "#f6d4bf"
+  }
+ },
+ "benefit-three-copy": {
+  "text": "Fast dispatch, thoughtfully packed.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "benefit-three-title": {
+  "text": "Parcel-perfect delivery",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "benefit-two": {
+  "colors": {
+   "E": "#d7e9ec"
+  }
+ },
+ "benefit-two-copy": {
+  "text": "Wholesome picks for everyday wellbeing.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "benefit-two-title": {
+  "text": "Better ingredients",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "benefits-section": {
+  "colors": {
+   "E": "#fffaf0"
+  }
+ },
+ "best-four-image": {},
+ "best-four-name": {
+  "text": "Seafood Supper",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "best-four-price": {
+  "text": "$19.00",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "best-one-image": {},
+ "best-one-name": {
+  "text": "Carrot Snuffle Mat",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "best-one-price": {
+  "text": "$24.00",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "best-three-image": {},
+ "best-three-name": {
+  "text": "Sunday Walk Harness",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "best-three-price": {
+  "text": "$32.00",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "best-two-image": {},
+ "best-two-name": {
+  "text": "Cedar Scratch Tower",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "best-two-price": {
+  "text": "$38.00",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "bestseller-eyebrow": {
+  "text": "Loved lately",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#eb6c4d"
+  }
+ },
+ "bestseller-section": {
+  "colors": {
+   "E": "#f7f0e4"
+  }
+ },
+ "bestseller-title": {
+  "text": "Best sellers, big tails.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "brand-logo": {
+  "text": "Paw & Parcel",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "bundle-add-button": {
+  "text": "Add bundle to cart",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "E": "#eb6c4d",
+   "F": "#ffffff"
+  }
+ },
+ "bundle-cat-button": {
+  "text": "For a cat",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "bundle-copy": {
+  "text": "Choose a pet type, tick the essentials, and bring home a personalised parcel.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "bundle-dog-button": {
+  "text": "For a dog",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "E": "#f7d97a",
+   "F": "#29231f"
+  }
+ },
+ "bundle-dog-image": {},
+ "bundle-eyebrow": {
+  "text": "Made for your pet",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#f7d97a"
+  }
+ },
+ "bundle-section": {
+  "colors": {
+   "E": "#fffaf0"
+  }
+ },
+ "bundle-summary-label": {
+  "text": "Your bundle total",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "bundle-title": {
+  "text": "Build their happy place.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "cart-button": {
+  "colors": {
+   "E": "#29231f",
+   "F": "#ffffff"
+  }
+ },
+ "category-cats-card": {
+  "colors": {
+   "E": "#dce9ca"
+  }
+ },
+ "category-cats-copy": {
+  "text": "Comfort for curious cats.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "category-cats-image": {},
+ "category-cats-name": {
+  "text": "For cats",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "category-dogs-card": {
+  "colors": {
+   "E": "#f6d4bf"
+  }
+ },
+ "category-dogs-copy": {
+  "text": "Walks, wagging, and more.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "category-dogs-image": {},
+ "category-dogs-name": {
+  "text": "For dogs",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "category-eyebrow": {
+  "text": "Start exploring",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#eb6c4d"
+  }
+ },
+ "category-section": {
+  "colors": {
+   "E": "#fffaf0"
+  }
+ },
+ "category-small-card": {
+  "colors": {
+   "E": "#f7e6b5"
+  }
+ },
+ "category-small-copy": {
+  "text": "Tiny companions, big joy.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "category-small-image": {},
+ "category-small-name": {
+  "text": "Small pets",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "category-title": {
+  "text": "Shop by who they are.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "category-wellness-card": {
+  "colors": {
+   "E": "#d7e9ec"
+  }
+ },
+ "category-wellness-copy": {
+  "text": "Daily care, made easy.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "category-wellness-image": {},
+ "category-wellness-name": {
+  "text": "Wellness",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "featured-eyebrow": {
+  "text": "Top picks",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#eb6c4d"
+  }
+ },
+ "featured-next-button": {
+  "text": "See best sellers →",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "featured-section": {
+  "colors": {
+   "E": "#f7f0e4"
+  }
+ },
+ "featured-title": {
+  "text": "The new favourites.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "footer-brand": {
+  "text": "Paw & Parcel",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf0"
+  }
+ },
+ "footer-brand-copy": {
+  "text": "A brighter kind of pet supply shop, made for the whole household.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#fffaf0"
+  }
+ },
+ "footer-contact-copy": {
+  "text": "Monday–Friday, 9am–5pm. We are always happy to talk pets.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#fffaf0"
+  }
+ },
+ "footer-contact-heading": {
+  "text": "Say hello",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf0"
+  }
+ },
+ "footer-facebook": {
+  "colors": {
+   "E": "#ffffff",
+   "F": "#29231f"
+  }
+ },
+ "footer-help-heading": {
+  "text": "Need a paw?",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf0"
+  }
+ },
+ "footer-help-one": {
+  "text": "Size guide",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#fffaf0"
+  }
+ },
+ "footer-help-three": {
+  "text": "hello@pawandparcel.example",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#fffaf0"
+  }
+ },
+ "footer-help-two": {
+  "text": "Delivery & returns",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#fffaf0"
+  }
+ },
+ "footer-instagram": {
+  "colors": {
+   "E": "#ffffff",
+   "F": "#29231f"
+  }
+ },
+ "footer-legal": {
+  "text": "© 2026 Paw & Parcel. Made for good pets.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#fffaf0"
+  }
+ },
+ "footer-payments": {
+  "text": "VISA · MC · AMEX · PayPal",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#fffaf0"
+  }
+ },
+ "footer-privacy": {
+  "text": "Privacy",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#fffaf0"
+  }
+ },
+ "footer-section": {
+  "colors": {
+   "E": "#29231f"
+  }
+ },
+ "footer-shop-heading": {
+  "text": "Shop",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf0"
+  }
+ },
+ "footer-shop-one": {
+  "text": "All essentials",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#fffaf0"
+  }
+ },
+ "footer-shop-three": {
+  "text": "Subscriptions",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#fffaf0"
+  }
+ },
+ "footer-shop-two": {
+  "text": "Build a bundle",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#fffaf0"
+  }
+ },
+ "footer-terms": {
+  "text": "Terms",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#fffaf0"
+  }
+ },
+ "hero-cat-image": {},
+ "hero-copy": {
+  "text": "Premium food, playful finds, and everyday care delivered with a little more heart.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "hero-dog-image": {},
+ "hero-eyebrow": {
+  "text": "Thoughtful essentials for every tail",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#315b4b"
+  }
+ },
+ "hero-note": {
+  "text": "Curated with care",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "E": "#ffffff",
+   "F": "#29231f"
+  }
+ },
+ "hero-primary-cta": {
+  "text": "Shop the collection",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "E": "#eb6c4d",
+   "F": "#ffffff"
+  }
+ },
+ "hero-secondary-cta": {
+  "text": "Build a bundle",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "E": "#ffffff",
+   "F": "#29231f"
+  }
+ },
+ "hero-section": {
+  "colors": {
+   "E": "#fffaf0"
+  }
+ },
+ "hero-title": {
+  "text": "Good things for very good pets.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "journal-eyebrow": {
+  "text": "The paw print",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#eb6c4d"
+  }
+ },
+ "journal-section": {
+  "colors": {
+   "E": "#fffaf0"
+  }
+ },
+ "journal-title": {
+  "text": "Fresh reads for pet people.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "nav-bundles": {
+  "text": "Bundles",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "nav-journal": {
+  "text": "Journal",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "nav-shop": {
+  "text": "Shop",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "nav-subscribe": {
+  "text": "Subscribe & save",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "newsletter-button": {
+  "text": "Join the pack",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "E": "#29231f",
+   "F": "#ffffff"
+  }
+ },
+ "newsletter-copy": {
+  "text": "New drops, care notes, and the occasional excellent pet photo. No fluff, unless it is on a dog.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "newsletter-eyebrow": {
+  "text": "Stay close",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#eb6c4d"
+  }
+ },
+ "newsletter-input": {
+  "text": "Your email address",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "E": "#ffffff",
+   "F": "#29231f"
+  }
+ },
+ "newsletter-section": {
+  "colors": {
+   "E": "#f7f0e4"
+  }
+ },
+ "newsletter-title": {
+  "text": "A little good news for your inbox.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "product-bed-badge": {
+  "text": "Save 15%",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "E": "#eb6c4d",
+   "F": "#ffffff"
+  }
+ },
+ "product-bed-copy": {
+  "text": "Plush calm for every nap.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#685d54"
+  }
+ },
+ "product-bed-image": {},
+ "product-bed-name": {
+  "text": "Cloud Nest Bed",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "product-bed-price": {
+  "text": "$44.00",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "product-bed-rating": {
+  "text": "★★★★★ 5.0",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#315b4b"
+  }
+ },
+ "product-food-badge": {
+  "text": "Best seller",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "E": "#f7d97a",
+   "F": "#29231f"
+  }
+ },
+ "product-food-copy": {
+  "text": "Chicken, oats & garden greens.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#685d54"
+  }
+ },
+ "product-food-image": {},
+ "product-food-name": {
+  "text": "Harvest Bowl Food",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "product-food-price": {
+  "text": "$28.00",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "product-food-rating": {
+  "text": "★★★★★ 4.9",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#315b4b"
+  }
+ },
+ "product-toy-badge": {
+  "text": "Playtime",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "E": "#d7e9ec",
+   "F": "#29231f"
+  }
+ },
+ "product-toy-copy": {
+  "text": "Bounce-worthy, gentle on teeth.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#685d54"
+  }
+ },
+ "product-toy-image": {},
+ "product-toy-name": {
+  "text": "Orbit Chew Toy",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "product-toy-price": {
+  "text": "$16.00",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "product-toy-rating": {
+  "text": "★★★★★ 4.7",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#315b4b"
+  }
+ },
+ "product-treats-badge": {
+  "text": "New",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "E": "#dce9ca",
+   "F": "#29231f"
+  }
+ },
+ "product-treats-copy": {
+  "text": "Soft-baked blueberry bites.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#685d54"
+  }
+ },
+ "product-treats-image": {},
+ "product-treats-name": {
+  "text": "Berry Bone Treats",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "product-treats-price": {
+  "text": "$12.00",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "product-treats-rating": {
+  "text": "★★★★★ 4.8",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#315b4b"
+  }
+ },
+ "rewards-copy": {
+  "text": "Collect 1 point for every $1 spent and trade them for future treats.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "rewards-cta": {
+  "text": "Join the club",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "E": "#ffffff",
+   "F": "#29231f"
+  }
+ },
+ "rewards-eyebrow": {
+  "text": "Paw points",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "rewards-section": {
+  "colors": {
+   "E": "#fffaf0"
+  }
+ },
+ "rewards-title": {
+  "text": "Every parcel earns a little extra.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "search-button": {
+  "colors": {
+   "E": "#ffffff",
+   "F": "#29231f"
+  }
+ },
+ "site-header": {
+  "colors": {
+   "E": "#fffaf0"
+  }
+ },
+ "size-copy": {
+  "text": "Use their usual weight and chest measurement for an easy starting point.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "size-eyebrow": {
+  "text": "Find the fit",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#eb6c4d"
+  }
+ },
+ "size-guide-section": {
+  "colors": {
+   "E": "#fffaf0"
+  }
+ },
+ "size-large-copy": {
+  "text": "Designed for Labs, Shepherds, larger mixed breeds, and gentle giants.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "size-large-image": {},
+ "size-large-title": {
+  "text": "Large · 25 kg +",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "size-medium-copy": {
+  "text": "A comfortable fit for Beagles, Spaniels, Corgis, and similar builds.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "size-medium-image": {},
+ "size-medium-title": {
+  "text": "Medium · 10–25 kg",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "size-small-copy": {
+  "text": "Ideal for Chihuahuas, toy breeds, puppies, and petite companions.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "size-small-image": {},
+ "size-small-title": {
+  "text": "Small · under 10 kg",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "size-title": {
+  "text": "A little size guidance.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "story-one-card": {
+  "colors": {
+   "E": "#ffffff"
+  }
+ },
+ "story-one-image": {},
+ "story-one-link": {
+  "text": "Read the story →",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#315b4b"
+  }
+ },
+ "story-one-tag": {
+  "text": "Nutrition",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#eb6c4d"
+  }
+ },
+ "story-one-title": {
+  "text": "A calmer approach to choosing everyday food.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "story-three-card": {
+  "colors": {
+   "E": "#ffffff"
+  }
+ },
+ "story-three-image": {},
+ "story-three-link": {
+  "text": "Read the story →",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#315b4b"
+  }
+ },
+ "story-three-tag": {
+  "text": "Training",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#eb6c4d"
+  }
+ },
+ "story-three-title": {
+  "text": "Three tiny wins for happier everyday walks.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "story-two-card": {
+  "colors": {
+   "E": "#ffffff"
+  }
+ },
+ "story-two-image": {},
+ "story-two-link": {
+  "text": "Read the story →",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#315b4b"
+  }
+ },
+ "story-two-tag": {
+  "text": "Care",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#eb6c4d"
+  }
+ },
+ "story-two-title": {
+  "text": "Little grooming rituals that build trust.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "subscription-copy": {
+  "text": "Set up your pet's staples once, then enjoy a gentler rhythm at your door.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "subscription-cta": {
+  "text": "Explore subscriptions",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "E": "#29231f",
+   "F": "#ffffff"
+  }
+ },
+ "subscription-eyebrow": {
+  "text": "Never run low",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#eb6c4d"
+  }
+ },
+ "subscription-image": {},
+ "subscription-point-one": {
+  "text": "Save 10% on every recurring parcel",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "subscription-point-three": {
+  "text": "A surprise treat in every third delivery",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "subscription-point-two": {
+  "text": "Pause, skip, or adjust whenever you need",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "subscription-section": {
+  "colors": {
+   "E": "#fffaf0"
+  }
+ },
+ "subscription-title": {
+  "text": "Your regular delivery, made delightful.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "testimonial-eyebrow": {
+  "text": "From the pack",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#f7d97a"
+  }
+ },
+ "testimonial-one-avatar": {},
+ "testimonial-one-name": {
+  "text": "Mia R. · Olive's person",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "testimonial-one-quote": {
+  "text": "“The parcel felt so thoughtfully chosen. Olive knew exactly where her new treats were the moment it arrived.”",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "testimonial-one-stars": {
+  "text": "★★★★★",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#eb6c4d"
+  }
+ },
+ "testimonial-section": {
+  "colors": {
+   "E": "#315b4b"
+  }
+ },
+ "testimonial-three-avatar": {},
+ "testimonial-three-name": {
+  "text": "Nora T. · Miso's person",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "testimonial-three-quote": {
+  "text": "“It is the rare pet shop that feels as nice for people as it does for the pets they adore.”",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "testimonial-three-stars": {
+  "text": "★★★★★",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#eb6c4d"
+  }
+ },
+ "testimonial-title": {
+  "text": "Pet parents are into it.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "testimonial-two-avatar": {},
+ "testimonial-two-name": {
+  "text": "Jon B. · Archie's person",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "testimonial-two-quote": {
+  "text": "“Our dog food subscription has made life simpler and the ingredients are a genuine win for Archie.”",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#29231f"
+  }
+ },
+ "testimonial-two-stars": {
+  "text": "★★★★★",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#eb6c4d"
+  }
+ }
+}

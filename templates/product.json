@@ -1,0 +1,435 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "settings": {
+        "show_breadcrumb": true,
+        "sticky_bar": true,
+        "thumbs_position": "below",
+        "lifestyle_first": true,
+        "show_badge": false
+      },
+      "blocks": {
+        "kicker_1": {
+          "type": "kicker",
+          "settings": {
+            "source": "type"
+          }
+        },
+        "title_2": {
+          "type": "title",
+          "settings": {}
+        },
+        "rating_3": {
+          "type": "rating",
+          "settings": {}
+        },
+        "price_4": {
+          "type": "price",
+          "settings": {
+            "show_stock": false
+          }
+        },
+        "description_5": {
+          "type": "description",
+          "settings": {}
+        },
+        "variant_picker_6": {
+          "type": "variant_picker",
+          "settings": {
+            "label_prefix": "",
+            "size_guide_option": "Size",
+            "size_guide_label": "Size guide",
+            "size_guide_title": "Size guide",
+            "size_guide_text": "<p>Measure your space before you order, leaving 75–90 cm for walkways. Check door widths and stairways along the delivery route.</p>"
+          }
+        },
+        "dimensions_7": {
+          "type": "dimensions",
+          "settings": {}
+        },
+        "buy_buttons_8": {
+          "type": "buy_buttons",
+          "settings": {
+            "inline_qty": true,
+            "show_buy_now": true,
+            "show_wishlist": false
+          }
+        },
+        "sample_9": {
+          "type": "sample",
+          "settings": {}
+        },
+        "delivery_10": {
+          "type": "delivery",
+          "settings": {}
+        },
+        "payment_11": {
+          "type": "payment",
+          "settings": {}
+        },
+        "quantity_breaks": {
+          "type": "quantity_breaks",
+          "settings": {
+            "heading": "Buy more, save more"
+          }
+        },
+        "bundle": {
+          "type": "bundle",
+          "settings": {
+            "heading": "Pairs well with"
+          }
+        }
+      },
+      "block_order": [
+        "kicker_1",
+        "title_2",
+        "rating_3",
+        "price_4",
+        "description_5",
+        "variant_picker_6",
+        "dimensions_7",
+        "quantity_breaks",
+        "buy_buttons_8",
+        "bundle",
+        "sample_9",
+        "delivery_10",
+        "payment_11"
+      ]
+    },
+    "highlights": {
+      "type": "icon-columns",
+      "settings": {
+        "kicker": "Thoughtful by design",
+        "heading": "Why you'll love it",
+        "align": "left",
+        "bordered": false,
+        "color_scheme": "scheme-3"
+      },
+      "blocks": {
+        "column_1": {
+          "type": "column",
+          "settings": {
+            "icon": "sparkle",
+            "title": "Soft Bouclé Fabric",
+            "text": "Comfortable, tactile texture."
+          }
+        },
+        "column_2": {
+          "type": "column",
+          "settings": {
+            "icon": "tree",
+            "title": "Solid Wood Frame",
+            "text": "Built for everyday durability."
+          }
+        },
+        "column_3": {
+          "type": "column",
+          "settings": {
+            "icon": "armchair",
+            "title": "Ergonomic Design",
+            "text": "Designed for relaxed lounging."
+          }
+        },
+        "column_4": {
+          "type": "column",
+          "settings": {
+            "icon": "infinity",
+            "title": "Timeless Silhouette",
+            "text": "Works across modern interiors."
+          }
+        },
+        "column_5": {
+          "type": "column",
+          "settings": {
+            "icon": "handshake",
+            "title": "Easy Care",
+            "text": "Designed for everyday living."
+          }
+        }
+      },
+      "block_order": [
+        "column_1",
+        "column_2",
+        "column_3",
+        "column_4",
+        "column_5"
+      ]
+    },
+    "details": {
+      "type": "product-details",
+      "settings": {
+        "kicker": "The finer points",
+        "heading": "Details, made simple.",
+        "color_scheme": "scheme-2"
+      },
+      "blocks": {
+        "row_1": {
+          "type": "row",
+          "settings": {
+            "heading": "Description",
+            "source": "description"
+          }
+        },
+        "row_2": {
+          "type": "row",
+          "settings": {
+            "heading": "Materials & care",
+            "source": "care",
+            "content": "<p>Vacuum gently using an upholstery attachment and blot spills immediately with a clean, damp cloth.</p>"
+          }
+        },
+        "row_3": {
+          "type": "row",
+          "settings": {
+            "heading": "Dimensions",
+            "source": "dimensions"
+          }
+        },
+        "row_4": {
+          "type": "row",
+          "settings": {
+            "heading": "Shipping & delivery",
+            "source": "shipping",
+            "content": "<p>Carefully packed and delivered within 3–7 business days. Tracking details are shared as soon as it leaves our studio.</p>"
+          }
+        },
+        "row_5": {
+          "type": "row",
+          "settings": {
+            "heading": "Returns",
+            "source": "custom",
+            "content": "<p>Return unused items in original packaging within 30 days.</p>"
+          }
+        },
+        "row_6": {
+          "type": "row",
+          "settings": {
+            "heading": "Warranty",
+            "source": "custom",
+            "content": "<p>Every Paw & Parcel piece includes a one-year limited warranty against manufacturing defects.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "row_1",
+        "row_2",
+        "row_3",
+        "row_4",
+        "row_5",
+        "row_6"
+      ]
+    },
+    "dimensions": {
+      "type": "product-dimensions",
+      "settings": {
+        "color_scheme": "scheme-4"
+      }
+    },
+    "craft": {
+      "type": "image-with-text",
+      "settings": {
+        "layout": "panel",
+        "image_side": "left",
+        "use_product_image": true,
+        "placeholder_art": "chair",
+        "min_height": 660,
+        "kicker": "Craftsmanship",
+        "kicker_plain": false,
+        "heading": "Made to be felt",
+        "text": "<p>From the texture beneath your fingertips to the way it settles into a room, every detail is thoughtfully considered.</p>",
+        "use_product_story": true,
+        "button_label": "Discover our craft",
+        "button_style": "link",
+        "color_scheme": "scheme-7"
+      }
+    },
+    "lifestyle": {
+      "type": "hero",
+      "settings": {
+        "height": "lg",
+        "content_x": "left",
+        "content_y": "bottom",
+        "overlay": 60,
+        "placeholder_art": "room",
+        "title_as_h1": false,
+        "kicker": "Everyday, elevated",
+        "heading": "Designed for real life",
+        "text": "<p>A timeless piece that works effortlessly with the way you live.</p>",
+        "button_label": "",
+        "button_style": "link",
+        "button2_label": "",
+        "title_size": "md"
+      }
+    },
+    "complete_look": {
+      "type": "complete-the-look",
+      "settings": {
+        "color_scheme": "scheme-2"
+      }
+    },
+    "reviews": {
+      "type": "reviews",
+      "settings": {
+        "kicker": "In their homes",
+        "heading": "What our customers say",
+        "color_scheme": "scheme-3"
+      }
+    },
+    "faq": {
+      "type": "faq",
+      "settings": {
+        "kicker": "Helpful details",
+        "heading": "Questions, answered",
+        "layout": "stacked",
+        "style": "plus",
+        "align": "left",
+        "color_scheme": "scheme-2"
+      },
+      "blocks": {
+        "question_1": {
+          "type": "question",
+          "settings": {
+            "question": "How long does delivery take?",
+            "answer": "<p>Most in-stock pieces arrive within 3–7 business days.</p>"
+          }
+        },
+        "question_2": {
+          "type": "question",
+          "settings": {
+            "question": "Is assembly required?",
+            "answer": "<p>Most pieces arrive ready to use. Any assembly steps are listed on the product page.</p>"
+          }
+        },
+        "question_3": {
+          "type": "question",
+          "settings": {
+            "question": "How should I care for the fabric?",
+            "answer": "<p>Vacuum lightly and blot spills immediately. Avoid harsh chemical cleaners.</p>"
+          }
+        },
+        "question_4": {
+          "type": "question",
+          "settings": {
+            "question": "Can I return the product?",
+            "answer": "<p>Yes. We offer easy returns within 30 days of delivery.</p>"
+          }
+        },
+        "question_5": {
+          "type": "question",
+          "settings": {
+            "question": "Does the product come with a warranty?",
+            "answer": "<p>Yes, every piece includes a one-year limited manufacturing warranty.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_1",
+        "question_2",
+        "question_3",
+        "question_4",
+        "question_5"
+      ]
+    },
+    "recommendations": {
+      "type": "product-recommendations",
+      "settings": {
+        "intent": "related",
+        "kicker": "Keep exploring",
+        "heading": "You may also like",
+        "limit": 4,
+        "columns": 4,
+        "card_style": "plain",
+        "image_ratio": "portrait",
+        "show_quick_add": true,
+        "color_scheme": "scheme-3"
+      }
+    },
+    "ugc": {
+      "type": "social-gallery",
+      "settings": {
+        "kicker": "In your homes",
+        "heading": "Styled by you",
+        "text": "",
+        "layout": "grid",
+        "columns": 6,
+        "link_label": "@havenandco · Follow along →",
+        "color_scheme": "scheme-2"
+      },
+      "blocks": {
+        "photo_1": {
+          "type": "photo",
+          "settings": {}
+        },
+        "photo_2": {
+          "type": "photo",
+          "settings": {}
+        },
+        "photo_3": {
+          "type": "photo",
+          "settings": {}
+        },
+        "photo_4": {
+          "type": "photo",
+          "settings": {}
+        },
+        "photo_5": {
+          "type": "photo",
+          "settings": {}
+        },
+        "photo_6": {
+          "type": "photo",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "photo_1",
+        "photo_2",
+        "photo_3",
+        "photo_4",
+        "photo_5",
+        "photo_6"
+      ]
+    },
+    "recent": {
+      "type": "recently-viewed",
+      "settings": {
+        "kicker": "",
+        "heading": "Recently viewed",
+        "color_scheme": "scheme-2"
+      }
+    },
+    "final_cta": {
+      "type": "hero",
+      "settings": {
+        "height": "lg",
+        "content_x": "left",
+        "content_y": "bottom",
+        "overlay": 60,
+        "placeholder_art": "room",
+        "title_as_h1": false,
+        "kicker": "",
+        "heading": "Create a home you love coming home to.",
+        "text": "<p>Discover thoughtfully designed pieces made for beautiful everyday living.</p>",
+        "button_label": "Explore the collection",
+        "button_style": "link",
+        "button2_label": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "highlights",
+    "details",
+    "dimensions",
+    "craft",
+    "lifestyle",
+    "complete_look",
+    "reviews",
+    "faq",
+    "recommendations",
+    "ugc",
+    "recent",
+    "final_cta"
+  ]
+}
