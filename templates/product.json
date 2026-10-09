@@ -65,6 +65,18 @@
             "icon": "truck",
             "text": "Packed with care · Dispatches in 1–2 business days · Free returns within 30 days"
           }
+        },
+        "quantity_breaks": {
+          "type": "quantity_breaks",
+          "settings": {
+            "heading": "Stock up and save"
+          }
+        },
+        "bundle": {
+          "type": "bundle",
+          "settings": {
+            "heading": "Often bought together"
+          }
         }
       },
       "block_order": [
@@ -75,7 +87,9 @@
         "description_5",
         "variant_picker_6",
         "subscription_7",
+        "quantity_breaks",
         "buy_buttons_8",
+        "bundle",
         "shipping_note_9"
       ]
     },

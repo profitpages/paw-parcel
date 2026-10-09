@@ -210,3 +210,6 @@ These all show friendly line drawings until you upload photos:
   - the load more button works with real pagination
   - the sticky add-to-cart bar on mobile is new
 - **Section anchors:** the home "Build a bundle" button jumps to the bundle builder (`#bundles`).
+
+## Profit Pages add-ons
+Quantity breaks, bundle, reviews and cart upsells come from the store-builder kit (`scripts/theme-addons`). After regenerating templates with `gen_templates.py`, re-run `node store-builder/scripts/theme-addons/apply.cjs <this folder> <key>` so `templates/product.json` gets its quantity-breaks and bundle blocks back.
