@@ -390,7 +390,11 @@
               </ul>
 
             {%- when 'shipping_note' -%}
-              <p class="ship-note color-{{ block.settings.color_scheme }}" {{ block.shopify_attributes }}>{%- render 'icon', name: block.settings.icon, size: 18 -%}<span>{{ block.settings.text | escape }}</span></p>
+              {%- assign note_parts = block.settings.text | replace: ' · ', '|' | replace: ' • ', '|' | replace: '; ', '|' | replace: ' | ', '|' | split: '|' -%}
+              {%- if note_parts.size > 1 -%}
+                {%- capture note_class -%}ship-note color-{{ block.settings.color_scheme }}{%- endcapture -%}
+                {%- render 'note-list', block: block, parts: note_parts, class: note_class, size: 18 -%}
+              {%- elsif block.settings.text != blank -%}<p class="ship-note color-{{ block.settings.color_scheme }}" {{ block.shopify_attributes }}>{%- render 'icon', name: block.settings.icon, size: 18 -%}<span>{{ block.settings.text | escape }}</span></p>{%- endif -%}
 
             {%- when 'collapsible' -%}
               {%- render 'detail-row', block: block, product: product, compact: true -%}
@@ -918,6 +922,143 @@
           "type": "select",
           "id": "icon",
           "label": "Icon",
+          "options": [
+            {
+              "value": "shield-check",
+              "label": "Secure"
+            },
+            {
+              "value": "credit-card",
+              "label": "Payment"
+            },
+            {
+              "value": "gift",
+              "label": "Gift"
+            },
+            {
+              "value": "truck",
+              "label": "Delivery"
+            },
+            {
+              "value": "return",
+              "label": "Returns"
+            },
+            {
+              "value": "paw",
+              "label": "Paw"
+            },
+            {
+              "value": "bone",
+              "label": "Bone"
+            },
+            {
+              "value": "bowl",
+              "label": "Food bowl"
+            },
+            {
+              "value": "heart-handshake",
+              "label": "Heart in hand"
+            },
+            {
+              "value": "package-check",
+              "label": "Parcel"
+            },
+            {
+              "value": "badge-check",
+              "label": "Quality badge"
+            },
+            {
+              "value": "chat-heart",
+              "label": "Chat"
+            },
+            {
+              "value": "repeat",
+              "label": "Subscription"
+            },
+            {
+              "value": "scissors",
+              "label": "Grooming"
+            },
+            {
+              "value": "home-heart",
+              "label": "Home"
+            }
+          ],
+          "default": "shield-check"
+        },
+        {
+          "type": "select",
+          "id": "icon_2",
+          "label": "Second item icon",
+          "info": "When the text lists items separated by ·",
+          "options": [
+            {
+              "value": "shield-check",
+              "label": "Secure"
+            },
+            {
+              "value": "credit-card",
+              "label": "Payment"
+            },
+            {
+              "value": "gift",
+              "label": "Gift"
+            },
+            {
+              "value": "truck",
+              "label": "Delivery"
+            },
+            {
+              "value": "return",
+              "label": "Returns"
+            },
+            {
+              "value": "paw",
+              "label": "Paw"
+            },
+            {
+              "value": "bone",
+              "label": "Bone"
+            },
+            {
+              "value": "bowl",
+              "label": "Food bowl"
+            },
+            {
+              "value": "heart-handshake",
+              "label": "Heart in hand"
+            },
+            {
+              "value": "package-check",
+              "label": "Parcel"
+            },
+            {
+              "value": "badge-check",
+              "label": "Quality badge"
+            },
+            {
+              "value": "chat-heart",
+              "label": "Chat"
+            },
+            {
+              "value": "repeat",
+              "label": "Subscription"
+            },
+            {
+              "value": "scissors",
+              "label": "Grooming"
+            },
+            {
+              "value": "home-heart",
+              "label": "Home"
+            }
+          ],
+          "default": "return"
+        },
+        {
+          "type": "select",
+          "id": "icon_3",
+          "label": "Third item icon",
           "options": [
             {
               "value": "shield-check",

@@ -263,3 +263,8 @@ media-gallery:not(:has(.gallery__thumbs)) { grid-template-columns: minmax(0, 1fr
   .buy__row .qty { flex: 1 1 auto; }
   .buy .buy__add { flex: 1 0 100%; order: 3; }
 }
+
+/* Notes listing several items, each with its own icon (snippets/note-list.liquid). */
+.note-list { flex-wrap: wrap; align-items: center; gap: 8px 20px; list-style: none; padding-inline-start: 0; text-align: left; }
+.note-list li { display: inline-flex; align-items: center; gap: 7px; }
+.note-list li > svg, .note-list li > .icon { flex: none; }
