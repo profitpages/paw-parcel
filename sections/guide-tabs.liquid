@@ -62,52 +62,181 @@
 
 {% schema %}
 {
-  "name": "Size & fit guide",
+  "name": "t:sections.guide-tabs.name",
   "class": "section-guide-tabs",
   "max_blocks": 6,
   "settings": [
     {
-      "type": "select", "id": "layout", "label": "Layout",
-      "options": [{ "value": "side", "label": "Copy beside a photo card (home)" }, { "value": "stacked", "label": "Stacked card with a tip (product page)" }],
+      "type": "select",
+      "id": "layout",
+      "label": "t:sections.guide-tabs.settings.layout.label",
+      "options": [
+        {
+          "value": "side",
+          "label": "t:sections.guide-tabs.settings.layout.options__1.label"
+        },
+        {
+          "value": "stacked",
+          "label": "t:sections.guide-tabs.settings.layout.options__2.label"
+        }
+      ],
       "default": "side"
     },
-    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Find the fit" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "A little size guidance." },
-    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Use their usual weight and chest measurement for an easy starting point.</p>" },
-    { "type": "text", "id": "tip_label", "label": "Tip label", "default": "Fit tip" },
-    { "type": "text", "id": "anchor", "label": "Anchor name", "default": "size-guide", "info": "Lets links like #size-guide jump to this section." },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Panel / card", "default": "scheme-3" },
-    { "type": "color_scheme", "id": "section_scheme", "label": "Section background", "default": "scheme-1" },
-    { "type": "checkbox", "id": "compact", "label": "Less vertical space", "default": false }
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.guide-tabs.settings.kicker.label",
+      "default": "Find the fit"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.guide-tabs.settings.heading.label",
+      "default": "A little size guidance."
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.guide-tabs.settings.text.label",
+      "default": "<p>Use their usual weight and chest measurement for an easy starting point.</p>"
+    },
+    {
+      "type": "text",
+      "id": "tip_label",
+      "label": "t:sections.guide-tabs.settings.tip_label.label",
+      "default": "Fit tip"
+    },
+    {
+      "type": "text",
+      "id": "anchor",
+      "label": "t:sections.guide-tabs.settings.anchor.label",
+      "default": "size-guide",
+      "info": "t:sections.guide-tabs.settings.anchor.info"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.guide-tabs.settings.color_scheme.label",
+      "default": "scheme-3"
+    },
+    {
+      "type": "color_scheme",
+      "id": "section_scheme",
+      "label": "t:sections.guide-tabs.settings.section_scheme.label",
+      "default": "scheme-1"
+    },
+    {
+      "type": "checkbox",
+      "id": "compact",
+      "label": "t:sections.guide-tabs.settings.compact.label",
+      "default": false
+    }
   ],
   "blocks": [
     {
-      "type": "size", "name": "Size",
+      "type": "size",
+      "name": "t:sections.guide-tabs.blocks.size.name",
       "settings": [
-        { "type": "text", "id": "label", "label": "Tab label", "default": "Small" },
-        { "type": "text", "id": "title", "label": "Title / measurement", "default": "Small · under 10 kg" },
-        { "type": "textarea", "id": "text", "label": "Text", "default": "Ideal for Chihuahuas, toy breeds, puppies, and petite companions." },
-        { "type": "textarea", "id": "tip", "label": "Tip" },
-        { "type": "image_picker", "id": "image", "label": "Photo (side layout)" }
+        {
+          "type": "text",
+          "id": "label",
+          "label": "t:sections.guide-tabs.blocks.size.settings.label.label",
+          "default": "Small"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "t:sections.guide-tabs.blocks.size.settings.title.label",
+          "default": "Small · under 10 kg"
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "t:sections.guide-tabs.blocks.size.settings.text.label",
+          "default": "Ideal for Chihuahuas, toy breeds, puppies, and petite companions."
+        },
+        {
+          "type": "textarea",
+          "id": "tip",
+          "label": "t:sections.guide-tabs.blocks.size.settings.tip.label"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "t:sections.guide-tabs.blocks.size.settings.image.label"
+        }
       ]
     }
   ],
   "presets": [
     {
-      "name": "Size & fit guide",
+      "name": "t:sections.guide-tabs.presets.presets__1.name",
       "blocks": [
-        { "type": "size", "settings": { "label": "Small", "title": "Small · under 10 kg", "text": "Ideal for Chihuahuas, toy breeds, puppies, and petite companions." } },
-        { "type": "size", "settings": { "label": "Medium", "title": "Medium · 10–25 kg", "text": "A comfortable fit for Beagles, Spaniels, Corgis, and similar builds." } },
-        { "type": "size", "settings": { "label": "Large", "title": "Large · 25 kg +", "text": "Designed for Labs, Shepherds, larger mixed breeds, and gentle giants." } }
+        {
+          "type": "size",
+          "settings": {
+            "label": "Small",
+            "title": "Small · under 10 kg",
+            "text": "Ideal for Chihuahuas, toy breeds, puppies, and petite companions."
+          }
+        },
+        {
+          "type": "size",
+          "settings": {
+            "label": "Medium",
+            "title": "Medium · 10–25 kg",
+            "text": "A comfortable fit for Beagles, Spaniels, Corgis, and similar builds."
+          }
+        },
+        {
+          "type": "size",
+          "settings": {
+            "label": "Large",
+            "title": "Large · 25 kg +",
+            "text": "Designed for Labs, Shepherds, larger mixed breeds, and gentle giants."
+          }
+        }
       ]
     },
     {
-      "name": "Fit guide — product",
-      "settings": { "layout": "stacked", "kicker": "Find their curl-up size", "heading": "The right fit for every kind of curl", "text": "", "anchor": "fit-guide", "color_scheme": "scheme-1", "section_scheme": "scheme-1" },
+      "name": "t:sections.guide-tabs.presets.presets__2.name",
+      "settings": {
+        "layout": "stacked",
+        "kicker": "Find their curl-up size",
+        "heading": "The right fit for every kind of curl",
+        "text": "",
+        "anchor": "fit-guide",
+        "color_scheme": "scheme-1",
+        "section_scheme": "scheme-1"
+      },
       "blocks": [
-        { "type": "size", "settings": { "label": "Small", "title": "Up to 45 cm", "text": "Best for Chihuahuas, toy poodles, and curled-up cats.", "tip": "Measure from nose to tail while your pet is resting, then allow a little room for their favourite blanket." } },
-        { "type": "size", "settings": { "label": "Medium", "title": "Up to 65 cm", "text": "Best for Beagles, Spaniels, Corgis and cats who like to stretch.", "tip": "If your pet sleeps stretched out, size up for extra room." } },
-        { "type": "size", "settings": { "label": "Large", "title": "Up to 90 cm", "text": "Best for Labradors, Shepherds and larger mixed breeds.", "tip": "For senior pets, a raised rim makes getting in and out easier." } }
+        {
+          "type": "size",
+          "settings": {
+            "label": "Small",
+            "title": "Up to 45 cm",
+            "text": "Best for Chihuahuas, toy poodles, and curled-up cats.",
+            "tip": "Measure from nose to tail while your pet is resting, then allow a little room for their favourite blanket."
+          }
+        },
+        {
+          "type": "size",
+          "settings": {
+            "label": "Medium",
+            "title": "Up to 65 cm",
+            "text": "Best for Beagles, Spaniels, Corgis and cats who like to stretch.",
+            "tip": "If your pet sleeps stretched out, size up for extra room."
+          }
+        },
+        {
+          "type": "size",
+          "settings": {
+            "label": "Large",
+            "title": "Up to 90 cm",
+            "text": "Best for Labradors, Shepherds and larger mixed breeds.",
+            "tip": "For senior pets, a raised rim makes getting in and out easier."
+          }
+        }
       ]
     }
   ]

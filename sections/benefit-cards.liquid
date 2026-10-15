@@ -24,32 +24,32 @@
 
 {% schema %}
 {
-  "name": "Benefit cards",
+  "name": "t:sections.benefit-cards.name",
   "class": "section-benefit-cards",
   "max_blocks": 4,
   "settings": [
     {
       "type": "text",
       "id": "kicker",
-      "label": "Eyebrow"
+      "label": "t:sections.benefit-cards.settings.kicker.label"
     },
     {
       "type": "text",
       "id": "heading",
-      "label": "Heading"
+      "label": "t:sections.benefit-cards.settings.heading.label"
     },
     {
       "type": "select",
       "id": "heading_align",
-      "label": "Heading alignment",
+      "label": "t:sections.benefit-cards.settings.heading_align.label",
       "options": [
         {
           "value": "left",
-          "label": "Left"
+          "label": "t:sections.benefit-cards.settings.heading_align.options__1.label"
         },
         {
           "value": "center",
-          "label": "Center"
+          "label": "t:sections.benefit-cards.settings.heading_align.options__2.label"
         }
       ],
       "default": "left"
@@ -57,15 +57,15 @@
     {
       "type": "select",
       "id": "style",
-      "label": "Style",
+      "label": "t:sections.benefit-cards.settings.style.label",
       "options": [
         {
           "value": "cards",
-          "label": "Tinted cards"
+          "label": "t:sections.benefit-cards.settings.style.options__1.label"
         },
         {
           "value": "band",
-          "label": "Centred icons (product page band)"
+          "label": "t:sections.benefit-cards.settings.style.options__2.label"
         }
       ],
       "default": "cards"
@@ -73,89 +73,89 @@
     {
       "type": "checkbox",
       "id": "compact",
-      "label": "Less vertical space",
+      "label": "t:sections.benefit-cards.settings.compact.label",
       "default": true
     },
     {
       "type": "color_scheme",
       "id": "color_scheme",
-      "label": "Color scheme",
+      "label": "t:sections.benefit-cards.settings.color_scheme.label",
       "default": "scheme-1"
     }
   ],
   "blocks": [
     {
       "type": "benefit",
-      "name": "Benefit",
+      "name": "t:sections.benefit-cards.blocks.benefit.name",
       "settings": [
         {
           "type": "select",
           "id": "icon",
-          "label": "Icon",
+          "label": "t:sections.benefit-cards.blocks.benefit.settings.icon.label",
           "options": [
             {
               "value": "heart-handshake",
-              "label": "Heart in hand"
+              "label": "t:sections.benefit-cards.blocks.benefit.settings.icon.options__1.label"
             },
             {
               "value": "leaf",
-              "label": "Leaf"
+              "label": "t:sections.benefit-cards.blocks.benefit.settings.icon.options__2.label"
             },
             {
               "value": "package-check",
-              "label": "Parcel"
+              "label": "t:sections.benefit-cards.blocks.benefit.settings.icon.options__3.label"
             },
             {
               "value": "badge-check",
-              "label": "Quality badge"
+              "label": "t:sections.benefit-cards.blocks.benefit.settings.icon.options__4.label"
             },
             {
               "value": "truck",
-              "label": "Delivery"
+              "label": "t:sections.benefit-cards.blocks.benefit.settings.icon.options__5.label"
             },
             {
               "value": "return",
-              "label": "Returns"
+              "label": "t:sections.benefit-cards.blocks.benefit.settings.icon.options__6.label"
             },
             {
               "value": "chat-heart",
-              "label": "Chat"
+              "label": "t:sections.benefit-cards.blocks.benefit.settings.icon.options__7.label"
             },
             {
               "value": "paw",
-              "label": "Paw"
+              "label": "t:sections.benefit-cards.blocks.benefit.settings.icon.options__8.label"
             },
             {
               "value": "bone",
-              "label": "Bone"
+              "label": "t:sections.benefit-cards.blocks.benefit.settings.icon.options__9.label"
             },
             {
               "value": "bowl",
-              "label": "Food bowl"
+              "label": "t:sections.benefit-cards.blocks.benefit.settings.icon.options__10.label"
             },
             {
               "value": "repeat",
-              "label": "Subscription"
+              "label": "t:sections.benefit-cards.blocks.benefit.settings.icon.options__11.label"
             },
             {
               "value": "shield-check",
-              "label": "Shield"
+              "label": "t:sections.benefit-cards.blocks.benefit.settings.icon.options__12.label"
             },
             {
               "value": "gift",
-              "label": "Gift"
+              "label": "t:sections.benefit-cards.blocks.benefit.settings.icon.options__13.label"
             },
             {
               "value": "star",
-              "label": "Star"
+              "label": "t:sections.benefit-cards.blocks.benefit.settings.icon.options__14.label"
             },
             {
               "value": "scissors",
-              "label": "Grooming"
+              "label": "t:sections.benefit-cards.blocks.benefit.settings.icon.options__15.label"
             },
             {
               "value": "home-heart",
-              "label": "Home"
+              "label": "t:sections.benefit-cards.blocks.benefit.settings.icon.options__16.label"
             }
           ],
           "default": "heart-handshake"
@@ -163,19 +163,19 @@
         {
           "type": "text",
           "id": "title",
-          "label": "Title",
+          "label": "t:sections.benefit-cards.blocks.benefit.settings.title.label",
           "default": "Made with heart"
         },
         {
           "type": "text",
           "id": "text",
-          "label": "Text",
+          "label": "t:sections.benefit-cards.blocks.benefit.settings.text.label",
           "default": "Considered finds from pet-first makers."
         },
         {
           "type": "color",
           "id": "tint",
-          "label": "Card tint",
+          "label": "t:sections.benefit-cards.blocks.benefit.settings.tint.label",
           "default": "#f7e6b5"
         }
       ]
@@ -183,7 +183,7 @@
   ],
   "presets": [
     {
-      "name": "Benefit cards",
+      "name": "t:sections.benefit-cards.presets.presets__1.name",
       "blocks": [
         {
           "type": "benefit",
@@ -215,7 +215,7 @@
       ]
     },
     {
-      "name": "Benefit band",
+      "name": "t:sections.benefit-cards.presets.presets__2.name",
       "settings": {
         "style": "band",
         "color_scheme": "scheme-8"

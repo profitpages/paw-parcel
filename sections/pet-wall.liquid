@@ -34,38 +34,112 @@
 
 {% schema %}
 {
-  "name": "Meet the pack",
+  "name": "t:sections.pet-wall.name",
   "class": "section-pet-wall",
   "max_blocks": 12,
   "settings": [
-    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "#PawAndParcel" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "Meet the pack." },
-    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Tag us in your parcel-day photos for a chance to be featured.</p>" },
     {
-      "type": "select", "id": "heading_align", "label": "Heading alignment",
-      "options": [{ "value": "left", "label": "Left" }, { "value": "center", "label": "Center" }],
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.pet-wall.settings.kicker.label",
+      "default": "#PawAndParcel"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.pet-wall.settings.heading.label",
+      "default": "Meet the pack."
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.pet-wall.settings.text.label",
+      "default": "<p>Tag us in your parcel-day photos for a chance to be featured.</p>"
+    },
+    {
+      "type": "select",
+      "id": "heading_align",
+      "label": "t:sections.pet-wall.settings.heading_align.label",
+      "options": [
+        {
+          "value": "left",
+          "label": "t:sections.pet-wall.settings.heading_align.options__1.label"
+        },
+        {
+          "value": "center",
+          "label": "t:sections.pet-wall.settings.heading_align.options__2.label"
+        }
+      ],
       "default": "center"
     },
-    { "type": "text", "id": "link_label", "label": "Link label" },
-    { "type": "url", "id": "link", "label": "Link" },
-    { "type": "paragraph", "content": "Only use photos customers have shared with permission." },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-2" }
+    {
+      "type": "text",
+      "id": "link_label",
+      "label": "t:sections.pet-wall.settings.link_label.label"
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": "t:sections.pet-wall.settings.link.label"
+    },
+    {
+      "type": "paragraph",
+      "content": "t:sections.pet-wall.settings.paragraph__7.content"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.pet-wall.settings.color_scheme.label",
+      "default": "scheme-2"
+    }
   ],
   "blocks": [
     {
-      "type": "pet", "name": "Pet",
+      "type": "pet",
+      "name": "t:sections.pet-wall.blocks.pet.name",
       "settings": [
-        { "type": "image_picker", "id": "image", "label": "Photo" },
-        { "type": "text", "id": "name", "label": "Pet's name", "default": "Pet's name" },
-        { "type": "text", "id": "detail", "label": "Detail", "default": "Breed · age" },
-        { "type": "product", "id": "product", "label": "Product they love" }
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "t:sections.pet-wall.blocks.pet.settings.image.label"
+        },
+        {
+          "type": "text",
+          "id": "name",
+          "label": "t:sections.pet-wall.blocks.pet.settings.name.label",
+          "default": "Pet's name"
+        },
+        {
+          "type": "text",
+          "id": "detail",
+          "label": "t:sections.pet-wall.blocks.pet.settings.detail.label",
+          "default": "Breed · age"
+        },
+        {
+          "type": "product",
+          "id": "product",
+          "label": "t:sections.pet-wall.blocks.pet.settings.product.label"
+        }
       ]
     }
   ],
   "presets": [
     {
-      "name": "Meet the pack",
-      "blocks": [{ "type": "pet" }, { "type": "pet" }, { "type": "pet" }, { "type": "pet" }]
+      "name": "t:sections.pet-wall.presets.presets__1.name",
+      "blocks": [
+        {
+          "type": "pet"
+        },
+        {
+          "type": "pet"
+        },
+        {
+          "type": "pet"
+        },
+        {
+          "type": "pet"
+        }
+      ]
     }
   ]
 }

@@ -32,66 +32,212 @@
 
 {% schema %}
 {
-  "name": "Split panel",
+  "name": "t:sections.split-panel.name",
   "class": "section-split-panel",
   "max_blocks": 6,
   "settings": [
-    { "type": "image_picker", "id": "image", "label": "Image" },
     {
-      "type": "select", "id": "art", "label": "Placeholder drawing",
-      "options": [{ "value": "dog", "label": "Dog" }, { "value": "cat", "label": "Cat" }, { "value": "bed", "label": "Pet bed" }, { "value": "bowl", "label": "Food bowl" }, { "value": "scene", "label": "Dog and cat" }, { "value": "jar", "label": "Treat jar" }],
+      "type": "image_picker",
+      "id": "image",
+      "label": "t:sections.split-panel.settings.image.label"
+    },
+    {
+      "type": "select",
+      "id": "art",
+      "label": "t:sections.split-panel.settings.art.label",
+      "options": [
+        {
+          "value": "dog",
+          "label": "t:sections.split-panel.settings.art.options__1.label"
+        },
+        {
+          "value": "cat",
+          "label": "t:sections.split-panel.settings.art.options__2.label"
+        },
+        {
+          "value": "bed",
+          "label": "t:sections.split-panel.settings.art.options__3.label"
+        },
+        {
+          "value": "bowl",
+          "label": "t:sections.split-panel.settings.art.options__4.label"
+        },
+        {
+          "value": "scene",
+          "label": "t:sections.split-panel.settings.art.options__5.label"
+        },
+        {
+          "value": "jar",
+          "label": "t:sections.split-panel.settings.art.options__6.label"
+        }
+      ],
       "default": "bowl"
     },
     {
-      "type": "select", "id": "image_side", "label": "Image position",
-      "options": [{ "value": "left", "label": "Left" }, { "value": "right", "label": "Right" }],
+      "type": "select",
+      "id": "image_side",
+      "label": "t:sections.split-panel.settings.image_side.label",
+      "options": [
+        {
+          "value": "left",
+          "label": "t:sections.split-panel.settings.image_side.options__1.label"
+        },
+        {
+          "value": "right",
+          "label": "t:sections.split-panel.settings.image_side.options__2.label"
+        }
+      ],
       "default": "left"
     },
-    { "type": "range", "id": "min_height", "label": "Minimum height", "min": 260, "max": 640, "step": 20, "unit": "px", "default": 400 },
-    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Never run low" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "Your regular delivery, made delightful." },
-    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Set up your pet's staples once, then enjoy a gentler rhythm at your door.</p>" },
-    { "type": "text", "id": "button_label", "label": "Button label", "default": "Explore subscriptions" },
-    { "type": "url", "id": "button_link", "label": "Button link" },
     {
-      "type": "select", "id": "button_style", "label": "Button style",
-      "options": [{ "value": "solid", "label": "Solid" }, { "value": "accent", "label": "Coral" }, { "value": "outline", "label": "Outline" }],
+      "type": "range",
+      "id": "min_height",
+      "label": "t:sections.split-panel.settings.min_height.label",
+      "min": 260,
+      "max": 640,
+      "step": 20,
+      "unit": "px",
+      "default": 400
+    },
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.split-panel.settings.kicker.label",
+      "default": "Never run low"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.split-panel.settings.heading.label",
+      "default": "Your regular delivery, made delightful."
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.split-panel.settings.text.label",
+      "default": "<p>Set up your pet's staples once, then enjoy a gentler rhythm at your door.</p>"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "t:sections.split-panel.settings.button_label.label",
+      "default": "Explore subscriptions"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "t:sections.split-panel.settings.button_link.label"
+    },
+    {
+      "type": "select",
+      "id": "button_style",
+      "label": "t:sections.split-panel.settings.button_style.label",
+      "options": [
+        {
+          "value": "solid",
+          "label": "t:sections.split-panel.settings.button_style.options__1.label"
+        },
+        {
+          "value": "accent",
+          "label": "t:sections.split-panel.settings.button_style.options__2.label"
+        },
+        {
+          "value": "outline",
+          "label": "t:sections.split-panel.settings.button_style.options__3.label"
+        }
+      ],
       "default": "solid"
     },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Panel", "default": "scheme-7" },
-    { "type": "color_scheme", "id": "section_scheme", "label": "Section background", "default": "scheme-1" },
-    { "type": "checkbox", "id": "depth", "label": "2.5D slab under the panel", "default": true },
-    { "type": "checkbox", "id": "compact", "label": "Less vertical space", "default": false }
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.split-panel.settings.color_scheme.label",
+      "default": "scheme-7"
+    },
+    {
+      "type": "color_scheme",
+      "id": "section_scheme",
+      "label": "t:sections.split-panel.settings.section_scheme.label",
+      "default": "scheme-1"
+    },
+    {
+      "type": "checkbox",
+      "id": "depth",
+      "label": "t:sections.split-panel.settings.depth.label",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "compact",
+      "label": "t:sections.split-panel.settings.compact.label",
+      "default": false
+    }
   ],
   "blocks": [
     {
-      "type": "point", "name": "Point",
-      "settings": [{ "type": "text", "id": "text", "label": "Text", "default": "Save on every recurring parcel" }]
+      "type": "point",
+      "name": "t:sections.split-panel.blocks.point.name",
+      "settings": [
+        {
+          "type": "text",
+          "id": "text",
+          "label": "t:sections.split-panel.blocks.point.settings.text.label",
+          "default": "Save on every recurring parcel"
+        }
+      ]
     }
   ],
   "presets": [
     {
-      "name": "Split panel — subscription",
+      "name": "t:sections.split-panel.presets.presets__1.name",
       "blocks": [
-        { "type": "point", "settings": { "text": "Save 10% on every recurring parcel" } },
-        { "type": "point", "settings": { "text": "Pause, skip, or adjust whenever you need" } },
-        { "type": "point", "settings": { "text": "A surprise treat in every third delivery" } }
+        {
+          "type": "point",
+          "settings": {
+            "text": "Save 10% on every recurring parcel"
+          }
+        },
+        {
+          "type": "point",
+          "settings": {
+            "text": "Pause, skip, or adjust whenever you need"
+          }
+        },
+        {
+          "type": "point",
+          "settings": {
+            "text": "A surprise treat in every third delivery"
+          }
+        }
       ]
     },
     {
-      "name": "Split panel — feature",
+      "name": "t:sections.split-panel.presets.presets__2.name",
       "settings": {
-        "image_side": "right", "art": "bed", "kicker": "The cosy edit", "heading": "Better rest starts here.",
+        "image_side": "right",
+        "art": "bed",
+        "kicker": "The cosy edit",
+        "heading": "Better rest starts here.",
         "text": "<p>Plush beds, calming comforts, and little rituals designed for the softest landings.</p>",
-        "button_label": "Explore cosy comforts", "color_scheme": "scheme-8", "depth": false, "compact": true
+        "button_label": "Explore cosy comforts",
+        "color_scheme": "scheme-8",
+        "depth": false,
+        "compact": true
       }
     },
     {
-      "name": "Split panel — dark banner",
+      "name": "t:sections.split-panel.presets.presets__3.name",
       "settings": {
-        "image_side": "right", "art": "scene", "kicker": "Bundle & save", "heading": "Build their happiest routine.",
+        "image_side": "right",
+        "art": "scene",
+        "kicker": "Bundle & save",
+        "heading": "Build their happiest routine.",
         "text": "<p>Pick any three everyday favourites and enjoy 15% off your parcel. More joy, less decision fatigue.</p>",
-        "button_label": "Create a bundle", "button_style": "accent", "color_scheme": "scheme-6", "depth": false, "compact": true
+        "button_label": "Create a bundle",
+        "button_style": "accent",
+        "color_scheme": "scheme-6",
+        "depth": false,
+        "compact": true
       }
     }
   ]

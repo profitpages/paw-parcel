@@ -32,23 +32,90 @@
 
 {% schema %}
 {
-  "name": "Discount ticket",
+  "name": "t:sections.code-ticket.name",
   "class": "section-code-ticket",
   "settings": [
     {
-      "type": "select", "id": "icon", "label": "Icon",
-      "options": [{ "value": "gift", "label": "Gift" }, { "value": "tag", "label": "Tag" }, { "value": "paw", "label": "Paw" }, { "value": "bone", "label": "Bone" }, { "value": "cake", "label": "Cake" }],
+      "type": "select",
+      "id": "icon",
+      "label": "t:sections.code-ticket.settings.icon.label",
+      "options": [
+        {
+          "value": "gift",
+          "label": "t:sections.code-ticket.settings.icon.options__1.label"
+        },
+        {
+          "value": "tag",
+          "label": "t:sections.code-ticket.settings.icon.options__2.label"
+        },
+        {
+          "value": "paw",
+          "label": "t:sections.code-ticket.settings.icon.options__3.label"
+        },
+        {
+          "value": "bone",
+          "label": "t:sections.code-ticket.settings.icon.options__4.label"
+        },
+        {
+          "value": "cake",
+          "label": "t:sections.code-ticket.settings.icon.options__5.label"
+        }
+      ],
       "default": "gift"
     },
-    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Welcome to the pack" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "A little treat for your first parcel." },
-    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Use this code at checkout.</p>" },
-    { "type": "text", "id": "code", "label": "Discount code", "info": "Create this code in Shopify › Discounts. The section is hidden while blank." },
-    { "type": "text", "id": "button_label", "label": "Button label", "default": "Copy code" },
-    { "type": "text", "id": "small_print", "label": "Small print", "default": "One use per customer." },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Ticket", "default": "scheme-1" },
-    { "type": "color_scheme", "id": "section_scheme", "label": "Section background", "default": "scheme-2" }
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.code-ticket.settings.kicker.label",
+      "default": "Welcome to the pack"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.code-ticket.settings.heading.label",
+      "default": "A little treat for your first parcel."
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.code-ticket.settings.text.label",
+      "default": "<p>Use this code at checkout.</p>"
+    },
+    {
+      "type": "text",
+      "id": "code",
+      "label": "t:sections.code-ticket.settings.code.label",
+      "info": "t:sections.code-ticket.settings.code.info"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "t:sections.code-ticket.settings.button_label.label",
+      "default": "Copy code"
+    },
+    {
+      "type": "text",
+      "id": "small_print",
+      "label": "t:sections.code-ticket.settings.small_print.label",
+      "default": "One use per customer."
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.code-ticket.settings.color_scheme.label",
+      "default": "scheme-1"
+    },
+    {
+      "type": "color_scheme",
+      "id": "section_scheme",
+      "label": "t:sections.code-ticket.settings.section_scheme.label",
+      "default": "scheme-2"
+    }
   ],
-  "presets": [{ "name": "Discount ticket" }]
+  "presets": [
+    {
+      "name": "t:sections.code-ticket.presets.presets__1.name"
+    }
+  ]
 }
 {% endschema %}

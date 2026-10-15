@@ -34,54 +34,205 @@
 
 {% schema %}
 {
-  "name": "Shop by need",
+  "name": "t:sections.need-tiles.name",
   "class": "section-need-tiles",
   "max_blocks": 8,
   "settings": [
-    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Little helpers" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "Shop by need" },
-    { "type": "richtext", "id": "text", "label": "Text" },
     {
-      "type": "select", "id": "heading_align", "label": "Heading alignment",
-      "options": [{ "value": "left", "label": "Left" }, { "value": "center", "label": "Center" }],
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.need-tiles.settings.kicker.label",
+      "default": "Little helpers"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.need-tiles.settings.heading.label",
+      "default": "Shop by need"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.need-tiles.settings.text.label"
+    },
+    {
+      "type": "select",
+      "id": "heading_align",
+      "label": "t:sections.need-tiles.settings.heading_align.label",
+      "options": [
+        {
+          "value": "left",
+          "label": "t:sections.need-tiles.settings.heading_align.options__1.label"
+        },
+        {
+          "value": "center",
+          "label": "t:sections.need-tiles.settings.heading_align.options__2.label"
+        }
+      ],
       "default": "center"
     },
-    { "type": "checkbox", "id": "compact", "label": "Less vertical space", "default": false },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+    {
+      "type": "checkbox",
+      "id": "compact",
+      "label": "t:sections.need-tiles.settings.compact.label",
+      "default": false
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.need-tiles.settings.color_scheme.label",
+      "default": "scheme-1"
+    }
   ],
   "blocks": [
     {
-      "type": "need", "name": "Need",
+      "type": "need",
+      "name": "t:sections.need-tiles.blocks.need.name",
       "settings": [
         {
-          "type": "select", "id": "icon", "label": "Icon",
+          "type": "select",
+          "id": "icon",
+          "label": "t:sections.need-tiles.blocks.need.settings.icon.label",
           "options": [
-            { "value": "heart", "label": "Calm (heart)" }, { "value": "tooth", "label": "Dental" }, { "value": "sparkle", "label": "Skin & coat" },
-            { "value": "joint", "label": "Joints" }, { "value": "leaf", "label": "Digestion" }, { "value": "paw", "label": "Puppy & kitten" },
-            { "value": "moon", "label": "Sleep" }, { "value": "bone", "label": "Treats" }, { "value": "bowl", "label": "Food" },
-            { "value": "scissors", "label": "Grooming" }, { "value": "scale", "label": "Weight" }, { "value": "shield-check", "label": "Immunity" }
+            {
+              "value": "heart",
+              "label": "t:sections.need-tiles.blocks.need.settings.icon.options__1.label"
+            },
+            {
+              "value": "tooth",
+              "label": "t:sections.need-tiles.blocks.need.settings.icon.options__2.label"
+            },
+            {
+              "value": "sparkle",
+              "label": "t:sections.need-tiles.blocks.need.settings.icon.options__3.label"
+            },
+            {
+              "value": "joint",
+              "label": "t:sections.need-tiles.blocks.need.settings.icon.options__4.label"
+            },
+            {
+              "value": "leaf",
+              "label": "t:sections.need-tiles.blocks.need.settings.icon.options__5.label"
+            },
+            {
+              "value": "paw",
+              "label": "t:sections.need-tiles.blocks.need.settings.icon.options__6.label"
+            },
+            {
+              "value": "moon",
+              "label": "t:sections.need-tiles.blocks.need.settings.icon.options__7.label"
+            },
+            {
+              "value": "bone",
+              "label": "t:sections.need-tiles.blocks.need.settings.icon.options__8.label"
+            },
+            {
+              "value": "bowl",
+              "label": "t:sections.need-tiles.blocks.need.settings.icon.options__9.label"
+            },
+            {
+              "value": "scissors",
+              "label": "t:sections.need-tiles.blocks.need.settings.icon.options__10.label"
+            },
+            {
+              "value": "scale",
+              "label": "t:sections.need-tiles.blocks.need.settings.icon.options__11.label"
+            },
+            {
+              "value": "shield-check",
+              "label": "t:sections.need-tiles.blocks.need.settings.icon.options__12.label"
+            }
           ],
           "default": "heart"
         },
-        { "type": "image_picker", "id": "image", "label": "Or an image", "info": "Shown instead of the icon." },
-        { "type": "text", "id": "title", "label": "Title", "default": "Calm & comfort" },
-        { "type": "text", "id": "text", "label": "Short line" },
-        { "type": "collection", "id": "collection", "label": "Collection" },
-        { "type": "url", "id": "link", "label": "Or a custom link" },
-        { "type": "color", "id": "tint", "label": "Tint", "default": "#f6d4bf" }
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "t:sections.need-tiles.blocks.need.settings.image.label",
+          "info": "t:sections.need-tiles.blocks.need.settings.image.info"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "t:sections.need-tiles.blocks.need.settings.title.label",
+          "default": "Calm & comfort"
+        },
+        {
+          "type": "text",
+          "id": "text",
+          "label": "t:sections.need-tiles.blocks.need.settings.text.label"
+        },
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "t:sections.need-tiles.blocks.need.settings.collection.label"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "t:sections.need-tiles.blocks.need.settings.link.label"
+        },
+        {
+          "type": "color",
+          "id": "tint",
+          "label": "t:sections.need-tiles.blocks.need.settings.tint.label",
+          "default": "#f6d4bf"
+        }
       ]
     }
   ],
   "presets": [
     {
-      "name": "Shop by need",
+      "name": "t:sections.need-tiles.presets.presets__1.name",
       "blocks": [
-        { "type": "need", "settings": { "icon": "heart", "title": "Calm & comfort", "tint": "#f6d4bf" } },
-        { "type": "need", "settings": { "icon": "tooth", "title": "Dental care", "tint": "#d7e9ec" } },
-        { "type": "need", "settings": { "icon": "sparkle", "title": "Skin & coat", "tint": "#f7e6b5" } },
-        { "type": "need", "settings": { "icon": "joint", "title": "Hips & joints", "tint": "#dce9ca" } },
-        { "type": "need", "settings": { "icon": "leaf", "title": "Happy tummies", "tint": "#f6d4bf" } },
-        { "type": "need", "settings": { "icon": "paw", "title": "Puppy & kitten", "tint": "#d7e9ec" } }
+        {
+          "type": "need",
+          "settings": {
+            "icon": "heart",
+            "title": "Calm & comfort",
+            "tint": "#f6d4bf"
+          }
+        },
+        {
+          "type": "need",
+          "settings": {
+            "icon": "tooth",
+            "title": "Dental care",
+            "tint": "#d7e9ec"
+          }
+        },
+        {
+          "type": "need",
+          "settings": {
+            "icon": "sparkle",
+            "title": "Skin & coat",
+            "tint": "#f7e6b5"
+          }
+        },
+        {
+          "type": "need",
+          "settings": {
+            "icon": "joint",
+            "title": "Hips & joints",
+            "tint": "#dce9ca"
+          }
+        },
+        {
+          "type": "need",
+          "settings": {
+            "icon": "leaf",
+            "title": "Happy tummies",
+            "tint": "#f6d4bf"
+          }
+        },
+        {
+          "type": "need",
+          "settings": {
+            "icon": "paw",
+            "title": "Puppy & kitten",
+            "tint": "#d7e9ec"
+          }
+        }
       ]
     }
   ]

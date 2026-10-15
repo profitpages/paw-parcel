@@ -65,65 +65,228 @@
 
 {% schema %}
 {
-  "name": "Pet hero",
+  "name": "t:sections.pet-hero.name",
   "class": "section-pet-hero",
   "settings": [
     {
-      "type": "select", "id": "source", "label": "Content",
-      "options": [{ "value": "custom", "label": "Text below" }, { "value": "collection", "label": "Current collection (title, description, image)" }],
+      "type": "select",
+      "id": "source",
+      "label": "t:sections.pet-hero.settings.source.label",
+      "options": [
+        {
+          "value": "custom",
+          "label": "t:sections.pet-hero.settings.source.options__1.label"
+        },
+        {
+          "value": "collection",
+          "label": "t:sections.pet-hero.settings.source.options__2.label"
+        }
+      ],
       "default": "custom"
     },
-    { "type": "checkbox", "id": "show_breadcrumb", "label": "Show breadcrumb", "default": false },
-    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Thoughtful essentials for every tail" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "Good things for very good pets." },
     {
-      "type": "select", "id": "heading_tag", "label": "Heading level",
-      "options": [{ "value": "h1", "label": "H1 (main page title)" }, { "value": "h2", "label": "H2" }],
+      "type": "checkbox",
+      "id": "show_breadcrumb",
+      "label": "t:sections.pet-hero.settings.show_breadcrumb.label",
+      "default": false
+    },
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.pet-hero.settings.kicker.label",
+      "default": "Thoughtful essentials for every tail"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.pet-hero.settings.heading.label",
+      "default": "Good things for very good pets."
+    },
+    {
+      "type": "select",
+      "id": "heading_tag",
+      "label": "t:sections.pet-hero.settings.heading_tag.label",
+      "options": [
+        {
+          "value": "h1",
+          "label": "t:sections.pet-hero.settings.heading_tag.options__1.label"
+        },
+        {
+          "value": "h2",
+          "label": "t:sections.pet-hero.settings.heading_tag.options__2.label"
+        }
+      ],
       "default": "h1"
     },
-    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Premium food, playful finds, and everyday care delivered with a little more heart.</p>" },
-    { "type": "text", "id": "button_label", "label": "Button label", "default": "Shop the collection" },
-    { "type": "url", "id": "button_link", "label": "Button link" },
     {
-      "type": "select", "id": "button_style", "label": "Button style",
-      "options": [{ "value": "accent", "label": "Coral" }, { "value": "solid", "label": "Solid" }],
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.pet-hero.settings.text.label",
+      "default": "<p>Premium food, playful finds, and everyday care delivered with a little more heart.</p>"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "t:sections.pet-hero.settings.button_label.label",
+      "default": "Shop the collection"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "t:sections.pet-hero.settings.button_link.label"
+    },
+    {
+      "type": "select",
+      "id": "button_style",
+      "label": "t:sections.pet-hero.settings.button_style.label",
+      "options": [
+        {
+          "value": "accent",
+          "label": "t:sections.pet-hero.settings.button_style.options__1.label"
+        },
+        {
+          "value": "solid",
+          "label": "t:sections.pet-hero.settings.button_style.options__2.label"
+        }
+      ],
       "default": "accent"
     },
-    { "type": "text", "id": "button2_label", "label": "Second button label", "default": "Build a bundle" },
-    { "type": "url", "id": "button2_link", "label": "Second button link" },
-    { "type": "header", "content": "Photos" },
     {
-      "type": "select", "id": "photo_style", "label": "Photo style",
-      "options": [{ "value": "tilted", "label": "Tilted cards (home)" }, { "value": "arch", "label": "Arch + framed card (collection)" }],
+      "type": "text",
+      "id": "button2_label",
+      "label": "t:sections.pet-hero.settings.button2_label.label",
+      "default": "Build a bundle"
+    },
+    {
+      "type": "url",
+      "id": "button2_link",
+      "label": "t:sections.pet-hero.settings.button2_link.label"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.pet-hero.settings.header__12.content"
+    },
+    {
+      "type": "select",
+      "id": "photo_style",
+      "label": "t:sections.pet-hero.settings.photo_style.label",
+      "options": [
+        {
+          "value": "tilted",
+          "label": "t:sections.pet-hero.settings.photo_style.options__1.label"
+        },
+        {
+          "value": "arch",
+          "label": "t:sections.pet-hero.settings.photo_style.options__2.label"
+        }
+      ],
       "default": "tilted"
     },
-    { "type": "image_picker", "id": "image_1", "label": "Large photo" },
     {
-      "type": "select", "id": "art_1", "label": "Large photo placeholder",
-      "options": [{ "value": "dog", "label": "Dog" }, { "value": "cat", "label": "Cat" }, { "value": "scene", "label": "Dog and cat" }, { "value": "bed", "label": "Pet bed" }],
+      "type": "image_picker",
+      "id": "image_1",
+      "label": "t:sections.pet-hero.settings.image_1.label"
+    },
+    {
+      "type": "select",
+      "id": "art_1",
+      "label": "t:sections.pet-hero.settings.art_1.label",
+      "options": [
+        {
+          "value": "dog",
+          "label": "t:sections.pet-hero.settings.art_1.options__1.label"
+        },
+        {
+          "value": "cat",
+          "label": "t:sections.pet-hero.settings.art_1.options__2.label"
+        },
+        {
+          "value": "scene",
+          "label": "t:sections.pet-hero.settings.art_1.options__3.label"
+        },
+        {
+          "value": "bed",
+          "label": "t:sections.pet-hero.settings.art_1.options__4.label"
+        }
+      ],
       "default": "dog"
     },
-    { "type": "image_picker", "id": "image_2", "label": "Small photo" },
     {
-      "type": "select", "id": "art_2", "label": "Small photo placeholder",
-      "options": [{ "value": "cat", "label": "Cat" }, { "value": "dog", "label": "Dog" }, { "value": "ball", "label": "Ball" }, { "value": "bowl", "label": "Food bowl" }],
+      "type": "image_picker",
+      "id": "image_2",
+      "label": "t:sections.pet-hero.settings.image_2.label"
+    },
+    {
+      "type": "select",
+      "id": "art_2",
+      "label": "t:sections.pet-hero.settings.art_2.label",
+      "options": [
+        {
+          "value": "cat",
+          "label": "t:sections.pet-hero.settings.art_2.options__1.label"
+        },
+        {
+          "value": "dog",
+          "label": "t:sections.pet-hero.settings.art_2.options__2.label"
+        },
+        {
+          "value": "ball",
+          "label": "t:sections.pet-hero.settings.art_2.options__3.label"
+        },
+        {
+          "value": "bowl",
+          "label": "t:sections.pet-hero.settings.art_2.options__4.label"
+        }
+      ],
       "default": "cat"
     },
-    { "type": "text", "id": "note", "label": "Note tag", "default": "Curated with care" },
-    { "type": "header", "content": "Colours" },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Panel", "default": "scheme-3" },
-    { "type": "color_scheme", "id": "section_scheme", "label": "Section background", "default": "scheme-1" },
-    { "type": "checkbox", "id": "depth", "label": "2.5D slab under the panel", "default": true }
+    {
+      "type": "text",
+      "id": "note",
+      "label": "t:sections.pet-hero.settings.note.label",
+      "default": "Curated with care"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.pet-hero.settings.header__19.content"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.pet-hero.settings.color_scheme.label",
+      "default": "scheme-3"
+    },
+    {
+      "type": "color_scheme",
+      "id": "section_scheme",
+      "label": "t:sections.pet-hero.settings.section_scheme.label",
+      "default": "scheme-1"
+    },
+    {
+      "type": "checkbox",
+      "id": "depth",
+      "label": "t:sections.pet-hero.settings.depth.label",
+      "default": true
+    }
   ],
   "presets": [
-    { "name": "Pet hero" },
     {
-      "name": "Pet hero — collection",
+      "name": "t:sections.pet-hero.presets.presets__1.name"
+    },
+    {
+      "name": "t:sections.pet-hero.presets.presets__2.name",
       "settings": {
-        "source": "collection", "show_breadcrumb": true, "photo_style": "arch", "kicker": "For everyday tail wags",
+        "source": "collection",
+        "show_breadcrumb": true,
+        "photo_style": "arch",
+        "kicker": "For everyday tail wags",
         "heading": "Everyday essentials, thoughtfully chosen.",
         "text": "<p>From nourishing bowls to soft places to land, discover the little things that make every day feel extra loved.</p>",
-        "button_label": "Shop the collection", "button_style": "solid", "button2_label": "", "note": "Loved by happy pets 🐾", "color_scheme": "scheme-7"
+        "button_label": "Shop the collection",
+        "button_style": "solid",
+        "button2_label": "",
+        "note": "Loved by happy pets 🐾",
+        "color_scheme": "scheme-7"
       }
     }
   ]

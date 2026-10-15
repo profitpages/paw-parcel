@@ -50,29 +50,29 @@
 
 {% schema %}
 {
-  "name": "Image with text",
+  "name": "t:sections.image-with-text.name",
   "class": "section-image-with-text",
   "settings": [
     {
       "type": "select",
       "id": "layout",
-      "label": "Layout",
+      "label": "t:sections.image-with-text.settings.layout.label",
       "options": [
         {
           "value": "panel",
-          "label": "Full width with color panel"
+          "label": "t:sections.image-with-text.settings.layout.options__1.label"
         },
         {
           "value": "inset",
-          "label": "Contained block"
+          "label": "t:sections.image-with-text.settings.layout.options__2.label"
         },
         {
           "value": "split",
-          "label": "Split on page background"
+          "label": "t:sections.image-with-text.settings.layout.options__3.label"
         },
         {
           "value": "card",
-          "label": "Full-width image with a floating card"
+          "label": "t:sections.image-with-text.settings.layout.options__4.label"
         }
       ],
       "default": "panel"
@@ -80,15 +80,15 @@
     {
       "type": "select",
       "id": "image_side",
-      "label": "Image position",
+      "label": "t:sections.image-with-text.settings.image_side.label",
       "options": [
         {
           "value": "left",
-          "label": "Left"
+          "label": "t:sections.image-with-text.settings.image_side.options__1.label"
         },
         {
           "value": "right",
-          "label": "Right"
+          "label": "t:sections.image-with-text.settings.image_side.options__2.label"
         }
       ],
       "default": "left"
@@ -96,34 +96,34 @@
     {
       "type": "image_picker",
       "id": "image",
-      "label": "Image"
+      "label": "t:sections.image-with-text.settings.image.label"
     },
     {
       "type": "checkbox",
       "id": "use_product_image",
-      "label": "Use the product's second image on product pages",
+      "label": "t:sections.image-with-text.settings.use_product_image.label",
       "default": false
     },
     {
       "type": "select",
       "id": "image_ratio",
-      "label": "Image shape",
+      "label": "t:sections.image-with-text.settings.image_ratio.label",
       "options": [
         {
           "value": "fill",
-          "label": "Fill the height"
+          "label": "t:sections.image-with-text.settings.image_ratio.options__1.label"
         },
         {
           "value": "portrait",
-          "label": "Portrait 4:5"
+          "label": "t:sections.image-with-text.settings.image_ratio.options__2.label"
         },
         {
           "value": "landscape",
-          "label": "Landscape"
+          "label": "t:sections.image-with-text.settings.image_ratio.options__3.label"
         },
         {
           "value": "square",
-          "label": "Square"
+          "label": "t:sections.image-with-text.settings.image_ratio.options__4.label"
         }
       ],
       "default": "fill"
@@ -131,47 +131,47 @@
     {
       "type": "select",
       "id": "placeholder_art",
-      "label": "Placeholder drawing",
+      "label": "t:sections.image-with-text.settings.placeholder_art.label",
       "options": [
         {
           "value": "scene",
-          "label": "Dog and cat"
+          "label": "t:sections.image-with-text.settings.placeholder_art.options__1.label"
         },
         {
           "value": "dog",
-          "label": "Dog"
+          "label": "t:sections.image-with-text.settings.placeholder_art.options__2.label"
         },
         {
           "value": "cat",
-          "label": "Cat"
+          "label": "t:sections.image-with-text.settings.placeholder_art.options__3.label"
         },
         {
           "value": "bed",
-          "label": "Pet bed"
+          "label": "t:sections.image-with-text.settings.placeholder_art.options__4.label"
         },
         {
           "value": "bowl",
-          "label": "Food bowl"
+          "label": "t:sections.image-with-text.settings.placeholder_art.options__5.label"
         },
         {
           "value": "bone",
-          "label": "Bone"
+          "label": "t:sections.image-with-text.settings.placeholder_art.options__6.label"
         },
         {
           "value": "ball",
-          "label": "Ball"
+          "label": "t:sections.image-with-text.settings.placeholder_art.options__7.label"
         },
         {
           "value": "jar",
-          "label": "Treat jar"
+          "label": "t:sections.image-with-text.settings.placeholder_art.options__8.label"
         },
         {
           "value": "mouse",
-          "label": "Toy mouse"
+          "label": "t:sections.image-with-text.settings.placeholder_art.options__9.label"
         },
         {
           "value": "collar",
-          "label": "Collar"
+          "label": "t:sections.image-with-text.settings.placeholder_art.options__10.label"
         }
       ],
       "default": "cat"
@@ -179,7 +179,7 @@
     {
       "type": "range",
       "id": "min_height",
-      "label": "Minimum height",
+      "label": "t:sections.image-with-text.settings.min_height.label",
       "min": 300,
       "max": 720,
       "step": 20,
@@ -189,61 +189,61 @@
     {
       "type": "text",
       "id": "kicker",
-      "label": "Eyebrow",
+      "label": "t:sections.image-with-text.settings.kicker.label",
       "default": "Our point of view"
     },
     {
       "type": "checkbox",
       "id": "kicker_plain",
-      "label": "Eyebrow in text color",
+      "label": "t:sections.image-with-text.settings.kicker_plain.label",
       "default": true
     },
     {
       "type": "text",
       "id": "heading",
-      "label": "Heading",
+      "label": "t:sections.image-with-text.settings.heading.label",
       "default": "The art of a good nap"
     },
     {
       "type": "richtext",
       "id": "text",
-      "label": "Text",
+      "label": "t:sections.image-with-text.settings.text.label",
       "default": "<p>Calming beds, soft throws and quiet rituals that help every pet settle, snooze and recharge.</p>"
     },
     {
       "type": "checkbox",
       "id": "use_product_story",
-      "label": "Use product story metafield on product pages",
-      "info": "Shows custom.product_story when the product has one.",
+      "label": "t:sections.image-with-text.settings.use_product_story.label",
+      "info": "t:sections.image-with-text.settings.use_product_story.info",
       "default": false
     },
     {
       "type": "text",
       "id": "button_label",
-      "label": "Button label",
+      "label": "t:sections.image-with-text.settings.button_label.label",
       "default": "Discover our philosophy"
     },
     {
       "type": "url",
       "id": "button_link",
-      "label": "Button link"
+      "label": "t:sections.image-with-text.settings.button_link.label"
     },
     {
       "type": "select",
       "id": "button_style",
-      "label": "Button style",
+      "label": "t:sections.image-with-text.settings.button_style.label",
       "options": [
         {
           "value": "link",
-          "label": "Underlined link"
+          "label": "t:sections.image-with-text.settings.button_style.options__1.label"
         },
         {
           "value": "solid",
-          "label": "Solid"
+          "label": "t:sections.image-with-text.settings.button_style.options__2.label"
         },
         {
           "value": "outline",
-          "label": "Outline"
+          "label": "t:sections.image-with-text.settings.button_style.options__3.label"
         }
       ],
       "default": "link"
@@ -251,28 +251,28 @@
     {
       "type": "checkbox",
       "id": "tight",
-      "label": "Reduce top spacing",
+      "label": "t:sections.image-with-text.settings.tight.label",
       "default": false
     },
     {
       "type": "color_scheme",
       "id": "color_scheme",
-      "label": "Panel color scheme",
+      "label": "t:sections.image-with-text.settings.color_scheme.label",
       "default": "scheme-4"
     },
     {
       "type": "color_scheme",
       "id": "section_scheme",
-      "label": "Section background",
+      "label": "t:sections.image-with-text.settings.section_scheme.label",
       "default": "scheme-1"
     }
   ],
   "presets": [
     {
-      "name": "Image with text"
+      "name": "t:sections.image-with-text.presets.presets__1.name"
     },
     {
-      "name": "Image with text — dark block",
+      "name": "t:sections.image-with-text.presets.presets__2.name",
       "settings": {
         "layout": "inset",
         "color_scheme": "scheme-7",
@@ -285,7 +285,7 @@
       }
     },
     {
-      "name": "Image with text — split",
+      "name": "t:sections.image-with-text.presets.presets__3.name",
       "settings": {
         "layout": "split",
         "image_ratio": "landscape",
@@ -297,7 +297,7 @@
       }
     },
     {
-      "name": "Image with text — floating card",
+      "name": "t:sections.image-with-text.presets.presets__4.name",
       "settings": {
         "layout": "card",
         "image_side": "left",

@@ -66,32 +66,111 @@
 
 {% schema %}
 {
-  "name": "Pet club signup",
+  "name": "t:sections.pet-club.name",
   "class": "section-pet-club",
   "max_blocks": 4,
   "settings": [
-    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "The birthday club" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "Tell us about your best friend." },
-    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Join the pack for care notes, new drops and a little something on their birthday.</p>" },
-    { "type": "text", "id": "placeholder", "label": "Email placeholder", "default": "you@example.com" },
-    { "type": "text", "id": "button_label", "label": "Button label", "default": "Join the club" },
-    { "type": "text", "id": "success", "label": "Success message", "default": "Welcome to the pack! Keep an eye on your inbox." },
-    { "type": "text", "id": "consent", "label": "Small print", "default": "We'll only email you about Paw & Parcel. Unsubscribe anytime." },
-    { "type": "paragraph", "content": "Pet details are saved as customer tags: pet-club, pet:dog / pet:cat / pet:small-pet, pet-name:…, birthday:month." },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Panel", "default": "scheme-7" },
-    { "type": "color_scheme", "id": "card_scheme", "label": "Form card", "default": "scheme-1" },
-    { "type": "color_scheme", "id": "section_scheme", "label": "Section background", "default": "scheme-1" }
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.pet-club.settings.kicker.label",
+      "default": "The birthday club"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.pet-club.settings.heading.label",
+      "default": "Tell us about your best friend."
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.pet-club.settings.text.label",
+      "default": "<p>Join the pack for care notes, new drops and a little something on their birthday.</p>"
+    },
+    {
+      "type": "text",
+      "id": "placeholder",
+      "label": "t:sections.pet-club.settings.placeholder.label",
+      "default": "you@example.com"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "t:sections.pet-club.settings.button_label.label",
+      "default": "Join the club"
+    },
+    {
+      "type": "text",
+      "id": "success",
+      "label": "t:sections.pet-club.settings.success.label",
+      "default": "Welcome to the pack! Keep an eye on your inbox."
+    },
+    {
+      "type": "text",
+      "id": "consent",
+      "label": "t:sections.pet-club.settings.consent.label",
+      "default": "We'll only email you about Paw & Parcel. Unsubscribe anytime."
+    },
+    {
+      "type": "paragraph",
+      "content": "t:sections.pet-club.settings.paragraph__8.content"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.pet-club.settings.color_scheme.label",
+      "default": "scheme-7"
+    },
+    {
+      "type": "color_scheme",
+      "id": "card_scheme",
+      "label": "t:sections.pet-club.settings.card_scheme.label",
+      "default": "scheme-1"
+    },
+    {
+      "type": "color_scheme",
+      "id": "section_scheme",
+      "label": "t:sections.pet-club.settings.section_scheme.label",
+      "default": "scheme-1"
+    }
   ],
   "blocks": [
-    { "type": "perk", "name": "Perk", "settings": [{ "type": "text", "id": "text", "label": "Text", "default": "A birthday surprise every year" }] }
+    {
+      "type": "perk",
+      "name": "t:sections.pet-club.blocks.perk.name",
+      "settings": [
+        {
+          "type": "text",
+          "id": "text",
+          "label": "t:sections.pet-club.blocks.perk.settings.text.label",
+          "default": "A birthday surprise every year"
+        }
+      ]
+    }
   ],
   "presets": [
     {
-      "name": "Pet club signup",
+      "name": "t:sections.pet-club.presets.presets__1.name",
       "blocks": [
-        { "type": "perk", "settings": { "text": "A birthday surprise every year" } },
-        { "type": "perk", "settings": { "text": "Care notes picked for your pet" } },
-        { "type": "perk", "settings": { "text": "First look at new treats and toys" } }
+        {
+          "type": "perk",
+          "settings": {
+            "text": "A birthday surprise every year"
+          }
+        },
+        {
+          "type": "perk",
+          "settings": {
+            "text": "Care notes picked for your pet"
+          }
+        },
+        {
+          "type": "perk",
+          "settings": {
+            "text": "First look at new treats and toys"
+          }
+        }
       ]
     }
   ]

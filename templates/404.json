@@ -12,7 +12,7 @@
         "heading_align": "left",
         "link_label": "",
         "card_style": "boxed",
-        "image_ratio": "wide",
+        "image_ratio": "adapt",
         "card_button": "solid",
         "limit": 4,
         "columns": 4,

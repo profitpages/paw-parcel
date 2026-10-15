@@ -20,31 +20,83 @@
 
 {% schema %}
 {
-  "name": "Stat tiles",
+  "name": "t:sections.stat-tiles.name",
   "class": "section-stat-tiles",
   "max_blocks": 4,
   "settings": [
-    { "type": "paragraph", "content": "Only publish figures that are true for your store." },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+    {
+      "type": "paragraph",
+      "content": "t:sections.stat-tiles.settings.paragraph__1.content"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.stat-tiles.settings.color_scheme.label",
+      "default": "scheme-1"
+    }
   ],
   "blocks": [
     {
-      "type": "stat", "name": "Stat",
+      "type": "stat",
+      "name": "t:sections.stat-tiles.blocks.stat.name",
       "settings": [
-        { "type": "text", "id": "value", "label": "Value", "default": "48hr" },
-        { "type": "text", "id": "label", "label": "Label", "default": "dispatch promise" },
-        { "type": "color", "id": "tint", "label": "Tile colour", "default": "#ffffff" }
+        {
+          "type": "text",
+          "id": "value",
+          "label": "t:sections.stat-tiles.blocks.stat.settings.value.label",
+          "default": "48hr"
+        },
+        {
+          "type": "text",
+          "id": "label",
+          "label": "t:sections.stat-tiles.blocks.stat.settings.label.label",
+          "default": "dispatch promise"
+        },
+        {
+          "type": "color",
+          "id": "tint",
+          "label": "t:sections.stat-tiles.blocks.stat.settings.tint.label",
+          "default": "#ffffff"
+        }
       ]
     }
   ],
   "presets": [
     {
-      "name": "Stat tiles",
+      "name": "t:sections.stat-tiles.presets.presets__1.name",
       "blocks": [
-        { "type": "stat", "settings": { "value": "98%", "label": "happy customer rating", "tint": "#ffffff" } },
-        { "type": "stat", "settings": { "value": "48hr", "label": "dispatch promise", "tint": "#dce9ca" } },
-        { "type": "stat", "settings": { "value": "4.9/5", "label": "average product review", "tint": "#ffffff" } },
-        { "type": "stat", "settings": { "value": "Free", "label": "shipping over $49", "tint": "#f6d4bf" } }
+        {
+          "type": "stat",
+          "settings": {
+            "value": "98%",
+            "label": "happy customer rating",
+            "tint": "#ffffff"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "48hr",
+            "label": "dispatch promise",
+            "tint": "#dce9ca"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "4.9/5",
+            "label": "average product review",
+            "tint": "#ffffff"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "Free",
+            "label": "shipping over $49",
+            "tint": "#f6d4bf"
+          }
+        }
       ]
     }
   ]

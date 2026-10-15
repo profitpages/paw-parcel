@@ -123,7 +123,7 @@
         "columns": 4,
         "columns_mobile": "2",
         "card_style": "boxed",
-        "image_ratio": "wide",
+        "image_ratio": "adapt",
         "quick_add_position": "below",
         "per_page": 12,
         "load_more": true

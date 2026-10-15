@@ -76,23 +76,88 @@
 
 {% schema %}
 {
-  "name": "Nutrition panel",
+  "name": "t:sections.nutrition-panel.name",
   "class": "section-nutrition-panel",
-  "enabled_on": { "templates": ["product"] },
+  "enabled_on": {
+    "templates": [
+      "product"
+    ]
+  },
   "settings": [
-    { "type": "paragraph", "content": "Reads product metafields custom.ingredients, custom.guaranteed_analysis (one \"Label: value\" per line), custom.feeding_guide (one \"Weight: amount\" per line) and custom.kcal_per_100g. Hidden on products without them." },
-    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "What's inside" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "Good food, nothing to hide." },
-    { "type": "richtext", "id": "text", "label": "Text" },
-    { "type": "text", "id": "ingredients_label", "label": "Ingredients title", "default": "Ingredients" },
-    { "type": "text", "id": "analysis_label", "label": "Analysis title", "default": "Guaranteed analysis" },
-    { "type": "text", "id": "feeding_label", "label": "Feeding title", "default": "Daily feeding guide" },
-    { "type": "text", "id": "weight_label", "label": "Weight column", "default": "Pet weight" },
-    { "type": "text", "id": "amount_label", "label": "Amount column", "default": "Per day" },
-    { "type": "text", "id": "feeding_note", "label": "Feeding note", "default": "Split across two meals and keep fresh water nearby." },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Section", "default": "scheme-2" },
-    { "type": "color_scheme", "id": "card_scheme", "label": "Cards", "default": "scheme-1" }
+    {
+      "type": "paragraph",
+      "content": "t:sections.nutrition-panel.settings.paragraph__1.content"
+    },
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.nutrition-panel.settings.kicker.label",
+      "default": "What's inside"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.nutrition-panel.settings.heading.label",
+      "default": "Good food, nothing to hide."
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.nutrition-panel.settings.text.label"
+    },
+    {
+      "type": "text",
+      "id": "ingredients_label",
+      "label": "t:sections.nutrition-panel.settings.ingredients_label.label",
+      "default": "Ingredients"
+    },
+    {
+      "type": "text",
+      "id": "analysis_label",
+      "label": "t:sections.nutrition-panel.settings.analysis_label.label",
+      "default": "Guaranteed analysis"
+    },
+    {
+      "type": "text",
+      "id": "feeding_label",
+      "label": "t:sections.nutrition-panel.settings.feeding_label.label",
+      "default": "Daily feeding guide"
+    },
+    {
+      "type": "text",
+      "id": "weight_label",
+      "label": "t:sections.nutrition-panel.settings.weight_label.label",
+      "default": "Pet weight"
+    },
+    {
+      "type": "text",
+      "id": "amount_label",
+      "label": "t:sections.nutrition-panel.settings.amount_label.label",
+      "default": "Per day"
+    },
+    {
+      "type": "text",
+      "id": "feeding_note",
+      "label": "t:sections.nutrition-panel.settings.feeding_note.label",
+      "default": "Split across two meals and keep fresh water nearby."
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.nutrition-panel.settings.color_scheme.label",
+      "default": "scheme-2"
+    },
+    {
+      "type": "color_scheme",
+      "id": "card_scheme",
+      "label": "t:sections.nutrition-panel.settings.card_scheme.label",
+      "default": "scheme-1"
+    }
   ],
-  "presets": [{ "name": "Nutrition panel" }]
+  "presets": [
+    {
+      "name": "t:sections.nutrition-panel.presets.presets__1.name"
+    }
+  ]
 }
 {% endschema %}

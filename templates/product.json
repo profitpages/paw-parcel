@@ -217,7 +217,7 @@
         "link_label": "",
         "limit": 3,
         "columns": 3,
-        "image_ratio": "wide",
+        "image_ratio": "adapt",
         "show_bundle": true,
         "include_current": true,
         "button_label": "Add the bundle to cart",
@@ -288,7 +288,7 @@
         "columns": 4,
         "layout": "carousel",
         "card_style": "boxed",
-        "image_ratio": "wide",
+        "image_ratio": "adapt",
         "card_button": "solid",
         "show_quick_add": true,
         "color_scheme": "scheme-8"

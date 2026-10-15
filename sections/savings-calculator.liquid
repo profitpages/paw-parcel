@@ -45,25 +45,117 @@
 
 {% schema %}
 {
-  "name": "Savings calculator",
+  "name": "t:sections.savings-calculator.name",
   "class": "section-savings-calculator",
   "settings": [
-    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Subscribe & save" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "See what a regular parcel saves you." },
-    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Slide to your usual order and pick a rhythm. Pause, skip or cancel whenever you like.</p>" },
-    { "type": "range", "id": "discount", "label": "Subscription discount", "min": 1, "max": 50, "step": 1, "unit": "%", "default": 10, "info": "Match the discount in your subscription plans." },
-    { "type": "range", "id": "min_spend", "label": "Lowest spend", "min": 5, "max": 50, "step": 5, "default": 20 },
-    { "type": "range", "id": "max_spend", "label": "Highest spend", "min": 60, "max": 400, "step": 10, "default": 200 },
-    { "type": "range", "id": "default_spend", "label": "Starting spend", "min": 10, "max": 200, "step": 5, "default": 60 },
-    { "type": "text", "id": "spend_label", "label": "Spend label", "default": "Each parcel" },
-    { "type": "text", "id": "rhythm_label", "label": "Rhythm label", "default": "Delivered" },
-    { "type": "text", "id": "button_label", "label": "Button label", "default": "Start a subscription" },
-    { "type": "url", "id": "button_link", "label": "Button link" },
-    { "type": "text", "id": "note", "label": "Small print", "default": "Estimate in your store currency. Your saving is shown at checkout." },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Panel", "default": "scheme-8" },
-    { "type": "color_scheme", "id": "result_scheme", "label": "Result card", "default": "scheme-1" },
-    { "type": "color_scheme", "id": "section_scheme", "label": "Section background", "default": "scheme-1" }
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.savings-calculator.settings.kicker.label",
+      "default": "Subscribe & save"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.savings-calculator.settings.heading.label",
+      "default": "See what a regular parcel saves you."
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.savings-calculator.settings.text.label",
+      "default": "<p>Slide to your usual order and pick a rhythm. Pause, skip or cancel whenever you like.</p>"
+    },
+    {
+      "type": "range",
+      "id": "discount",
+      "label": "t:sections.savings-calculator.settings.discount.label",
+      "min": 1,
+      "max": 50,
+      "step": 1,
+      "unit": "%",
+      "default": 10,
+      "info": "t:sections.savings-calculator.settings.discount.info"
+    },
+    {
+      "type": "range",
+      "id": "min_spend",
+      "label": "t:sections.savings-calculator.settings.min_spend.label",
+      "min": 5,
+      "max": 50,
+      "step": 5,
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "max_spend",
+      "label": "t:sections.savings-calculator.settings.max_spend.label",
+      "min": 60,
+      "max": 400,
+      "step": 10,
+      "default": 200
+    },
+    {
+      "type": "range",
+      "id": "default_spend",
+      "label": "t:sections.savings-calculator.settings.default_spend.label",
+      "min": 10,
+      "max": 200,
+      "step": 5,
+      "default": 60
+    },
+    {
+      "type": "text",
+      "id": "spend_label",
+      "label": "t:sections.savings-calculator.settings.spend_label.label",
+      "default": "Each parcel"
+    },
+    {
+      "type": "text",
+      "id": "rhythm_label",
+      "label": "t:sections.savings-calculator.settings.rhythm_label.label",
+      "default": "Delivered"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "t:sections.savings-calculator.settings.button_label.label",
+      "default": "Start a subscription"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "t:sections.savings-calculator.settings.button_link.label"
+    },
+    {
+      "type": "text",
+      "id": "note",
+      "label": "t:sections.savings-calculator.settings.note.label",
+      "default": "Estimate in your store currency. Your saving is shown at checkout."
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.savings-calculator.settings.color_scheme.label",
+      "default": "scheme-8"
+    },
+    {
+      "type": "color_scheme",
+      "id": "result_scheme",
+      "label": "t:sections.savings-calculator.settings.result_scheme.label",
+      "default": "scheme-1"
+    },
+    {
+      "type": "color_scheme",
+      "id": "section_scheme",
+      "label": "t:sections.savings-calculator.settings.section_scheme.label",
+      "default": "scheme-1"
+    }
   ],
-  "presets": [{ "name": "Savings calculator" }]
+  "presets": [
+    {
+      "name": "t:sections.savings-calculator.presets.presets__1.name"
+    }
+  ]
 }
 {% endschema %}

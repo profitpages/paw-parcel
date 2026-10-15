@@ -64,7 +64,7 @@
         "columns": 4,
         "layout": "grid",
         "card_style": "boxed",
-        "image_ratio": "wide",
+        "image_ratio": "adapt",
         "card_button": "solid",
         "quick_add_position": "below",
         "show_rating": true,
@@ -143,7 +143,7 @@
         "text": "",
         "columns": 4,
         "card_style": "boxed",
-        "image_ratio": "wide",
+        "image_ratio": "adapt",
         "card_button": "solid",
         "color_scheme": "scheme-2"
       }
